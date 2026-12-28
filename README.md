@@ -1,10 +1,10 @@
 # Webtrotion Themes
 
-Official theme presets for [Webtrotion](https://github.com/nerdymomocat-templates/webtrotion-astro-notion-cms-website-blog). The default `classic` theme lives directly in the main Webtrotion repository; all additional presets live here so themes can be iterated on independently or forked into your own theme repository.
+Official theme presets for [Webtrotion](https://github.com/nerdymomocat-templates/webtrotion-astro-notion-cms-website-blog). The default `classic` theme is built into Webtrotion; all additional presets live here.
 
 ## Use a theme in Webtrotion
 
-Choose a preset in your site's `constants-config.json5` and run your normal site build. Webtrotion automatically pulls this repository during build (and caches it by commit SHA).
+Choose a preset in your site's `constants-config.json5` and run your normal build.
 
 ```json5
 "collections-and-listings": {
@@ -13,10 +13,7 @@ Choose a preset in your site's `constants-config.json5` and run your normal site
 },
 theme: {
   preset: "botanical",
-  // Defaults to this repository when omitted. Point to your own fork or repo to use custom themes:
   repo: "https://github.com/nerdymomocat-templates/webtrotion-themes",
-  // Optional: pin a branch, tag, or commit SHA
-  // ref: "main",
   colors: {},
   "fontfamily-google-fonts": {},
 },
@@ -26,19 +23,17 @@ Edit those fields in their existing sections. Keep the other site settings. List
 
 ### Using your own theme repository
 
-1. Fork this repository (or create a minimal repository containing just your custom `<theme-name>/theme.json` and `<theme-name>/style.css` — missing shared files automatically fall back to this repository).
+1. Fork this repository, or create a repository containing your `<theme-name>/theme.json` and `<theme-name>/style.css` (shared base styles and layouts are inherited automatically if omitted).
 2. Add or edit a preset folder, run `npm test`, and push to GitHub.
-3. Set `theme.repo` in your Webtrotion `constants-config.json5` to your repository URL (e.g. `"https://github.com/your-name/webtrotion-themes"` or `"your-name/webtrotion-themes@branch"`) and `theme.preset` to your preset name.
+3. Set `theme.repo` to your repository URL and `theme.preset` to your preset name in `constants-config.json5`.
 
 ### Local development
 
-When iterating on themes locally alongside a Webtrotion checkout, point Webtrotion directly at your local checkout so edits apply without pushing:
+Point Webtrotion at your local checkout to preview theme edits live:
 
 ```sh
-WEBTROTION_THEMES_DIR=../webtrotion-themes npm run dev
+WEBTROTION_THEMES_DIR=../webtrotion-themes WEBTROTION_THEME_PRESET=botanical npm run dev
 ```
-
-You can also override the active preset via `WEBTROTION_THEME_PRESET=botanical`.
 
 ## Tag navigation
 

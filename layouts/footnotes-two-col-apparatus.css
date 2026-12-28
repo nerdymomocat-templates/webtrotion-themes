@@ -1,0 +1,23 @@
+/* Critical-Edition Two-Column Footnote & Bibliography Apparatus at the base of articles */
+@layer layout {
+	@media screen {
+		.post-body .footnotes-section,
+		.post-body .bibliography-section {
+			@apply mt-10 pt-5;
+			border-top: 3px double var(--wt-border-strong);
+		}
+		@media (min-width: 48rem) {
+			.post-body .footnotes-section ol,
+			.post-body .bibliography-section ol {
+				columns: 2;
+				column-gap: 2.25rem;
+				column-rule: 1px solid var(--wt-border-subtle);
+			}
+			.post-body .footnotes-section li,
+			.post-body .bibliography-section li {
+				break-inside: avoid;
+				@apply mb-2.5 text-[.85rem] leading-relaxed;
+			}
+		}
+	}
+}

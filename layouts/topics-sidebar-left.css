@@ -1,0 +1,25 @@
+/* Left Metadata Rail — puts Topics on the LEFT column instead of the right! */
+@layer layout {
+	@media screen {
+		@media (min-width: 64rem) {
+			.listing-grid:has(> aside) {
+				grid-template-columns: 14rem minmax(0, 1fr);
+				gap: 3rem;
+				align-items: start;
+			}
+			.listing-grid > aside {
+				order: -1;
+				@apply sticky top-20 border-0;
+				border-inline-end: 1px solid var(--wt-border-subtle);
+				padding-inline-end: 1.5rem;
+				padding-inline-start: 0;
+			}
+			.listing-grid > aside ul {
+				@apply flex flex-col items-stretch gap-1;
+			}
+			.listing-grid > aside li > a {
+				@apply w-full justify-between;
+			}
+		}
+	}
+}

@@ -1,0 +1,18 @@
+/* Full-width content above + compact bottom topics colophon band */
+@layer layout {
+	@media screen {
+		.listing-grid:has(> aside) {
+			grid-template-columns: minmax(0, 1fr);
+			gap: 2.5rem;
+		}
+		.listing-grid > aside {
+			@apply mt-4 border-0 pt-6;
+			border-top: 1px solid var(--wt-border-strong);
+			padding-inline-start: 0;
+		}
+		.listing-grid > aside .listing-section-heading {
+			@apply mb-3 text-xs font-semibold uppercase tracking-widest;
+			color: var(--wt-ink-subtle);
+		}
+	}
+}

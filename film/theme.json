@@ -1,0 +1,177 @@
+{
+	"name": "Film",
+	"tagline": "A photographic contact sheet with numbered exposures, dark borders and red pencil selections.",
+	"iconSet": "film",
+	"layout": {
+		"header": "split-bar",
+		"mobileNav": "top-ticker-strip",
+		"toc": "rail-left",
+		"footnotes": "margin-right",
+		"topics": "sidebar-left",
+		"listing": "film-contact",
+		"gallery": "horizontal-strip",
+		"directory": "compact-index",
+		"hero": "cover-split",
+		"footer": "status-strip",
+		"search": "drawer-right",
+		"appendix": "wide-gutter-dock",
+		"links": "drafting-callout"
+	},
+	"colors": {
+		"bg": {
+			"light": "247 244 236",
+			"dark": "20 19 18"
+		},
+		"text": {
+			"light": "33 29 25",
+			"dark": "247 242 230"
+		},
+		"link": {
+			"light": "166 44 24",
+			"dark": "246 128 86"
+		},
+		"accent": {
+			"light": "173 45 22",
+			"dark": "255 129 84"
+		},
+		"accent-2": {
+			"light": "58 56 54",
+			"dark": "186 182 174"
+		},
+		"quote": {
+			"light": "140 54 28",
+			"dark": "238 150 104"
+		}
+	},
+	"fonts": {
+		"sans-font-name": "Source Sans 3",
+		"mono-font-name": "Courier Prime",
+		"accent-font-name": "Barlow Condensed"
+	},
+	"normalOnly": [],
+	"shiki": {
+		"light": "github-light",
+		"dark": "vesper"
+	},
+	"og": {
+		"style": "swiss",
+		"radius": 0,
+		"pattern": "grid"
+	},
+	"notionColors": {
+		"ngray": {
+			"light": [
+				"#46464a",
+				"#e8e7e2",
+				"#dbd9d2"
+			],
+			"dark": [
+				"#c4c2bc",
+				"#1b1b1d",
+				"#28282b"
+			]
+		},
+		"nbrown": {
+			"light": [
+				"#66422c",
+				"#efe6df",
+				"#e2d4c8"
+			],
+			"dark": [
+				"#deb298",
+				"#241d19",
+				"#342a23"
+			]
+		},
+		"norange": {
+			"light": [
+				"#8c4510",
+				"#f4e8da",
+				"#e8d4be"
+			],
+			"dark": [
+				"#f0b17e",
+				"#281e15",
+				"#392b1e"
+			]
+		},
+		"nyellow": {
+			"light": [
+				"#6c5208",
+				"#f3edd4",
+				"#e6dbb5"
+			],
+			"dark": [
+				"#e8cd7e",
+				"#262114",
+				"#362f1c"
+			]
+		},
+		"ngreen": {
+			"light": [
+				"#1d5a3b",
+				"#e2eee6",
+				"#cce0d3"
+			],
+			"dark": [
+				"#88d0a6",
+				"#16241c",
+				"#1f3428"
+			]
+		},
+		"nblue": {
+			"light": [
+				"#1b4e78",
+				"#e3ecf4",
+				"#ccdced"
+			],
+			"dark": [
+				"#8ec0e8",
+				"#16202a",
+				"#1f2e3c"
+			]
+		},
+		"npurple": {
+			"light": [
+				"#543778",
+				"#eae5f2",
+				"#d9d0e8"
+			],
+			"dark": [
+				"#c2a9e0",
+				"#201a28",
+				"#2e253a"
+			]
+		},
+		"npink": {
+			"light": [
+				"#852a50",
+				"#f2e4ea",
+				"#e5ced8"
+			],
+			"dark": [
+				"#ea9ebc",
+				"#291a21",
+				"#3b252f"
+			]
+		},
+		"nred": {
+			"light": [
+				"#922424",
+				"#f4e4e4",
+				"#e8cbcb"
+			],
+			"dark": [
+				"#ee9696",
+				"#2b1919",
+				"#3d2424"
+			]
+		}
+	},
+	"fontWeights": {
+		"Courier Prime": [
+			400,
+			700
+		]
+	}
+}

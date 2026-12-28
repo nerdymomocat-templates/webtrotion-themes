@@ -1,0 +1,173 @@
+{
+	"name": "Terminal",
+	"tagline": "Living tmux, Neovim & VT100 CRT workstation — Powerline chevrons, tree sidebar, ls -la rows, Daylight Teletype & Warm Amber phosphor.",
+	"iconSet": "terminal",
+	"layout": {
+		"header": "sidebar-rail",
+		"mobileNav": "top-ticker-strip",
+		"toc": "tree-outline-rail",
+		"footnotes": "inline-below",
+		"topics": "top-strip",
+		"listing": "ruled-ledger",
+		"gallery": "uniform-grid",
+		"directory": "ledger-table",
+		"hero": "dossier-spec-sheet",
+		"footer": "status-strip",
+		"search": "command-center",
+		"appendix": "terminal-tree",
+		"links": "ink-stamp-invert"
+	},
+	"colors": {
+		"bg": {
+			"light": "242 245 237",
+			"dark": "13 17 15"
+		},
+		"text": {
+			"light": "22 30 24",
+			"dark": "236 229 204"
+		},
+		"link": {
+			"light": "16 98 62",
+			"dark": "255 192 84"
+		},
+		"accent": {
+			"light": "5 92 60",
+			"dark": "255 190 92"
+		},
+		"accent-2": {
+			"light": "72 84 74",
+			"dark": "204 176 132"
+		},
+		"quote": {
+			"light": "24 102 68",
+			"dark": "242 184 102"
+		}
+	},
+	"fonts": {
+		"sans-font-name": "IBM Plex Mono",
+		"mono-font-name": "Fira Code",
+		"accent-font-name": "Fira Code"
+	},
+	"shiki": {
+		"light": "everforest-light",
+		"dark": "vesper"
+	},
+	"og": {
+		"style": "terminal",
+		"radius": 0,
+		"pattern": "grid"
+	},
+	"notionColors": {
+		"ngray": {
+			"light": [
+				"#3b453e",
+				"#eae9e0",
+				"#dcdbd0"
+			],
+			"dark": [
+				"#c4b8a1",
+				"#1d1813",
+				"#2b231c"
+			]
+		},
+		"nbrown": {
+			"light": [
+				"#634029",
+				"#f0e7dd",
+				"#e3d4c5"
+			],
+			"dark": [
+				"#deb08e",
+				"#261c14",
+				"#36271c"
+			]
+		},
+		"norange": {
+			"light": [
+				"#8a450c",
+				"#f5e9d9",
+				"#ebd6bc"
+			],
+			"dark": [
+				"#f2b16d",
+				"#291e12",
+				"#3a2918"
+			]
+		},
+		"nyellow": {
+			"light": [
+				"#6b5208",
+				"#f2edd4",
+				"#e6ddb5"
+			],
+			"dark": [
+				"#ebd178",
+				"#262112",
+				"#362f18"
+			]
+		},
+		"ngreen": {
+			"light": [
+				"#145c38",
+				"#e0efe6",
+				"#c6e2d1"
+			],
+			"dark": [
+				"#84d69c",
+				"#142419",
+				"#1c3323"
+			]
+		},
+		"nblue": {
+			"light": [
+				"#18507d",
+				"#e2edf5",
+				"#c8ddf0"
+			],
+			"dark": [
+				"#8bc0eb",
+				"#14202b",
+				"#1c2d3d"
+			]
+		},
+		"npurple": {
+			"light": [
+				"#53367a",
+				"#ebe6f2",
+				"#d9cfe8"
+			],
+			"dark": [
+				"#c4a8eb",
+				"#21192b",
+				"#2f233d"
+			]
+		},
+		"npink": {
+			"light": [
+				"#852852",
+				"#f2e4ea",
+				"#e6cdd8"
+			],
+			"dark": [
+				"#eb9cbf",
+				"#2b1821",
+				"#3d222e"
+			]
+		},
+		"nred": {
+			"light": [
+				"#8f2222",
+				"#f2e4e4",
+				"#e6cbcb"
+			],
+			"dark": [
+				"#eb9696",
+				"#2c1818",
+				"#3e2222"
+			]
+		}
+	},
+	"normalOnly": [
+		"Fira Code"
+	]
+}

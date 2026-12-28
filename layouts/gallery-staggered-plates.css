@@ -1,0 +1,76 @@
+/* Asymmetric Staggered Art-Book Exhibition Plates with PL. 01 counter & vertical offset rhythm */
+@layer layout {
+	@media screen {
+		.gallery-grid {
+			@apply grid grid-cols-1 items-start gap-8 md:grid-cols-2 lg:gap-10;
+			counter-reset: wt-plate;
+		}
+		.post-card {
+			@apply flex min-w-0 flex-col overflow-hidden;
+			counter-increment: wt-plate;
+			background: var(--wt-surface-0);
+			border: 1px solid var(--wt-border-subtle);
+			border-radius: var(--wt-radius-sm);
+			transition:
+				transform 220ms var(--wt-ease),
+				border-color 180ms var(--wt-ease),
+				box-shadow 180ms var(--wt-ease);
+		}
+		.post-card:hover {
+			border-color: var(--wt-border-strong);
+			box-shadow: var(--wt-shadow-md);
+		}
+		.post-card-link {
+			@apply flex flex-1 flex-col no-underline;
+		}
+		.post-card-image-container {
+			@apply relative aspect-[4/3] w-full overflow-hidden;
+			background: var(--wt-surface-1);
+		}
+		@media (min-width: 48rem) {
+			.gallery-grid > .post-card:nth-child(even) {
+				margin-top: 2.75rem;
+			}
+			.gallery-grid > .post-card:nth-child(3n + 2) .post-card-image-container {
+				aspect-ratio: 4 / 5;
+			}
+		}
+		.post-card-image {
+			@apply size-full object-cover transition-transform duration-300;
+		}
+		@media (hover: hover) {
+			.post-card:hover .post-card-image {
+				transform: scale(1.025);
+			}
+		}
+		.post-card-placeholder {
+			@apply flex size-full items-center justify-center font-serif text-3xl italic;
+			background: var(--wt-surface-1);
+			color: var(--wt-ink-muted);
+		}
+		.post-card-link > div:last-child {
+			@apply flex flex-1 flex-col gap-2 px-5 pt-4 pb-2;
+		}
+		.post-card-meta-date::before {
+			content: counter(wt-plate, decimal-leading-zero) " · ";
+			@apply font-mono text-[0.68rem] tracking-widest uppercase;
+			color: var(--wt-ink-accent);
+		}
+		.post-card-title {
+			font-family: var(--wt-font-display);
+			@apply text-xl font-semibold leading-snug;
+			color: var(--wt-ink-primary);
+		}
+		.post-card-excerpt {
+			@apply text-sm leading-relaxed;
+			color: var(--wt-ink-muted);
+		}
+		.post-card-authors {
+			@apply flex flex-wrap items-center gap-1 px-5 pb-1 text-xs;
+			color: var(--wt-ink-muted);
+		}
+		.post-card-tags {
+			@apply mt-auto flex flex-wrap gap-1.5 px-5 pt-2 pb-4;
+		}
+	}
+}

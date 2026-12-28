@@ -1,0 +1,179 @@
+{
+	"name": "Crayon",
+	"tagline": "Pastel sketchbook spreads with wax drawings and hand-lettered headings.",
+	"iconSet": "crayon",
+	"layout": {
+		"header": "split-bar",
+		"mobileNav": "bottom-sheet-drawer",
+		"toc": "rail-left",
+		"footnotes": "index-cards-below",
+		"topics": "top-strip",
+		"listing": "modular-cards",
+		"gallery": "masonry-editorial",
+		"directory": "plaque-grid",
+		"hero": "cover-overlay",
+		"footer": "minimal-band",
+		"search": "command-center",
+		"appendix": "colophon-grid",
+		"links": "highlighter-sweep"
+	},
+	"colors": {
+		"bg": {
+			"light": "255 251 241",
+			"dark": "24 23 39"
+		},
+		"text": {
+			"light": "36 33 52",
+			"dark": "246 240 228"
+		},
+		"link": {
+			"light": "22 86 148",
+			"dark": "124 196 248"
+		},
+		"accent": {
+			"light": "184 39 64",
+			"dark": "244 122 126"
+		},
+		"accent-2": {
+			"light": "134 86 12",
+			"dark": "242 200 92"
+		},
+		"quote": {
+			"light": "26 106 72",
+			"dark": "116 214 168"
+		}
+	},
+	"fonts": {
+		"sans-font-name": "Nunito Sans",
+		"mono-font-name": "Recursive",
+		"accent-font-name": "Patrick Hand"
+	},
+	"normalOnly": [
+		"Patrick Hand",
+		"Recursive"
+	],
+	"shiki": {
+		"light": "vitesse-light",
+		"dark": "vitesse-dark"
+	},
+	"og": {
+		"style": "craft",
+		"radius": 14,
+		"pattern": "dots"
+	},
+	"notionColors": {
+		"ngray": {
+			"light": [
+				"#4e4844",
+				"#f0ece4",
+				"#e4ded3"
+			],
+			"dark": [
+				"#c8c2bc",
+				"#2a272c",
+				"#353138"
+			]
+		},
+		"nbrown": {
+			"light": [
+				"#724727",
+				"#f5ebe2",
+				"#ecddd0"
+			],
+			"dark": [
+				"#dfb08c",
+				"#302620",
+				"#3c3028"
+			]
+		},
+		"norange": {
+			"light": [
+				"#9c4314",
+				"#f9ebe0",
+				"#f2dccb"
+			],
+			"dark": [
+				"#f0a474",
+				"#32241c",
+				"#3e2d22"
+			]
+		},
+		"nyellow": {
+			"light": [
+				"#785808",
+				"#fbf2d4",
+				"#f3e5b8"
+			],
+			"dark": [
+				"#f0cf6c",
+				"#302b19",
+				"#3c351e"
+			]
+		},
+		"ngreen": {
+			"light": [
+				"#1d684a",
+				"#e4f1ea",
+				"#d3e7dc"
+			],
+			"dark": [
+				"#74d4a8",
+				"#1d2b24",
+				"#25362e"
+			]
+		},
+		"nblue": {
+			"light": [
+				"#185892",
+				"#e3eef8",
+				"#d1e3f2"
+			],
+			"dark": [
+				"#7ac2f6",
+				"#1c2632",
+				"#24303f"
+			]
+		},
+		"npurple": {
+			"light": [
+				"#603f8a",
+				"#efe8f6",
+				"#e4d8f0"
+			],
+			"dark": [
+				"#c4a2ea",
+				"#282132",
+				"#32293f"
+			]
+		},
+		"npink": {
+			"light": [
+				"#983254",
+				"#f8e5ec",
+				"#f0d3de"
+			],
+			"dark": [
+				"#ec96b4",
+				"#322028",
+				"#3e2832"
+			]
+		},
+		"nred": {
+			"light": [
+				"#a42c32",
+				"#f9e5e6",
+				"#f2d2d4"
+			],
+			"dark": [
+				"#f08a8e",
+				"#331f22",
+				"#40272b"
+			]
+		}
+	},
+	"fontWeights": {
+		"Patrick Hand": [
+			400
+		]
+	}
+}

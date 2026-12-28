@@ -1,0 +1,62 @@
+/* Mobile Full-Screen Editorial Index Drawer (<40rem) — oversized numbered 01/02/03 museum navigation */
+@layer layout {
+	@media screen {
+		@media (width < 22rem) {
+			/* A compact control pad leaves two lines for the title. */
+			#main-header > div:last-child {
+				display: grid;
+				grid-template-columns: repeat(2, 2.15rem);
+				gap: 0;
+				justify-items: center;
+			}
+			#main-header > div:last-child :is([data-rss-feed-url], .search-btn, .theme-toggle-btn, #toggle-navigation-menu) {
+				block-size: 2.15rem;
+			}
+		}
+		@media (max-width: 39.99rem) {
+			/* Clear backdrop-filter/transform on open header so fixed full-screen index anchors to the true viewport */
+			.site-header.menu-open {
+				backdrop-filter: none;
+				-webkit-backdrop-filter: none;
+				transform: none;
+			}
+			.site-header.menu-open .nav-menu {
+				position: fixed;
+				inset: var(--wt-menu-top, 4.75rem) 0 0 0;
+				overflow-y: auto;
+				overscroll-behavior: contain;
+				margin: 0;
+				z-index: 60;
+				@apply flex flex-col justify-center-safe gap-2 px-6 py-8;
+				border-radius: 0;
+				border-inline: 0;
+				border-bottom: 0;
+				counter-reset: wt-mnav;
+			}
+			.site-header.menu-open .nav-link {
+				counter-increment: wt-mnav;
+				font-family: var(--wt-font-display);
+				font-size: clamp(1.35rem, 6.5vw, 1.95rem);
+				@apply flex items-baseline gap-3 border-b py-3 leading-tight;
+				border-color: var(--wt-border-subtle);
+			}
+			.site-header.menu-open .nav-link::before {
+				content: counter(wt-mnav, decimal-leading-zero);
+				flex: none;
+				white-space: nowrap;
+				position: static;
+				display: inline-block;
+				width: auto;
+				height: auto;
+				background: none;
+				transform: none;
+				color: var(--theme-accent);
+				@apply font-mono text-xs font-semibold tracking-widest opacity-90;
+			}
+			.site-header.menu-open .nav-link[aria-current="page"]::before {
+				color: currentColor;
+				opacity: 1;
+			}
+		}
+	}
+}

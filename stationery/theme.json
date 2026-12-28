@@ -1,0 +1,173 @@
+{
+	"name": "Stationery",
+	"tagline": "Ruled pages with pencil shading, ink circles and translucent marker strokes.",
+	"iconSet": "stationery",
+	"layout": {
+		"header": "split-bar",
+		"mobileNav": "top-ticker-strip",
+		"toc": "top-ribbon",
+		"footnotes": "margin-right",
+		"topics": "sidebar-right",
+		"listing": "editorial-stack",
+		"gallery": "uniform-grid",
+		"directory": "ruled-columns",
+		"hero": "dateline",
+		"footer": "split-bar",
+		"search": "command-center",
+		"appendix": "library-checkout-cards",
+		"links": "wiki-bracket-portal"
+	},
+	"colors": {
+		"bg": {
+			"light": "252 249 240",
+			"dark": "18 27 40"
+		},
+		"text": {
+			"light": "24 34 52",
+			"dark": "234 231 224"
+		},
+		"link": {
+			"light": "22 72 152",
+			"dark": "134 184 252"
+		},
+		"accent": {
+			"light": "168 46 46",
+			"dark": "238 120 116"
+		},
+		"accent-2": {
+			"light": "44 68 104",
+			"dark": "166 190 226"
+		},
+		"quote": {
+			"light": "36 74 128",
+			"dark": "148 188 242"
+		}
+	},
+	"fonts": {
+		"sans-font-name": "Literata",
+		"mono-font-name": "IBM Plex Mono",
+		"accent-font-name": "Caveat"
+	},
+	"shiki": {
+		"light": "catppuccin-latte",
+		"dark": "rose-pine-moon"
+	},
+	"og": {
+		"style": "washi",
+		"radius": 4,
+		"pattern": "grid"
+	},
+	"notionColors": {
+		"ngray": {
+			"light": [
+				"#444c5a",
+				"#f2eee2",
+				"#e5dfd0"
+			],
+			"dark": [
+				"#c4c2bc",
+				"#262522",
+				"#34322e"
+			]
+		},
+		"nbrown": {
+			"light": [
+				"#68422c",
+				"#f7ede3",
+				"#eadac9"
+			],
+			"dark": [
+				"#dfb49a",
+				"#2b231d",
+				"#3b3028"
+			]
+		},
+		"norange": {
+			"light": [
+				"#8f4610",
+				"#faeee0",
+				"#f0dcc4"
+			],
+			"dark": [
+				"#f0b482",
+				"#2e241a",
+				"#3f3123"
+			]
+		},
+		"nyellow": {
+			"light": [
+				"#6e5308",
+				"#f9f3d6",
+				"#ede3b6"
+			],
+			"dark": [
+				"#e8ce80",
+				"#2c281a",
+				"#3d3724"
+			]
+		},
+		"ngreen": {
+			"light": [
+				"#1d5a40",
+				"#e6f2ea",
+				"#d0e5d7"
+			],
+			"dark": [
+				"#88d2aa",
+				"#192822",
+				"#233830"
+			]
+		},
+		"nblue": {
+			"light": [
+				"#194c82",
+				"#e6eff9",
+				"#cfe0f4"
+			],
+			"dark": [
+				"#8ec2f0",
+				"#192432",
+				"#233347"
+			]
+		},
+		"npurple": {
+			"light": [
+				"#53377e",
+				"#f0ebf8",
+				"#e0d6f0"
+			],
+			"dark": [
+				"#c4ace8",
+				"#231e2e",
+				"#322b42"
+			]
+		},
+		"npink": {
+			"light": [
+				"#862a52",
+				"#f8e8ef",
+				"#ebd2dd"
+			],
+			"dark": [
+				"#ea9ec0",
+				"#2d1d25",
+				"#3f2834"
+			]
+		},
+		"nred": {
+			"light": [
+				"#922426",
+				"#f9e8e8",
+				"#efd0d0"
+			],
+			"dark": [
+				"#ef989a",
+				"#2f1d1d",
+				"#412829"
+			]
+		}
+	},
+	"normalOnly": [
+		"Caveat"
+	]
+}

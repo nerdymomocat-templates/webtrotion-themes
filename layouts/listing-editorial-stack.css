@@ -1,0 +1,38 @@
+@layer layout {
+	@media screen {
+		:is(.post-list-item, #auto-recent-posts + section > ul > li) {
+			@apply flex flex-col gap-1.5 py-6;
+			border-top: 1px solid var(--wt-border-subtle);
+		}
+		:is(.post-list-item, #auto-recent-posts + section > ul > li):first-child {
+			border-top: 0;
+			padding-top: 0.25rem;
+		}
+		:is(.post-list-item, #auto-recent-posts + section > ul > li) .post-card-date {
+			@apply text-xs tracking-wide;
+			color: var(--wt-ink-subtle);
+		}
+		:is(.post-list-item, #auto-recent-posts + section > ul > li) > :is(h2, h3, h4) {
+			font-family: var(--wt-font-display);
+			@apply text-xl font-semibold leading-snug tracking-tight;
+		}
+		:is(.post-list-item, #auto-recent-posts + section > ul > li) .site-page-link {
+			@apply no-underline transition-colors;
+			color: var(--wt-ink-primary);
+		}
+		:is(.post-list-item, #auto-recent-posts + section > ul > li) .site-page-link:hover {
+			color: var(--wt-ink-accent);
+		}
+		:is(.post-list-item, #auto-recent-posts + section > ul > li) > q {
+			@apply text-sm leading-relaxed not-italic;
+			quotes: none;
+			color: var(--wt-ink-muted);
+		}
+		:is(.post-list-item, #auto-recent-posts + section > ul > li) > div:has(.notion-tag) {
+			@apply mt-1 flex flex-wrap items-center gap-1.5;
+		}
+		:is(.post-list-item, #auto-recent-posts + section > ul > li) > div:has(.notion-tag) > svg {
+			@apply hidden;
+		}
+	}
+}

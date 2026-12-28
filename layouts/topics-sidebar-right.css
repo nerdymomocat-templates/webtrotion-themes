@@ -1,0 +1,16 @@
+@layer layout {
+	@media screen {
+		@media (min-width: 64rem) {
+			.listing-grid:has(> aside) {
+				grid-template-columns: minmax(0, 1fr) 15rem;
+				gap: 3rem;
+				align-items: start;
+			}
+			.listing-grid > aside {
+				border-top: 0;
+				border-inline-start: 1px solid var(--wt-border-subtle);
+				padding-inline-start: 1.5rem;
+			}
+		}
+	}
+}

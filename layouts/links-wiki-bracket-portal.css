@@ -1,0 +1,36 @@
+/* Wiki-Bracket Portal Hyperlinks & Index-Card Popovers */
+@layer layout {
+	@media screen {
+		.post-body span.site-page-link:has([data-popover-target]) {
+			text-decoration: none;
+			background: color-mix(in srgb, var(--theme-accent) 8%, transparent);
+			padding: 0 0.2em;
+			border-radius: var(--wt-radius-sm);
+			transition: background 160ms var(--wt-ease);
+		}
+		.post-body span.site-page-link:has([data-popover-target])::before {
+			content: "⟦";
+			color: var(--theme-accent);
+			opacity: 0.55;
+		}
+		.post-body span.site-page-link:has([data-popover-target])::after {
+			content: "⟧";
+			color: var(--theme-accent);
+			opacity: 0.55;
+		}
+		.post-body span.site-page-link:has([data-popover-target]):hover {
+			background: var(--wt-surface-accent);
+		}
+		.post-body span.site-page-link:has([data-popover-target]):hover::before,
+		.post-body span.site-page-link:has([data-popover-target]):hover::after {
+			opacity: 1;
+		}
+		.post-body a.site-page-link[target="_blank"] {
+			text-decoration: underline dotted var(--theme-link);
+			text-underline-offset: 0.22em;
+		}
+		.notion-popover {
+			border-top: 3px solid var(--theme-accent);
+		}
+	}
+}

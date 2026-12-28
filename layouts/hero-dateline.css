@@ -1,0 +1,35 @@
+@layer layout {
+	@media screen {
+		#blog-hero {
+			@apply mb-10 pb-6;
+			border-bottom: 1px solid var(--wt-border-strong);
+		}
+		#blog-hero .cover-hero-container {
+			@apply relative overflow-hidden p-0;
+			border: 1px solid var(--wt-border-subtle);
+		}
+		#blog-hero .cover-hero-image {
+			@apply absolute inset-0 z-0 h-full w-full object-cover opacity-100;
+		}
+		#blog-hero .cover-hero-tint {
+			@apply absolute inset-0 z-1 block;
+			background: linear-gradient(
+				180deg,
+				color-mix(in srgb, var(--wt-surface-0) 68%, transparent) 0%,
+				color-mix(in srgb, var(--wt-surface-0) 90%, transparent) 100%
+			);
+		}
+		#blog-hero .cover-hero-content {
+			@apply relative z-2;
+			padding: clamp(.95rem, 4.5vw, 2.65rem);
+		}
+		#blog-hero q {
+			@apply mt-2 block text-base leading-relaxed not-italic;
+			quotes: none;
+			color: var(--wt-ink-muted);
+		}
+		#blog-hero hr.divider {
+			@apply hidden;
+		}
+	}
+}

@@ -1,0 +1,19 @@
+@layer layout {
+	@media screen {
+		.site-footer {
+			@apply mt-12 flex flex-wrap items-center justify-between gap-3 py-5 text-xs;
+			border-top: 1px solid var(--wt-border-subtle);
+			color: var(--wt-ink-subtle);
+		}
+		.site-footer .footer-nav {
+			@apply flex flex-wrap items-center gap-3 border-0 p-0;
+		}
+		.site-footer .footer-link {
+			@apply py-0.5 text-xs no-underline;
+			color: var(--wt-ink-muted);
+		}
+		.site-footer .footer-separator {
+			@apply hidden;
+		}
+	}
+}

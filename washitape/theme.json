@@ -1,0 +1,184 @@
+{
+	"name": "Washi Tape",
+	"tagline": "Torn paper edges, patterned masking tape and mounted photographs.",
+	"iconSet": "washitape",
+	"layout": {
+		"header": "split-bar",
+		"mobileNav": "bottom-sheet-drawer",
+		"toc": "rail-right",
+		"footnotes": "margin-right",
+		"topics": "sidebar-right",
+		"listing": "modular-cards",
+		"gallery": "masonry-editorial",
+		"directory": "plaque-grid",
+		"hero": "cover-split",
+		"footer": "split-bar",
+		"search": "editorial-modal",
+		"appendix": "colophon-grid",
+		"links": "highlighter-sweep"
+	},
+	"colors": {
+		"bg": {
+			"light": "251 249 245",
+			"dark": "24 25 41"
+		},
+		"text": {
+			"light": "36 38 55",
+			"dark": "242 240 234"
+		},
+		"link": {
+			"light": "38 86 140",
+			"dark": "142 194 244"
+		},
+		"accent": {
+			"light": "153 65 47",
+			"dark": "244 148 134"
+		},
+		"accent-2": {
+			"light": "30 95 104",
+			"dark": "134 210 178"
+		},
+		"quote": {
+			"light": "82 76 68",
+			"dark": "184 178 168"
+		}
+	},
+	"fonts": {
+		"sans-font-name": "Figtree",
+		"mono-font-name": "DM Mono",
+		"accent-font-name": "Zen Maru Gothic"
+	},
+	"normalOnly": [
+		"Zen Maru Gothic"
+	],
+	"shiki": {
+		"light": "github-light",
+		"dark": "github-dark-dimmed"
+	},
+	"og": {
+		"style": "craft",
+		"radius": 6,
+		"pattern": "none"
+	},
+	"notionColors": {
+		"ngray": {
+			"light": [
+				"#484a4f",
+				"#f2efe7",
+				"#e6e1d6"
+			],
+			"dark": [
+				"#c6c8ce",
+				"#1f2228",
+				"#2b2f38"
+			]
+		},
+		"nbrown": {
+			"light": [
+				"#69432a",
+				"#f7efe6",
+				"#ebdccb"
+			],
+			"dark": [
+				"#e0b698",
+				"#28211d",
+				"#382e28"
+			]
+		},
+		"norange": {
+			"light": [
+				"#8e4612",
+				"#faf0e4",
+				"#f0dec8"
+			],
+			"dark": [
+				"#f2b686",
+				"#2b221a",
+				"#3c2f23"
+			]
+		},
+		"nyellow": {
+			"light": [
+				"#6e5308",
+				"#f9f3db",
+				"#ede2b9"
+			],
+			"dark": [
+				"#ead082",
+				"#292519",
+				"#3a3422"
+			]
+		},
+		"ngreen": {
+			"light": [
+				"#1d5c40",
+				"#e8f3ec",
+				"#d2e7da"
+			],
+			"dark": [
+				"#8ad6b0",
+				"#182721",
+				"#21372e"
+			]
+		},
+		"nblue": {
+			"light": [
+				"#1c4f82",
+				"#e8f1fa",
+				"#d2e3f4"
+			],
+			"dark": [
+				"#90c4f0",
+				"#182432",
+				"#213347"
+			]
+		},
+		"npurple": {
+			"light": [
+				"#553a7d",
+				"#f0ebfa",
+				"#e0d6f2"
+			],
+			"dark": [
+				"#c6aee8",
+				"#221e30",
+				"#312a44"
+			]
+		},
+		"npink": {
+			"light": [
+				"#862b52",
+				"#f8ebf0",
+				"#ecd5de"
+			],
+			"dark": [
+				"#ec9ec0",
+				"#2b1d24",
+				"#3d2833"
+			]
+		},
+		"nred": {
+			"light": [
+				"#902626",
+				"#f9ebeb",
+				"#efd5d5"
+			],
+			"dark": [
+				"#f09a9a",
+				"#2d1d1e",
+				"#40282a"
+			]
+		}
+	},
+	"fontWeights": {
+		"DM Mono": [
+			400,
+			500
+		],
+		"Zen Maru Gothic": [
+			400,
+			500,
+			700
+		]
+	}
+}

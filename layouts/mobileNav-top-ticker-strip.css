@@ -1,0 +1,80 @@
+/* Use the header menu when the link strip would occupy several rows. */
+@layer layout {
+	@media screen {
+		@media (width < 32rem) {
+			#main-header { position: relative; }
+			#main-header:not(.menu-open) .nav-menu { display: none; }
+			#main-header.menu-open .nav-menu {
+				inset-block-start: 100%;
+				max-block-size: calc(100dvh - var(--wt-menu-top, 5rem) - .75rem);
+				overflow-y: auto;
+				mask-image: none;
+			}
+			#main-header.menu-open .nav-link {
+				padding: .75rem;
+				text-align: start;
+				line-height: 1.4;
+			}
+		}
+		@media (width < 22rem) {
+			#main-header > div:last-child {
+				display: grid;
+				grid-template-columns: repeat(2, 2.4rem);
+			}
+			#main-header > div:last-child :is([data-rss-feed-url], .search-btn, .theme-toggle-btn, #toggle-navigation-menu) {
+				block-size: 2.4rem;
+				inline-size: 2.4rem;
+			}
+		}
+		@media (32rem <= width < 40rem) {
+			mobile-button, #toggle-navigation-menu {
+				@apply hidden;
+			}
+			.site-header {
+				@apply flex-wrap pb-2;
+			}
+			.site-header > div:first-child {
+				@apply contents;
+			}
+			.site-header > div:first-child > a {
+				order: 1;
+				@apply min-w-0 flex-1;
+			}
+			.site-header > div:last-child {
+				order: 2;
+			}
+			.site-header .nav-menu {
+				order: 3;
+				@apply static mt-2 flex w-full basis-full flex-row flex-wrap items-center justify-start gap-x-2 gap-y-1 bg-transparent px-0 pt-2 pb-1 shadow-none;
+				border-top: 1px solid var(--wt-border-subtle);
+				text-wrap: pretty;
+			}
+			#main-header .nav-menu {
+				mask-image: none;
+				height: auto;
+				padding-inline: 0;
+			}
+			#main-header .nav-link {
+				display: flex;
+				align-items: center;
+				justify-content: center;
+				min-block-size: max(44px, 2.75rem);
+				flex: 1 0 max-content;
+				min-inline-size: min(100%, 5.2rem);
+				text-align: center;
+				text-wrap: balance;
+				max-inline-size: 100%;
+				overflow-wrap: anywhere;
+			}
+			.site-header .nav-link {
+				@apply max-w-full whitespace-normal px-1.5 py-1 text-xs font-medium no-underline;
+				color: var(--wt-ink-muted);
+				border-radius: var(--wt-radius-sm);
+			}
+			.site-header .nav-link[aria-current="page"] {
+				background: var(--theme-accent);
+				color: var(--wt-ink-on-accent);
+			}
+		}
+	}
+}

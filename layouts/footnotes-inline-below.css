@@ -1,0 +1,18 @@
+/* Inline End-of-Paragraph Footnote Cards (appears cleanly under each annotated block) */
+@layer layout {
+	@media screen {
+		.footnote-inline-note-tray {
+			@apply my-3 flex flex-col gap-2 py-2.5 ps-3.5 pe-3 text-[.85rem] leading-relaxed;
+			background: var(--wt-surface-1);
+			border-inline-start: 2px solid var(--theme-quote);
+			border-radius: 0 var(--wt-radius-sm) var(--wt-radius-sm) 0;
+			color: var(--wt-ink-muted);
+		}
+		.footnote-inline-item {
+			@apply transition-colors;
+		}
+		.footnote-inline-item.highlighted {
+			color: var(--wt-ink-primary);
+		}
+	}
+}

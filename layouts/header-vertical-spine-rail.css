@@ -1,0 +1,115 @@
+@layer layout {
+	@media screen {
+		.site-header {
+			@apply relative mb-8 flex items-center justify-between gap-3 pb-3;
+			border-bottom: 1px solid var(--wt-border-subtle);
+		}
+		.site-header > div:first-child {
+			@apply flex min-w-0 flex-1 items-center;
+		}
+		.site-header > div:last-child {
+			@apply flex shrink-0 items-center gap-1;
+		}
+		@media (min-width: 40rem) {
+			/* Use horizontal lines for shallow windows and extensive indexes. */
+			.site-header {
+				display: grid;
+				grid-template-columns: minmax(0, 1fr) auto;
+				gap: 0;
+			}
+			.site-header > div:first-child {
+				display: contents;
+			}
+			.site-header > div:first-child > a {
+				justify-self: start;
+				max-width: 100%;
+				padding-inline-end: 1rem;
+			}
+			.site-header > div:last-child {
+				grid-area: 1 / 2;
+			}
+			.site-header .nav-menu:has(> a) {
+				grid-column: 1 / -1;
+				@apply static mt-3 flex w-full flex-row flex-wrap items-center gap-x-5 gap-y-2 bg-transparent px-0 pt-3 pb-0 shadow-none;
+				border-top: 1px solid var(--wt-border-subtle);
+			}
+			.site-header .nav-menu:not(:has(> a)) {
+				display: none;
+			}
+			.site-header .nav-link {
+				@apply max-w-full px-1 py-1 text-sm font-medium no-underline transition-colors;
+				overflow-wrap: anywhere;
+				color: var(--wt-ink-muted);
+			}
+		}
+		@media (min-width: 64rem) and (min-height: 44rem) {
+			html:not(.wt-has-stacked-deck):not(:has(.site-header .nav-link:nth-child(7))) {
+				body {
+					display: grid;
+					grid-template-columns: 4.5rem minmax(0, 1fr);
+					grid-template-rows: 1fr auto;
+					column-gap: clamp(1.5rem, 4vw, 3.5rem);
+					align-items: start;
+					max-width: min(88rem, 100%);
+				}
+				.site-header {
+					grid-column: 1;
+					grid-row: 1 / -1;
+					@apply sticky top-4 mb-0 flex flex-col items-center border-b-0;
+					border-inline-end: 1px solid var(--wt-border-strong);
+					height: calc(100dvh - 2rem);
+				}
+				/* Scroll the title and index together. Leave reader controls in reach. */
+				.site-header > div:first-child {
+					@apply flex min-h-0 w-full flex-1 flex-col items-center gap-4;
+					overflow-y: auto;
+					scrollbar-width: thin;
+					scroll-padding-block: 0.5rem;
+					padding-block: 0.35rem;
+					/* Local washes cover the edge shadows until there is more text to scroll. */
+					background:
+						linear-gradient(var(--wt-surface-0) 50%, transparent) top / 100% 2rem local no-repeat,
+						linear-gradient(transparent, var(--wt-surface-0) 50%) bottom / 100% 2rem local no-repeat,
+						radial-gradient(ellipse at top, var(--wt-border-subtle), transparent 70%) top / 100% 0.8rem scroll no-repeat,
+						radial-gradient(ellipse at bottom, var(--wt-border-subtle), transparent 70%) bottom / 100% 0.8rem scroll no-repeat;
+				}
+				.site-header > div:first-child > a,
+				.site-header .nav-link {
+					writing-mode: vertical-rl;
+					text-orientation: mixed;
+					flex: none;
+					max-height: none;
+					white-space: nowrap;
+				}
+				.site-header > div:first-child > a {
+					@apply flex items-center gap-1.5 p-0;
+				}
+				.site-header > div:first-child > a > span:last-child {
+					@apply text-sm font-semibold tracking-wider;
+					text-wrap: nowrap;
+				}
+				.site-header .nav-menu:has(> a) {
+					@apply m-0 shrink-0 flex-col items-center gap-1 border-0 p-0;
+				}
+				.site-header .nav-link {
+					@apply px-2 py-1 text-xs font-medium;
+				}
+				.site-header > div:last-child {
+					@apply flex flex-col items-center gap-1 pt-3;
+					border-top: 1px solid var(--wt-border-subtle);
+				}
+				#main {
+					grid-column: 2;
+					grid-row: 1;
+					--wt-breakout-left: 0px;
+					@apply min-w-0 pt-4;
+				}
+				.site-footer {
+					grid-column: 2;
+					grid-row: 2;
+					@apply min-w-0;
+				}
+			}
+		}
+	}
+}

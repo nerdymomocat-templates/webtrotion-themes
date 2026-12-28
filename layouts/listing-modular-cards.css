@@ -1,0 +1,69 @@
+@layer layout {
+	@media screen {
+		ul:has(> li > .post-list-item),
+		ul:has(> .post-list-item),
+		#auto-recent-posts + section > ul {
+			@apply grid grid-cols-1 items-start gap-4 space-y-0;
+		}
+		@media (min-width: 48rem) {
+			ul:has(> li > .post-list-item),
+			ul:has(> .post-list-item),
+			#auto-recent-posts + section > ul {
+				grid-template-columns: repeat(2, minmax(0, 1fr));
+			}
+		}
+		@media (min-width: 96rem) {
+			ul:has(> li > .post-list-item),
+			ul:has(> .post-list-item),
+			#auto-recent-posts + section > ul {
+				grid-template-columns: repeat(3, minmax(0, 1fr));
+			}
+		}
+		ul:has(> li > .post-list-item) > li,
+		#auto-recent-posts + section > ul > li {
+			@apply m-0 min-w-0;
+		}
+		/* Force strict vertical flex-col & min-w-0 across ALL widths; natural height prevents empty void on short cards! */
+		:is(.post-list-item, #auto-recent-posts + section > ul > li) {
+			@apply flex min-w-0 flex-col flex-nowrap justify-start gap-2 overflow-hidden p-5;
+			background: var(--wt-surface-1);
+			border: 1px solid var(--wt-border-subtle);
+			border-radius: var(--wt-radius-md);
+			box-shadow: var(--wt-shadow-sm);
+			transition:
+				transform 180ms var(--wt-ease),
+				border-color 180ms var(--wt-ease),
+				box-shadow 180ms var(--wt-ease);
+		}
+		:is(.post-list-item, #auto-recent-posts + section > ul > li) > * {
+			@apply min-w-0 max-w-full;
+		}
+		:is(.post-list-item, #auto-recent-posts + section > ul > li):hover {
+			border-color: var(--wt-border-strong);
+			box-shadow: var(--wt-shadow-md);
+		}
+		:is(.post-list-item, #auto-recent-posts + section > ul > li) .post-card-date {
+			@apply text-xs;
+			color: var(--wt-ink-subtle);
+		}
+		:is(.post-list-item, #auto-recent-posts + section > ul > li) > :is(h2, h3, h4) {
+			font-family: var(--wt-font-display);
+			@apply text-lg font-semibold leading-snug tracking-tight;
+		}
+		:is(.post-list-item, #auto-recent-posts + section > ul > li) .site-page-link {
+			@apply no-underline;
+			color: var(--wt-ink-primary);
+		}
+		:is(.post-list-item, #auto-recent-posts + section > ul > li) > q {
+			@apply basis-auto text-sm leading-relaxed not-italic;
+			quotes: none;
+			color: var(--wt-ink-muted);
+		}
+		:is(.post-list-item, #auto-recent-posts + section > ul > li) > div:has(.notion-tag) {
+			@apply mt-auto flex flex-wrap items-center gap-1.5 pt-2;
+		}
+		:is(.post-list-item, #auto-recent-posts + section > ul > li) > div:has(.notion-tag) > svg {
+			@apply hidden;
+		}
+	}
+}

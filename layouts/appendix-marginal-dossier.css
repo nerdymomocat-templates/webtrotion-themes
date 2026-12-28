@@ -1,0 +1,34 @@
+/* Appendix Placement 3: Asymmetric Left-Labeled Marginal Dossier (Title Left, Content Right) */
+@layer layout {
+	@media screen {
+		.post-body > .auto-imported-section,
+		article > div > aside.auto-imported-section {
+			@apply mt-8 pt-6;
+			border-top: 1px solid var(--wt-border-strong);
+		}
+		.post-body > .auto-imported-section > hr.divider,
+		article > div > aside.auto-imported-section > hr.divider {
+			@apply hidden;
+		}
+		@media (min-width: 52rem) {
+			.post-body > .auto-imported-section,
+			article > div > aside.auto-imported-section {
+				display: grid;
+				grid-template-columns: 11.5rem minmax(0, 1fr);
+				column-gap: 2rem;
+				align-items: start;
+			}
+			.post-body > .auto-imported-section > h2,
+			article > div > aside.auto-imported-section > h2 {
+				grid-column: 1;
+				@apply m-0 pt-1 text-xs font-semibold uppercase tracking-widest;
+				color: var(--wt-ink-subtle);
+			}
+			.post-body > .auto-imported-section > :not(h2):not(hr),
+			article > div > aside.auto-imported-section > :not(h2):not(hr) {
+				grid-column: 2;
+				@apply min-w-0;
+			}
+		}
+	}
+}

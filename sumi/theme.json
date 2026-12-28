@@ -1,0 +1,175 @@
+{
+	"name": "Sumi",
+	"tagline": "Brush-drawn bamboo, vertical dates and vermilion seals on warm paper.",
+	"iconSet": "sumi",
+	"layout": {
+		"header": "vertical-spine-rail",
+		"mobileNav": "full-screen-index",
+		"toc": "rail-right",
+		"footnotes": "scholia-left-gloss",
+		"topics": "bottom-band",
+		"listing": "editorial-stack",
+		"gallery": "staggered-plates",
+		"directory": "compact-index",
+		"hero": "vertical-title-plate",
+		"footer": "minimal-band",
+		"search": "editorial-modal",
+		"appendix": "library-checkout-cards",
+		"links": "editorial-hairline"
+	},
+	"colors": {
+		"bg": {
+			"light": "247 245 239",
+			"dark": "18 21 22"
+		},
+		"text": {
+			"light": "34 36 33",
+			"dark": "238 231 220"
+		},
+		"link": {
+			"light": "142 42 25",
+			"dark": "238 130 108"
+		},
+		"accent": {
+			"light": "169 55 35",
+			"dark": "236 122 96"
+		},
+		"accent-2": {
+			"light": "48 76 70",
+			"dark": "152 192 178"
+		},
+		"quote": {
+			"light": "136 52 38",
+			"dark": "228 162 104"
+		}
+	},
+	"fonts": {
+		"sans-font-name": "Noto Serif JP",
+		"mono-font-name": "Noto Sans Mono",
+		"accent-font-name": "Shippori Mincho"
+	},
+	"normalOnly": [
+		"Noto Sans Mono",
+		"Noto Serif JP",
+		"Shippori Mincho"
+	],
+	"shiki": {
+		"light": "rose-pine-dawn",
+		"dark": "rose-pine-moon"
+	},
+	"og": {
+		"style": "washi",
+		"radius": 0,
+		"pattern": "none"
+	},
+	"notionColors": {
+		"ngray": {
+			"light": [
+				"#4f4a43",
+				"#ede7db",
+				"#e2dacb"
+			],
+			"dark": [
+				"#c7bfb3",
+				"#26231f",
+				"#332f2a"
+			]
+		},
+		"nbrown": {
+			"light": [
+				"#6e452e",
+				"#f2e8df",
+				"#e6d7c9"
+			],
+			"dark": [
+				"#deb299",
+				"#2b221c",
+				"#3b2e26"
+			]
+		},
+		"norange": {
+			"light": [
+				"#8f4a14",
+				"#f5eadc",
+				"#ebd9c3"
+			],
+			"dark": [
+				"#ebb485",
+				"#2e2319",
+				"#3f3021"
+			]
+		},
+		"nyellow": {
+			"light": [
+				"#75560c",
+				"#f5eed9",
+				"#eae0bf"
+			],
+			"dark": [
+				"#e6cc85",
+				"#2c271a",
+				"#3d3623"
+			]
+		},
+		"ngreen": {
+			"light": [
+				"#2a5c44",
+				"#e6efe8",
+				"#d3e3d7"
+			],
+			"dark": [
+				"#92cca9",
+				"#1c2922",
+				"#25382e"
+			]
+		},
+		"nblue": {
+			"light": [
+				"#255273",
+				"#e6eef4",
+				"#d2e0eb"
+			],
+			"dark": [
+				"#96c2e3",
+				"#1b2630",
+				"#243342"
+			]
+		},
+		"npurple": {
+			"light": [
+				"#5a3e73",
+				"#ede8f2",
+				"#ded5e8"
+			],
+			"dark": [
+				"#c4aedb",
+				"#26202e",
+				"#342b40"
+			]
+		},
+		"npink": {
+			"light": [
+				"#873154",
+				"#f3e7ec",
+				"#e8d3dc"
+			],
+			"dark": [
+				"#e6a3be",
+				"#2e1e25",
+				"#3f2932"
+			]
+		},
+		"nred": {
+			"light": [
+				"#942c24",
+				"#f5e6e4",
+				"#ebd2cf"
+			],
+			"dark": [
+				"#eb9e96",
+				"#301d1c",
+				"#422725"
+			]
+		}
+	}
+}

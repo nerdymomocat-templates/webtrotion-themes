@@ -1,0 +1,177 @@
+{
+	"name": "Bauhaus",
+	"tagline": "Weimar & Dessau 1923 geometric constructivism — structural 3px primary beams, geometric section badges, and crisp asymmetric grids.",
+	"iconSet": "bauhaus",
+	"layout": {
+		"header": "corner-brackets-hud",
+		"mobileNav": "full-screen-index",
+		"toc": "top-ribbon",
+		"footnotes": "margin-left",
+		"topics": "top-strip",
+		"listing": "modular-cards",
+		"gallery": "bento-mosaic",
+		"directory": "plaque-grid",
+		"hero": "poster-type",
+		"footer": "split-bar",
+		"search": "top-sheet",
+		"appendix": "marginal-dossier",
+		"links": "ink-stamp-invert"
+	},
+	"colors": {
+		"bg": {
+			"light": "249 246 235",
+			"dark": "25 23 21"
+		},
+		"text": {
+			"light": "18 18 20",
+			"dark": "242 239 232"
+		},
+		"link": {
+			"light": "23 63 153",
+			"dark": "137 179 255"
+		},
+		"accent": {
+			"light": "189 39 24",
+			"dark": "255 110 85"
+		},
+		"accent-2": {
+			"light": "138 102 8",
+			"dark": "244 204 72"
+		},
+		"quote": {
+			"light": "126 88 12",
+			"dark": "238 196 86"
+		}
+	},
+	"fonts": {
+		"sans-font-name": "Jost",
+		"mono-font-name": "DM Mono",
+		"accent-font-name": "Jost"
+	},
+	"normalOnly": [],
+	"shiki": {
+		"light": "github-light",
+		"dark": "github-dark"
+	},
+	"og": {
+		"style": "swiss",
+		"radius": 0,
+		"pattern": "grid"
+	},
+	"notionColors": {
+		"ngray": {
+			"light": [
+				"#424246",
+				"#ece8de",
+				"#dfd9cc"
+			],
+			"dark": [
+				"#c4c2bc",
+				"#222226",
+				"#303036"
+			]
+		},
+		"nbrown": {
+			"light": [
+				"#66402a",
+				"#f4eae0",
+				"#e7d8c8"
+			],
+			"dark": [
+				"#deb398",
+				"#2a221d",
+				"#3a2f28"
+			]
+		},
+		"norange": {
+			"light": [
+				"#8e440c",
+				"#f8ebda",
+				"#eed8be"
+			],
+			"dark": [
+				"#f2b27e",
+				"#2d2219",
+				"#3e3023"
+			]
+		},
+		"nyellow": {
+			"light": [
+				"#6c5008",
+				"#f7f0d2",
+				"#eae0b0"
+			],
+			"dark": [
+				"#ead076",
+				"#2a2617",
+				"#3b3520"
+			]
+		},
+		"ngreen": {
+			"light": [
+				"#185a3a",
+				"#e4f0e8",
+				"#cde2d4"
+			],
+			"dark": [
+				"#84d2a6",
+				"#182820",
+				"#22382d"
+			]
+		},
+		"nblue": {
+			"light": [
+				"#164a84",
+				"#e4edf8",
+				"#ccddf2"
+			],
+			"dark": [
+				"#8ec2f4",
+				"#182332",
+				"#223146"
+			]
+		},
+		"npurple": {
+			"light": [
+				"#54347c",
+				"#eee8f6",
+				"#ded4ec"
+			],
+			"dark": [
+				"#c4aae8",
+				"#231d2e",
+				"#322942"
+			]
+		},
+		"npink": {
+			"light": [
+				"#88244c",
+				"#f7e6ed",
+				"#ebd0dc"
+			],
+			"dark": [
+				"#ee9cbe",
+				"#2e1c24",
+				"#402732"
+			]
+		},
+		"nred": {
+			"light": [
+				"#942020",
+				"#f8e6e6",
+				"#efd0d0"
+			],
+			"dark": [
+				"#f29696",
+				"#301b1c",
+				"#422526"
+			]
+		}
+	},
+	"fontWeights": {
+		"DM Mono": [
+			400,
+			500
+		]
+	}
+}

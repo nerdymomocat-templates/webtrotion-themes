@@ -1,0 +1,48 @@
+@layer layout {
+	@media screen {
+		.site-header {
+			@apply mb-10 flex items-center justify-between gap-3 pb-3;
+			border-bottom: 1px solid var(--wt-border-subtle);
+		}
+		.site-header > div:first-child {
+			@apply flex min-w-0 flex-1 flex-row items-center gap-3;
+		}
+		.site-header > div:last-child {
+			@apply flex shrink-0 items-center gap-1;
+		}
+		@media (min-width: 40rem) {
+			.site-header > div:first-child > a > span:last-child {
+				@apply max-w-[11rem] text-sm lg:max-w-none;
+			}
+			.site-header .nav-menu {
+				@apply static m-0 flex flex-nowrap items-center gap-3 bg-transparent p-0 shadow-none;
+			}
+			.site-header .nav-link {
+				@apply whitespace-nowrap px-1 py-1 text-xs font-medium no-underline lg:text-sm;
+				color: var(--wt-ink-muted);
+			}
+			.site-header .nav-link[aria-current="page"],
+			.site-header .nav-link:hover {
+				color: var(--wt-ink-primary);
+			}
+		}
+		/* Compact architectural floating bottom dock on desktop only (and paused in stacked-panes mode) */
+		@media (min-width: 64rem) {
+			html:not([data-wt-reading-nav="stacked"]) .site-header {
+				@apply fixed inset-x-0 bottom-2.5 z-40 mx-auto mb-0 w-fit max-w-[calc(100vw-2rem)] border px-3.5 py-1;
+				background: color-mix(in srgb, var(--wt-surface-popover) 90%, transparent);
+				backdrop-filter: blur(18px) saturate(1.3);
+				border-color: var(--wt-border-strong);
+				border-radius: var(--wt-radius-pill);
+				box-shadow: var(--wt-shadow-popover);
+			}
+			html:not([data-wt-reading-nav="stacked"]) #main {
+				padding-top: 1.5rem;
+				padding-bottom: 7rem;
+			}
+			html:not([data-wt-reading-nav="stacked"]) .site-footer {
+				padding-bottom: 6.75rem;
+			}
+		}
+	}
+}

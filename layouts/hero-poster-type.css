@@ -1,0 +1,42 @@
+@layer layout {
+	@media screen {
+		#blog-hero {
+			@apply mb-10 pb-6 text-left;
+			border-bottom: 2px solid var(--wt-border-strong);
+		}
+		#blog-hero h1.title {
+			font-size: var(--wt-text-poster);
+			line-height: 1.08;
+			letter-spacing: -0.03em;
+		}
+		#blog-hero q {
+			@apply mt-3 max-w-2xl text-base leading-relaxed not-italic;
+			quotes: none;
+			color: var(--wt-ink-muted);
+		}
+		#blog-hero .cover-hero-container {
+			@apply relative overflow-hidden p-0;
+			border-radius: var(--wt-radius-sm);
+			border: 1px solid var(--wt-border-strong);
+		}
+		#blog-hero .cover-hero-image {
+			@apply absolute inset-0 z-0 h-full w-full object-cover opacity-100;
+		}
+		#blog-hero .cover-hero-tint {
+			@apply absolute inset-0 z-1 block;
+			background: linear-gradient(
+				180deg,
+				color-mix(in srgb, var(--wt-surface-0) 56%, transparent) 0%,
+				color-mix(in srgb, var(--wt-surface-0) 86%, transparent) 65%,
+				color-mix(in srgb, var(--wt-surface-0) 95%, transparent) 100%
+			);
+		}
+		#blog-hero .cover-hero-content {
+			@apply relative z-2;
+			padding: clamp(.95rem, 4.5vw, 2.65rem);
+		}
+		#blog-hero hr.divider {
+			@apply hidden;
+		}
+	}
+}

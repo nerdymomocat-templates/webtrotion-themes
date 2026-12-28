@@ -1,0 +1,13 @@
+@layer layout {
+	@media screen {
+		:root {
+			--wt-search-radius: var(--wt-radius-sm);
+			--wt-search-border: 2px solid var(--wt-border-strong);
+			--wt-search-width: min(44rem, calc(100vw - 2rem));
+			--wt-search-height: min(38rem, calc(100dvh - 5rem));
+		}
+		site-search dialog.pf-modal[open] {
+			@apply mx-auto my-auto;
+		}
+	}
+}

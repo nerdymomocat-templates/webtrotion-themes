@@ -1,0 +1,99 @@
+/* Top Sticky Moving-Line Chapter Ribbon TOC (works on both Desktop & Mobile!) */
+@layer layout {
+	@media screen {
+		html.wt-has-toc-ribbon .toc-container,
+		html.wt-has-toc-ribbon #show-bottom-toc {
+			@apply hidden;
+		}
+		.wt-toc-ribbon {
+			@apply sticky top-0 z-30 my-6 w-full;
+			background: var(--wt-surface-0);
+			border-top: 1px solid var(--wt-border-subtle);
+			border-bottom: 1px solid var(--wt-border-strong);
+		}
+		html[data-wt-header="floating-pill"] .wt-toc-ribbon {
+			top: 4.75rem;
+		}
+		@media (min-width: 48rem) {
+			.wt-toc-ribbon {
+				margin-inline: calc(-1 * min(var(--wt-gutter), 1.65rem));
+				padding-inline: min(var(--wt-gutter), 1.65rem);
+				width: calc(100% + 2 * min(var(--wt-gutter), 1.65rem));
+			}
+		}
+		#main .wt-toc-ribbon-track {
+			@apply relative flex items-stretch overflow-hidden;
+			mask-image: none;
+		}
+		#main .wt-ribbon-step {
+			flex: 0 0 2rem;
+			width: 2rem;
+			z-index: 2;
+			background: var(--wt-surface-0);
+			color: var(--wt-ink-primary);
+			cursor: pointer;
+			&:first-child { border-inline-end: 1px solid var(--wt-border-subtle); }
+			&:last-child { border-inline-start: 1px solid var(--wt-border-subtle); }
+			&::before {
+				content: "";
+				display: inline-block;
+				width: .45rem;
+				height: .45rem;
+				border-top: 2px solid;
+				border-right: 2px solid;
+				transform: rotate(45deg);
+			}
+			&:first-child::before { transform: rotate(-135deg); }
+			&:disabled { opacity: .35; cursor: default; }
+			&:dir(rtl) { scale: -1 1; }
+			&:focus-visible { outline: 2px solid var(--theme-link); outline-offset: -3px; }
+		}
+		#main .wt-toc-ribbon-list {
+			min-width: 0;
+			flex: 1;
+			padding-inline: .5rem;
+			scroll-padding-inline: .5rem;
+			mask-image: linear-gradient(90deg, currentColor 91%, transparent);
+			&:focus-within, &:has(+ button:disabled), &:has(+ button[hidden]) { mask-image: none; }
+		}
+		.wt-toc-ribbon-list {
+			@apply relative flex items-center gap-5 overflow-x-auto py-0.5 ps-3 pe-10;
+			scrollbar-width: none;
+			scroll-padding-inline: 1.25rem 3rem;
+			overscroll-behavior-inline: contain;
+		}
+		.wt-toc-ribbon .pagefind-highlight {
+			border-bottom: 0;
+		}
+		.wt-toc-ribbon-list::-webkit-scrollbar {
+			display: none;
+		}
+		.wt-toc-ribbon-track:focus-within {
+			mask-image: none;
+		}
+		.wt-toc-ribbon-item {
+			display: inline-flex;
+			align-items: center;
+			min-height: 2.5rem;
+			scroll-margin-inline: .35rem;
+			@apply shrink-0 whitespace-nowrap text-xs font-medium no-underline transition-colors;
+			color: var(--wt-ink-muted);
+		}
+		.wt-toc-ribbon-item:hover,
+		.wt-toc-ribbon-item.wt-is-active {
+			color: var(--wt-ink-primary);
+		}
+		.wt-toc-ribbon-indicator {
+			@apply pointer-events-none absolute bottom-0 left-0 h-0.5;
+			background: var(--theme-accent);
+			transition:
+				transform 220ms var(--wt-ease),
+				width 220ms var(--wt-ease);
+		}
+		.wt-toc-ribbon-progress {
+			@apply h-[2px] w-full origin-left;
+			background: color-mix(in srgb, var(--theme-accent) 45%, transparent);
+			transform: scaleX(0);
+		}
+	}
+}

@@ -1,0 +1,177 @@
+{
+	"name": "Risograph",
+	"tagline": "Independent 2-ink risograph zine press — translucent fluorescent rose & federal cobalt drums misregistered over warm uncoated paper with saddle-stitch staples and halftone plates.",
+	"iconSet": "risograph",
+	"layout": {
+		"header": "centered-masthead",
+		"mobileNav": "full-screen-index",
+		"toc": "collapsible-top-drawer",
+		"footnotes": "index-cards-below",
+		"topics": "bottom-band",
+		"listing": "indexed-catalog",
+		"gallery": "masonry-editorial",
+		"directory": "plaque-grid",
+		"hero": "poster-type",
+		"footer": "stacked-colophon",
+		"search": "top-sheet",
+		"appendix": "colophon-grid",
+		"links": "highlighter-sweep"
+	},
+	"colors": {
+		"bg": {
+			"light": "252 246 234",
+			"dark": "20 23 44"
+		},
+		"text": {
+			"light": "24 30 56",
+			"dark": "238 236 244"
+		},
+		"link": {
+			"light": "26 60 174",
+			"dark": "142 176 255"
+		},
+		"accent": {
+			"light": "187 28 114",
+			"dark": "242 114 221"
+		},
+		"accent-2": {
+			"light": "20 68 178",
+			"dark": "124 176 255"
+		},
+		"quote": {
+			"light": "158 32 88",
+			"dark": "244 134 182"
+		}
+	},
+	"fonts": {
+		"sans-font-name": "Karla",
+		"mono-font-name": "Space Mono",
+		"accent-font-name": "Archivo Narrow"
+	},
+	"normalOnly": [],
+	"shiki": {
+		"light": "rose-pine-dawn",
+		"dark": "dracula"
+	},
+	"og": {
+		"style": "brutal",
+		"radius": 0,
+		"pattern": "dots"
+	},
+	"notionColors": {
+		"ngray": {
+			"light": [
+				"#3e4359",
+				"#efe9de",
+				"#e2dacb"
+			],
+			"dark": [
+				"#c4c7d6",
+				"#222533",
+				"#2f3346"
+			]
+		},
+		"nbrown": {
+			"light": [
+				"#68402d",
+				"#f5e9e0",
+				"#e9d7ca"
+			],
+			"dark": [
+				"#e0b29b",
+				"#2a2220",
+				"#3a2e2c"
+			]
+		},
+		"norange": {
+			"light": [
+				"#8f420e",
+				"#f9ead9",
+				"#f0d7bd"
+			],
+			"dark": [
+				"#f2b280",
+				"#2d231c",
+				"#3e3026"
+			]
+		},
+		"nyellow": {
+			"light": [
+				"#6e5108",
+				"#f8f0d4",
+				"#ece0b4"
+			],
+			"dark": [
+				"#ead07e",
+				"#2b281c",
+				"#3c3726"
+			]
+		},
+		"ngreen": {
+			"light": [
+				"#185b3f",
+				"#e5f1ea",
+				"#cde3d6"
+			],
+			"dark": [
+				"#84d4ab",
+				"#182924",
+				"#213a32"
+			]
+		},
+		"nblue": {
+			"light": [
+				"#17488a",
+				"#e5eef9",
+				"#cde0f5"
+			],
+			"dark": [
+				"#8ec2fa",
+				"#182438",
+				"#21324e"
+			]
+		},
+		"npurple": {
+			"light": [
+				"#553288",
+				"#efe8f8",
+				"#dfd3f2"
+			],
+			"dark": [
+				"#c6aaf2",
+				"#241e36",
+				"#332a4c"
+			]
+		},
+		"npink": {
+			"light": [
+				"#8c1c54",
+				"#f8e6ef",
+				"#efd0df"
+			],
+			"dark": [
+				"#f29ac2",
+				"#2f1c29",
+				"#42273a"
+			]
+		},
+		"nred": {
+			"light": [
+				"#962026",
+				"#f9e6e7",
+				"#f0ced0"
+			],
+			"dark": [
+				"#f4969a",
+				"#311c21",
+				"#44262d"
+			]
+		}
+	},
+	"fontWeights": {
+		"Space Mono": [
+			400,
+			700
+		]
+	}
+}

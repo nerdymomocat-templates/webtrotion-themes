@@ -1,0 +1,24 @@
+@layer layout {
+	@media screen {
+		.post-body .footnote-margin-note {
+			@apply py-1.5 ps-3 text-[.85rem] leading-relaxed;
+			border-inline-start: 2px solid var(--wt-border-subtle);
+			color: var(--wt-ink-muted);
+			margin-inline-start: var(--wt-note-gap);
+			width: var(--wt-note-width);
+			overflow-wrap: anywhere;
+		}
+		@media (80rem <= width <= 86rem) {
+			.post-body .footnote-margin-note {
+				margin-inline-start: clamp(0.75rem, 50vw - 39.25rem, 1.25rem);
+				width: 10rem;
+			}
+		}
+		.post-body .footnote-margin-note.highlighted {
+			border-inline-start-color: var(--theme-accent);
+			color: var(--wt-ink-primary);
+			background: var(--wt-surface-accent);
+			border-radius: 0 var(--wt-radius-sm) var(--wt-radius-sm) 0;
+		}
+	}
+}

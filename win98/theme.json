@@ -1,0 +1,181 @@
+{
+	"name": "Win 98",
+	"tagline": "1998 Classic Workstation SE desktop — raised 3D bevels, bottom Start taskbar, blue-gradient MDI windows, and sunken document wells.",
+	"iconSet": "win98",
+	"layout": {
+		"header": "bottom-dock",
+		"mobileNav": "dropdown-card",
+		"toc": "tree-outline-rail",
+		"footnotes": "inline-below",
+		"topics": "sidebar-right",
+		"listing": "archival-file-drawer",
+		"gallery": "uniform-grid",
+		"directory": "ledger-table",
+		"hero": "academic-title",
+		"footer": "status-strip",
+		"search": "command-center",
+		"appendix": "terminal-tree",
+		"links": "os-hypertext-key"
+	},
+	"colors": {
+		"bg": {
+			"light": "226 227 223",
+			"dark": "28 34 44"
+		},
+		"text": {
+			"light": "16 18 22",
+			"dark": "240 242 246"
+		},
+		"link": {
+			"light": "14 54 148",
+			"dark": "134 188 255"
+		},
+		"accent": {
+			"light": "12 50 126",
+			"dark": "131 190 255"
+		},
+		"accent-2": {
+			"light": "18 96 96",
+			"dark": "104 206 208"
+		},
+		"quote": {
+			"light": "28 84 96",
+			"dark": "140 202 218"
+		}
+	},
+	"fonts": {
+		"sans-font-name": "Arimo",
+		"mono-font-name": "Cousine",
+		"accent-font-name": "Arimo"
+	},
+	"normalOnly": [],
+	"shiki": {
+		"light": "github-light",
+		"dark": "github-dark"
+	},
+	"og": {
+		"style": "brutal",
+		"radius": 0,
+		"pattern": "none"
+	},
+	"notionColors": {
+		"ngray": {
+			"light": [
+				"#3e4046",
+				"#dcdcd8",
+				"#cfcfca"
+			],
+			"dark": [
+				"#c2c6ce",
+				"#22262e",
+				"#303642"
+			]
+		},
+		"nbrown": {
+			"light": [
+				"#623d28",
+				"#e8dfd8",
+				"#dcd0c6"
+			],
+			"dark": [
+				"#deb49a",
+				"#2b2422",
+				"#3b312e"
+			]
+		},
+		"norange": {
+			"light": [
+				"#8b420c",
+				"#eee2d5",
+				"#e2d1be"
+			],
+			"dark": [
+				"#f0b484",
+				"#2e251e",
+				"#403329"
+			]
+		},
+		"nyellow": {
+			"light": [
+				"#684e06",
+				"#ece6cd",
+				"#dfd7b2"
+			],
+			"dark": [
+				"#e8ce82",
+				"#2c291e",
+				"#3e3929"
+			]
+		},
+		"ngreen": {
+			"light": [
+				"#18563a",
+				"#dae8df",
+				"#c6dbce"
+			],
+			"dark": [
+				"#86d2aa",
+				"#1a2b25",
+				"#243c34"
+			]
+		},
+		"nblue": {
+			"light": [
+				"#144880",
+				"#dbe6f2",
+				"#c6d7eb"
+			],
+			"dark": [
+				"#8ec2f0",
+				"#1a2636",
+				"#24354c"
+			]
+		},
+		"npurple": {
+			"light": [
+				"#50347a",
+				"#e4dff0",
+				"#d4cde6"
+			],
+			"dark": [
+				"#c4ace8",
+				"#262034",
+				"#352d48"
+			]
+		},
+		"npink": {
+			"light": [
+				"#82264e",
+				"#ecdde4",
+				"#dfcad4"
+			],
+			"dark": [
+				"#ea9ec2",
+				"#2f1f2a",
+				"#422b3a"
+			]
+		},
+		"nred": {
+			"light": [
+				"#8e2020",
+				"#eedddd",
+				"#e2c8c8"
+			],
+			"dark": [
+				"#ef9898",
+				"#321f22",
+				"#452b2f"
+			]
+		}
+	},
+	"fontWeights": {
+		"Cousine": [
+			400,
+			700
+		],
+		"Arimo": [
+			400,
+			700
+		]
+	}
+}

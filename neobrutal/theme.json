@@ -1,0 +1,180 @@
+{
+	"name": "Neo-Brutal",
+	"tagline": "Gumroad & Figma Config tactile die-cut sticker sheet — tilted keycap nav buttons, luggage-tag eyelets, 12-point starburst badges, dual-tone offset slabs & spring-detent physics.",
+	"iconSet": "neobrutal",
+	"layout": {
+		"header": "os-menubar",
+		"mobileNav": "full-screen-index",
+		"toc": "collapsible-top-drawer",
+		"footnotes": "inline-below",
+		"topics": "top-strip",
+		"listing": "modular-cards",
+		"gallery": "uniform-grid",
+		"directory": "plaque-grid",
+		"hero": "poster-type",
+		"footer": "status-strip",
+		"search": "top-sheet",
+		"appendix": "colophon-grid",
+		"links": "highlighter-sweep"
+	},
+	"colors": {
+		"bg": {
+			"light": "255 250 241",
+			"dark": "26 20 30"
+		},
+		"text": {
+			"light": "16 16 18",
+			"dark": "246 245 240"
+		},
+		"link": {
+			"light": "135 23 99",
+			"dark": "255 148 221"
+		},
+		"accent": {
+			"light": "207 247 76",
+			"dark": "216 248 82"
+		},
+		"accent-2": {
+			"light": "16 16 18",
+			"dark": "255 144 232"
+		},
+		"quote": {
+			"light": "132 32 88",
+			"dark": "248 158 214"
+		}
+	},
+	"fonts": {
+		"sans-font-name": "Space Grotesk",
+		"mono-font-name": "Space Mono",
+		"accent-font-name": "Syne"
+	},
+	"normalOnly": [
+		"Space Grotesk",
+		"Syne"
+	],
+	"shiki": {
+		"light": "github-light",
+		"dark": "dracula"
+	},
+	"og": {
+		"style": "brutal",
+		"radius": 4,
+		"pattern": "dots"
+	},
+	"notionColors": {
+		"ngray": {
+			"light": [
+				"#323236",
+				"#f0eee6",
+				"#e4e0d5"
+			],
+			"dark": [
+				"#cbc9c0",
+				"#222226",
+				"#2e2e34"
+			]
+		},
+		"nbrown": {
+			"light": [
+				"#633920",
+				"#f7ece4",
+				"#edd9cb"
+			],
+			"dark": [
+				"#e5b599",
+				"#2b2019",
+				"#3b2c22"
+			]
+		},
+		"norange": {
+			"light": [
+				"#8f3e08",
+				"#fceee0",
+				"#f7dbc0"
+			],
+			"dark": [
+				"#fab073",
+				"#2e2015",
+				"#402c1c"
+			]
+		},
+		"nyellow": {
+			"light": [
+				"#694e00",
+				"#faf5cc",
+				"#f2e89d"
+			],
+			"dark": [
+				"#f0da6c",
+				"#2a2614",
+				"#3b351a"
+			]
+		},
+		"ngreen": {
+			"light": [
+				"#145932",
+				"#e4f5ea",
+				"#c8ebd4"
+			],
+			"dark": [
+				"#7de0a6",
+				"#16291e",
+				"#1e3a2a"
+			]
+		},
+		"nblue": {
+			"light": [
+				"#124a87",
+				"#e6f1fc",
+				"#cbe1f8"
+			],
+			"dark": [
+				"#8bc4fa",
+				"#162333",
+				"#1e3147"
+			]
+		},
+		"npurple": {
+			"light": [
+				"#532b8c",
+				"#f1eafc",
+				"#dfd2f7"
+			],
+			"dark": [
+				"#caa8fa",
+				"#241b33",
+				"#322547"
+			]
+		},
+		"npink": {
+			"light": [
+				"#8c1c5a",
+				"#fceaf4",
+				"#f7cfe5"
+			],
+			"dark": [
+				"#fa9ad0",
+				"#2f1926",
+				"#422234"
+			]
+		},
+		"nred": {
+			"light": [
+				"#961a1a",
+				"#fce8e8",
+				"#f7cccc"
+			],
+			"dark": [
+				"#fa9393",
+				"#301919",
+				"#422222"
+			]
+		}
+	},
+	"fontWeights": {
+		"Space Mono": [
+			400,
+			700
+		]
+	}
+}

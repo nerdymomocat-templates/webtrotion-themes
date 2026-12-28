@@ -1,0 +1,62 @@
+@layer layout {
+	@media screen {
+		ul:has(> li > .post-list-item),
+		ul:has(> .post-list-item),
+		#auto-recent-posts + section > ul {
+			counter-reset: wt-index;
+		}
+		:is(.post-list-item, #auto-recent-posts + section > ul > li) {
+			counter-increment: wt-index;
+			@apply relative grid grid-cols-1 gap-x-6 gap-y-1.5 py-6;
+			border-top: 1px solid var(--wt-border-strong);
+		}
+		@media (min-width: 40rem) {
+			:is(.post-list-item, #auto-recent-posts + section > ul > li) {
+				grid-template-columns: 4.5rem minmax(0, 1fr);
+				align-items: start;
+			}
+			:is(.post-list-item, #auto-recent-posts + section > ul > li)::before {
+				content: counter(wt-index, decimal-leading-zero);
+				grid-column: 1;
+				grid-row: 1 / span 4;
+				font-family: var(--wt-font-display);
+				@apply text-2xl font-bold leading-none tabular-nums;
+				color: var(--theme-accent);
+			}
+			:is(.post-list-item, #auto-recent-posts + section > ul > li) > * {
+				grid-column: 2;
+			}
+		}
+		@media (max-width: 39.99rem) {
+			:is(.post-list-item, #auto-recent-posts + section > ul > li)::before {
+				content: counter(wt-index, decimal-leading-zero);
+				font-family: var(--wt-font-display);
+				@apply text-sm font-bold tabular-nums;
+				color: var(--theme-accent);
+			}
+		}
+		:is(.post-list-item, #auto-recent-posts + section > ul > li) > :is(h2, h3, h4) {
+			font-family: var(--wt-font-display);
+			@apply text-2xl font-bold leading-tight tracking-tight;
+		}
+		:is(.post-list-item, #auto-recent-posts + section > ul > li) .site-page-link {
+			@apply no-underline;
+			color: var(--wt-ink-primary);
+		}
+		:is(.post-list-item, #auto-recent-posts + section > ul > li) > q {
+			@apply text-sm leading-relaxed not-italic;
+			quotes: none;
+			color: var(--wt-ink-muted);
+		}
+		:is(.post-list-item, #auto-recent-posts + section > ul > li) .post-card-date {
+			@apply font-mono text-xs uppercase tracking-wider;
+			color: var(--wt-ink-subtle);
+		}
+		:is(.post-list-item, #auto-recent-posts + section > ul > li) > div:has(.notion-tag) {
+			@apply mt-1 flex flex-wrap items-center gap-1.5;
+		}
+		:is(.post-list-item, #auto-recent-posts + section > ul > li) > div:has(.notion-tag) > svg {
+			@apply hidden;
+		}
+	}
+}

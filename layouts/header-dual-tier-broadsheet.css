@@ -1,0 +1,59 @@
+/* Dual-Tier Broadsheet Masthead — nameplate crown flanked by hairlines + full-width ruled section nav bar */
+@layer layout {
+	@media screen {
+		.site-header {
+			@apply relative mb-10 flex flex-col items-stretch gap-3 pb-0;
+			border-bottom: 3px double var(--wt-border-strong);
+		}
+		.site-header > div:first-child {
+			@apply flex w-full flex-col items-center gap-3;
+		}
+		.site-header > div:first-child > a {
+			@apply justify-center py-2 text-center;
+		}
+		.site-header > div:first-child > a > span:last-child {
+			font-size: clamp(1.45rem, 3.2vw, 2.35rem);
+			letter-spacing: -0.025em;
+		}
+		.site-header > div:last-child {
+			@apply flex items-center gap-1;
+		}
+		@media (min-width: 40rem) {
+			.site-header > div:first-child > a {
+				@apply max-w-full;
+				padding-inline: 7.5rem;
+			}
+			.site-header > div:last-child {
+				@apply absolute top-2 right-0;
+			}
+			.site-header .nav-menu {
+				@apply static m-0 flex w-full flex-nowrap items-center justify-center overflow-x-auto bg-transparent shadow-none;
+				border-top: 1px solid var(--wt-border-strong);
+			}
+			.site-header .nav-link {
+				@apply whitespace-nowrap px-4 py-2 text-xs font-semibold tracking-[0.14em] uppercase no-underline transition-colors;
+				color: var(--wt-ink-muted);
+				border-inline-start: 1px solid var(--wt-border-subtle);
+			}
+			.site-header .nav-link:first-child {
+				border-inline-start: 0;
+			}
+			.site-header .nav-link:hover,
+			.site-header .nav-link[aria-current="page"] {
+				color: var(--wt-ink-primary);
+				background: var(--wt-surface-1);
+			}
+		}
+		@media (max-width: 39.99rem) {
+			.site-header {
+				@apply flex-row items-center justify-between pb-3 text-left;
+			}
+			.site-header > div:first-child {
+				@apply flex-row items-center justify-start;
+			}
+			.site-header > div:first-child > a {
+				@apply py-0;
+			}
+		}
+	}
+}

@@ -1,0 +1,24 @@
+/* Physical 3x5 Library Index-Card Footnotes rendered cleanly below annotated paragraphs */
+@layer layout {
+	@media screen {
+		.post-body .footnote-inline-note-tray {
+			@apply my-4 grid gap-3;
+			grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+		}
+		.post-body .footnote-inline-item {
+			@apply relative px-4 py-3 text-[.85rem] leading-relaxed;
+			background:
+				repeating-linear-gradient(
+					180deg,
+					transparent 0 1.45rem,
+					color-mix(in srgb, var(--wt-border-subtle) 55%, transparent) 1.45rem calc(1.45rem + 1px)
+				),
+				var(--wt-surface-1);
+			border: 1px solid var(--wt-border-strong);
+			border-top: 3px solid var(--theme-accent);
+			border-radius: var(--wt-radius-sm);
+			color: var(--wt-ink-muted);
+			box-shadow: var(--wt-shadow-sm);
+		}
+	}
+}

@@ -1,0 +1,71 @@
+/* Collapsible Multi-Column Top Drawer TOC (<details>) — clean inline bar below #blog-hero on Desktop & Mobile */
+@layer layout {
+	@media screen {
+		html.wt-has-toc-drawer .toc-container,
+		html.wt-has-toc-drawer #show-bottom-toc {
+			@apply hidden;
+		}
+		.wt-toc-drawer {
+			@apply sticky top-0 z-30 my-6 overflow-hidden;
+			background: var(--wt-surface-0);
+			border-top: 1px solid var(--wt-border-strong);
+			border-bottom: 1px solid var(--wt-border-strong);
+		}
+		html[data-wt-header="floating-pill"] .wt-toc-drawer {
+			top: 4.5rem;
+		}
+		.wt-toc-drawer-summary {
+			@apply flex cursor-pointer list-none items-center justify-between gap-3 py-2.5 text-xs;
+			color: var(--wt-ink-primary);
+		}
+		.wt-toc-drawer-summary::-webkit-details-marker {
+			display: none;
+		}
+		.wt-toc-drawer-meta {
+			@apply flex min-w-0 items-center gap-3;
+		}
+		.wt-toc-drawer-kicker {
+			@apply shrink-0 font-mono text-[0.68rem] font-semibold tracking-widest uppercase;
+			color: var(--wt-ink-accent);
+		}
+		.wt-toc-drawer-current {
+			@apply truncate font-medium;
+			color: var(--wt-ink-muted);
+		}
+		.wt-toc-drawer-sign::before {
+			content: "+";
+			@apply inline-flex size-5 items-center justify-center font-mono text-sm font-bold;
+			color: var(--wt-ink-primary);
+		}
+		.wt-toc-drawer[open] .wt-toc-drawer-sign::before {
+			content: "−";
+		}
+		.wt-toc-drawer-progress {
+			@apply h-[2px] w-full origin-left;
+			background: var(--theme-accent);
+			transform: scaleX(0);
+		}
+		.wt-toc-drawer-grid {
+			max-height: min(55dvh, 30rem);
+			overflow-y: auto;
+			overscroll-behavior: contain;
+			scroll-padding-block: .75rem;
+			@apply m-0 grid list-none grid-cols-1 gap-x-6 gap-y-1 p-3 sm:grid-cols-2 lg:grid-cols-3;
+			background: var(--wt-surface-1);
+			border-top: 1px solid var(--wt-border-subtle);
+		}
+		.wt-toc-drawer-link {
+			min-height: 2.25rem;
+			overflow-wrap: anywhere;
+			@apply flex items-baseline gap-2 py-1 text-xs no-underline transition-colors;
+			color: var(--wt-ink-muted);
+		}
+		.wt-toc-drawer-link:hover,
+		.wt-toc-drawer-link.wt-is-active {
+			color: var(--wt-ink-accent);
+		}
+		.wt-toc-drawer-num {
+			@apply shrink-0 font-mono text-[0.65rem] tabular-nums opacity-70;
+		}
+	}
+}

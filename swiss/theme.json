@@ -1,0 +1,181 @@
+{
+	"name": "Swiss",
+	"tagline": "An asymmetric catalogue with numbered sections, a signal-red column and flush-left type.",
+	"iconSet": "swiss",
+	"layout": {
+		"header": "corner-brackets-hud",
+		"mobileNav": "full-screen-index",
+		"toc": "rail-left",
+		"footnotes": "margin-right",
+		"topics": "sidebar-right",
+		"listing": "indexed-catalog",
+		"gallery": "uniform-grid",
+		"directory": "ruled-columns",
+		"hero": "poster-type",
+		"footer": "split-bar",
+		"search": "drawer-right",
+		"appendix": "wide-gutter-dock",
+		"links": "ink-stamp-invert"
+	},
+	"colors": {
+		"bg": {
+			"light": "251 251 249",
+			"dark": "15 15 16"
+		},
+		"text": {
+			"light": "14 14 15",
+			"dark": "248 248 246"
+		},
+		"link": {
+			"light": "196 24 20",
+			"dark": "255 112 102"
+		},
+		"accent": {
+			"light": "202 38 22",
+			"dark": "255 89 68"
+		},
+		"accent-2": {
+			"light": "14 14 15",
+			"dark": "248 248 246"
+		},
+		"quote": {
+			"light": "182 24 20",
+			"dark": "255 128 118"
+		}
+	},
+	"fonts": {
+		"sans-font-name": "Inter",
+		"mono-font-name": "IBM Plex Mono",
+		"accent-font-name": "Inter"
+	},
+	"shiki": {
+		"light": "min-light",
+		"dark": "min-dark"
+	},
+	"og": {
+		"style": "swiss",
+		"radius": 0,
+		"pattern": "grid"
+	},
+	"notionColors": {
+		"ngray": {
+			"light": [
+				"#404044",
+				"#f3f3f4",
+				"#e6e6e8"
+			],
+			"dark": [
+				"#c4c4c8",
+				"#1b1b1d",
+				"#27272a"
+			]
+		},
+		"nbrown": {
+			"light": [
+				"#6b3e26",
+				"#f7f1ed",
+				"#ebd9ce"
+			],
+			"dark": [
+				"#e0ad92",
+				"#261c17",
+				"#36261f"
+			]
+		},
+		"norange": {
+			"light": [
+				"#9c4200",
+				"#fcf1e8",
+				"#f7dec8"
+			],
+			"dark": [
+				"#f5a96b",
+				"#291c12",
+				"#3a2617"
+			]
+		},
+		"nyellow": {
+			"light": [
+				"#755500",
+				"#fbf6e2",
+				"#f2e5b8"
+			],
+			"dark": [
+				"#ebd075",
+				"#262112",
+				"#362f18"
+			]
+		},
+		"ngreen": {
+			"light": [
+				"#145e36",
+				"#eaf5ee",
+				"#d0ead9"
+			],
+			"dark": [
+				"#7cd6a2",
+				"#13261b",
+				"#1a3625"
+			]
+		},
+		"nblue": {
+			"light": [
+				"#124d8c",
+				"#eaf2fb",
+				"#cfe1f5"
+			],
+			"dark": [
+				"#84bdf5",
+				"#132130",
+				"#1a2e45"
+			]
+		},
+		"npurple": {
+			"light": [
+				"#552e8a",
+				"#f2ecfa",
+				"#e1d4f4"
+			],
+			"dark": [
+				"#c3a1f2",
+				"#21192e",
+				"#2e2242"
+			]
+		},
+		"npink": {
+			"light": [
+				"#941f57",
+				"#fbecf3",
+				"#f4d3e3"
+			],
+			"dark": [
+				"#f296c2",
+				"#2b1620",
+				"#3d1e2d"
+			]
+		},
+		"nred": {
+			"light": [
+				"#a31919",
+				"#fceceb",
+				"#f7d4d2"
+			],
+			"dark": [
+				"#f5918c",
+				"#2d1616",
+				"#401e1e"
+			]
+		}
+	},
+	"normalOnly": [],
+	"fontWeights": {
+		"Inter": [
+			400,
+			500,
+			600,
+			700,
+			800,
+			900
+		]
+	}
+}

@@ -1,0 +1,23 @@
+@layer layout {
+	@media screen {
+		.site-footer {
+			@apply mt-16 flex flex-col items-center gap-4 py-8 text-center;
+			border-top: 3px double var(--wt-border-strong);
+			color: var(--wt-ink-muted);
+		}
+		.site-footer .footer-nav {
+			@apply flex flex-wrap items-center justify-center gap-x-5 gap-y-1 border-0 p-0;
+		}
+		.site-footer .footer-link {
+			@apply py-1 text-xs uppercase tracking-widest no-underline transition-colors;
+			color: var(--wt-ink-muted);
+		}
+		.site-footer .footer-link:hover,
+		.site-footer .footer-link[aria-current="page"] {
+			color: var(--wt-ink-primary);
+		}
+		.site-footer .footer-separator {
+			@apply hidden;
+		}
+	}
+}

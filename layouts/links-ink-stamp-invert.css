@@ -1,0 +1,22 @@
+/* Ink-Stamp Instant-Invert Hyperlinks & High-Contrast Framed Popovers */
+@layer layout {
+	@media screen {
+		.post-body a.site-page-link,
+		.post-body span.site-page-link:has([data-popover-target]) {
+			text-decoration: none;
+			box-shadow: inset 0 -1.5px 0 var(--theme-link);
+			padding-inline: 0.12em;
+		}
+		.post-body a.site-page-link:hover,
+		.post-body span.site-page-link:has([data-popover-target]):hover {
+			background: var(--wt-ink-primary);
+			color: var(--wt-surface-0);
+			box-shadow: none;
+		}
+		.notion-popover {
+			border-radius: 0;
+			border: 2px solid var(--wt-ink-primary);
+			box-shadow: 4px 4px 0 var(--wt-ink-primary);
+		}
+	}
+}

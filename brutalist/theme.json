@@ -1,0 +1,182 @@
+{
+	"name": "Brutalist",
+	"tagline": "True raw architectural béton brut concrete & web brutalism — welded zero-gap concrete bays, formwork tie-rod dimples, slanted stencil tags, rebar shear-wall hatching, and 0ms negative-invert snaps.",
+	"iconSet": "brutalist",
+	"layout": {
+		"header": "os-menubar",
+		"mobileNav": "full-screen-index",
+		"toc": "collapsible-top-drawer",
+		"footnotes": "inline-below",
+		"topics": "top-strip",
+		"listing": "ruled-ledger",
+		"gallery": "uniform-grid",
+		"directory": "ledger-table",
+		"hero": "poster-type",
+		"footer": "status-strip",
+		"search": "top-sheet",
+		"appendix": "stacked-ledger",
+		"links": "ink-stamp-invert"
+	},
+	"colors": {
+		"bg": {
+			"light": "233 233 228",
+			"dark": "22 23 23"
+		},
+		"text": {
+			"light": "15 16 15",
+			"dark": "239 239 232"
+		},
+		"link": {
+			"light": "0 56 184",
+			"dark": "116 178 255"
+		},
+		"accent": {
+			"light": "174 47 6",
+			"dark": "255 123 65"
+		},
+		"accent-2": {
+			"light": "14 14 14",
+			"dark": "240 239 234"
+		},
+		"quote": {
+			"light": "14 14 14",
+			"dark": "240 239 234"
+		}
+	},
+	"fonts": {
+		"sans-font-name": "Archivo",
+		"mono-font-name": "Space Mono",
+		"accent-font-name": "Archivo Black"
+	},
+	"normalOnly": [
+		"Archivo Black"
+	],
+	"shiki": {
+		"light": "min-light",
+		"dark": "github-dark-high-contrast"
+	},
+	"og": {
+		"style": "brutal",
+		"radius": 0,
+		"pattern": "lines"
+	},
+	"notionColors": {
+		"ngray": {
+			"light": [
+				"#2b2b29",
+				"#e3e2dc",
+				"#d4d3cc"
+			],
+			"dark": [
+				"#d4d3cc",
+				"#1d1d1b",
+				"#2a2a27"
+			]
+		},
+		"nbrown": {
+			"light": [
+				"#59331e",
+				"#ebe2da",
+				"#dccbc0"
+			],
+			"dark": [
+				"#e6b59a",
+				"#261c16",
+				"#382820"
+			]
+		},
+		"norange": {
+			"light": [
+				"#8a3800",
+				"#f2e2d4",
+				"#e8ccb4"
+			],
+			"dark": [
+				"#ffa96b",
+				"#2b1c12",
+				"#3e2717"
+			]
+		},
+		"nyellow": {
+			"light": [
+				"#634900",
+				"#f0ead0",
+				"#e3d8ae"
+			],
+			"dark": [
+				"#f2d672",
+				"#262212",
+				"#383219"
+			]
+		},
+		"ngreen": {
+			"light": [
+				"#104f2c",
+				"#dcebe1",
+				"#c2decb"
+			],
+			"dark": [
+				"#7de0a6",
+				"#13261b",
+				"#1c3827"
+			]
+		},
+		"nblue": {
+			"light": [
+				"#0d3e7d",
+				"#dce6f2",
+				"#c1d4eb"
+			],
+			"dark": [
+				"#87c1ff",
+				"#132030",
+				"#1b2f47"
+			]
+		},
+		"npurple": {
+			"light": [
+				"#47227a",
+				"#e6dff0",
+				"#d4c6e8"
+			],
+			"dark": [
+				"#c9a6fa",
+				"#21182e",
+				"#312345"
+			]
+		},
+		"npink": {
+			"light": [
+				"#80164a",
+				"#f0dce6",
+				"#e5c2d4"
+			],
+			"dark": [
+				"#f797c5",
+				"#2b1620",
+				"#401f2f"
+			]
+		},
+		"nred": {
+			"light": [
+				"#8f1414",
+				"#f2dcdc",
+				"#e8c1c1"
+			],
+			"dark": [
+				"#ff9494",
+				"#2d1616",
+				"#421f1f"
+			]
+		}
+	},
+	"fontWeights": {
+		"Space Mono": [
+			400,
+			700
+		],
+		"Archivo Black": [
+			400
+		]
+	}
+}

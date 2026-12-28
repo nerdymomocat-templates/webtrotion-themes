@@ -1,0 +1,24 @@
+/* Architectural Drafting-Callout Hyperlinks & Spec-Panel Popovers */
+@layer layout {
+	@media screen {
+		.post-body a.site-page-link,
+		.post-body span.site-page-link:has([data-popover-target]) {
+			text-decoration: none;
+			border-bottom: 1px dashed var(--theme-link);
+			padding-inline: 0.14em;
+			transition: background 140ms var(--wt-ease), border-color 140ms var(--wt-ease);
+		}
+		.post-body a.site-page-link:hover,
+		.post-body span.site-page-link:has([data-popover-target]):hover {
+			background: var(--wt-surface-accent);
+			border-bottom-style: solid;
+		}
+		.notion-popover {
+			border-radius: 0;
+			border: 1px solid var(--theme-accent);
+		}
+		.notion-popover-title {
+			@apply font-mono text-xs tracking-wider uppercase;
+		}
+	}
+}

@@ -1,0 +1,47 @@
+/* Archival File-Drawer Folder Listing — protruding die-cut FILE 01 tabs & tactile overlapping folios */
+@layer layout {
+	@media screen {
+		ul:has(> .post-list-item),
+		#auto-recent-posts + section > ul {
+			@apply flex flex-col gap-5 space-y-0 pt-4;
+			counter-reset: wt-folder;
+		}
+		:is(.post-list-item, #auto-recent-posts + section > ul > li) {
+			@apply relative m-0 flex flex-col gap-1.5 px-5 pt-4 pb-5;
+			counter-increment: wt-folder;
+			background: var(--wt-surface-1);
+			border: 1px solid var(--wt-border-strong);
+			border-radius: 0 var(--wt-radius-md) var(--wt-radius-md) var(--wt-radius-md);
+			box-shadow: var(--wt-shadow-sm);
+			transition: transform 200ms var(--wt-ease), box-shadow 200ms var(--wt-ease), border-color 180ms var(--wt-ease);
+		}
+		:is(.post-list-item, #auto-recent-posts + section > ul > li)::before {
+			content: counter(wt-folder, decimal-leading-zero);
+			position: absolute;
+			top: -1.4rem;
+			inset-inline-start: -1px;
+			@apply inline-flex items-center px-3 py-0.5 font-mono text-[0.65rem] font-semibold tracking-widest uppercase;
+			background: var(--wt-surface-1);
+			color: var(--wt-ink-accent);
+			border: 1px solid var(--wt-border-strong);
+			border-bottom: 0;
+			border-radius: var(--wt-radius-sm) var(--wt-radius-sm) 0 0;
+		}
+		@media (hover: hover) {
+			:is(.post-list-item, #auto-recent-posts + section > ul > li):hover {
+				transform: translateY(-3px);
+				border-color: var(--theme-accent);
+				box-shadow: var(--wt-shadow-md);
+				z-index: 2;
+			}
+		}
+		:is(.post-list-item, #auto-recent-posts + section > ul > li) > :is(h2, h3, h4) {
+			font-family: var(--wt-font-display);
+			@apply text-xl font-semibold leading-snug;
+		}
+		:is(.post-list-item, #auto-recent-posts + section > ul > li) > q {
+			@apply text-sm leading-relaxed;
+			color: var(--wt-ink-muted);
+		}
+	}
+}

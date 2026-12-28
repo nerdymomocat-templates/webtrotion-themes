@@ -1,0 +1,36 @@
+@layer layout {
+	@media screen {
+		@media (max-width: 79.99rem) {
+			.toc-container .visual-container {
+				@apply hidden;
+			}
+		}
+		body:not(:has(#blog-hero)) .toc-container .visual-container {
+			@apply hidden;
+		}
+		.toc-container .visual-container {
+			@apply px-1.5 py-2;
+			background: color-mix(in srgb, var(--wt-surface-popover) 90%, transparent);
+			border: 1px solid var(--wt-border-subtle);
+			border-radius: var(--wt-radius-sm);
+		}
+		.toc-container .visual-container::before {
+			content: "TOC";
+			@apply mb-1 block text-center font-mono text-[0.55rem] font-bold tracking-widest uppercase;
+			color: var(--wt-ink-subtle);
+		}
+		.toc-container .toc-content {
+			background: var(--wt-surface-popover);
+			border: 1px solid var(--wt-border-strong);
+			border-radius: var(--wt-radius-md);
+			box-shadow: var(--wt-shadow-popover);
+		}
+		.toc-container .toc-link {
+			color: var(--wt-ink-muted);
+		}
+		.toc-container .toc-link:hover,
+		.toc-container .toc-link[class~="text-quote!"] {
+			color: var(--wt-ink-accent);
+		}
+	}
+}

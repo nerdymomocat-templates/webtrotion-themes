@@ -1,0 +1,71 @@
+/* Orthogonal Header Layouts — 1 per theme */
+@layer layout {
+	@media screen {
+		.site-header {
+			@apply relative mb-10 flex items-center justify-between gap-3 pb-4;
+			border-bottom: 1px solid var(--wt-border-subtle);
+		}
+		.site-header > div:first-child {
+			@apply flex min-w-0 flex-1 flex-row items-center justify-between gap-3 sm:justify-start lg:gap-6;
+		}
+		.site-header > div:last-child {
+			@apply flex shrink-0 items-center gap-1;
+		}
+		/* Tablet & compact desktop (640px–1151px): clean 2-row header so brand is never crushed and nav NEVER collides with RSS/Search icons */
+		@media (min-width: 40rem) and (max-width: 71.99rem) {
+			.site-header {
+				@apply relative flex-col items-stretch gap-2.5;
+			}
+			.site-header > div:first-child {
+				@apply flex-col items-stretch gap-2.5;
+			}
+			.site-header > div:first-child > a {
+				@apply pe-32;
+			}
+			.site-header > div:first-child > a > span:last-child {
+				@apply max-w-none text-lg;
+			}
+			.site-header > div:last-child {
+				@apply absolute top-0 right-0;
+			}
+			.site-header .nav-menu {
+				@apply static m-0 flex w-full flex-nowrap items-center gap-x-5 overflow-x-auto bg-transparent pt-2 shadow-none;
+				border-top: 1px solid var(--wt-border-subtle);
+			}
+			.site-header .nav-link {
+				@apply whitespace-nowrap px-0.5 py-1 text-xs font-medium no-underline transition-colors;
+				color: var(--wt-ink-muted);
+			}
+			.site-header .nav-link:hover,
+			.site-header .nav-link[aria-current="page"] {
+				color: var(--wt-ink-primary);
+			}
+		}
+		/* Desktop (>= 1152px): crisp single-row split bar that gracefully wraps to 2 rows under wider override fonts instead of colliding with utility icons */
+		@media (min-width: 72rem) {
+			.site-header {
+				@apply items-start;
+			}
+			.site-header > div:first-child {
+				@apply flex min-w-0 flex-1 flex-wrap items-center gap-x-5 gap-y-2;
+			}
+			.site-header > div:first-child > a {
+				@apply min-w-0 shrink-0;
+			}
+			.site-header > div:first-child > a > span:last-child {
+				@apply max-w-none text-lg;
+			}
+			.site-header .nav-menu {
+				@apply static m-0 flex min-w-0 flex-wrap items-center gap-x-4 gap-y-1 bg-transparent p-0 shadow-none;
+			}
+			.site-header .nav-link {
+				@apply whitespace-nowrap px-0.5 py-1 text-sm font-medium no-underline transition-colors;
+				color: var(--wt-ink-muted);
+			}
+			.site-header .nav-link:hover,
+			.site-header .nav-link[aria-current="page"] {
+				color: var(--wt-ink-primary);
+			}
+		}
+	}
+}

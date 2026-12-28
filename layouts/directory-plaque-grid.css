@@ -1,0 +1,25 @@
+@layer layout {
+	@media screen {
+		#main > .grid:has(.count-badge) {
+			@apply grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3;
+		}
+		#main > .grid:has(.count-badge) > div {
+			@apply flex items-center justify-between gap-2 p-4 transition-colors;
+			background: var(--wt-surface-1);
+			border: 1px solid var(--wt-border-subtle);
+			border-radius: var(--wt-radius-md);
+		}
+		#main > .grid:has(.count-badge) > div:hover {
+			border-color: var(--wt-border-strong);
+		}
+		#main > ul:has(> li > div > .site-page-link) {
+			@apply grid grid-cols-1 gap-4 sm:grid-cols-2;
+		}
+		#main > ul:has(> li > div > .site-page-link) > li {
+			@apply p-5;
+			background: var(--wt-surface-1);
+			border: 1px solid var(--wt-border-subtle);
+			border-radius: var(--wt-radius-md);
+		}
+	}
+}

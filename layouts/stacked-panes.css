@@ -1,0 +1,280 @@
+/* Universal Opt-In Unfurling Physical Paper-Stack Reading Panes (Andy Matuschak + Tactile Folio Physics) */
+@layer layout {
+	@media screen {
+		@keyframes wt-pane-unfurl {
+			0% {
+				opacity: 0;
+				transform: perspective(1800px) translateX(3.5rem) translateY(0.5rem) rotateY(-8.5deg) rotateZ(0.35deg) scale(0.975);
+				filter: drop-shadow(-24px 8px 22px color-mix(in srgb, var(--wt-ink-primary) 22%, transparent));
+			}
+			62% {
+				opacity: 1;
+				transform: perspective(1800px) translateX(-0.2rem) rotateY(0.5deg) rotateZ(0deg) scale(1);
+			}
+			100% {
+				opacity: 1;
+				transform: none;
+				filter: none;
+			}
+		}
+		@keyframes wt-pane-refold {
+			to {
+				opacity: 0;
+				transform: perspective(1600px) translateX(3rem) rotateY(-8deg) scale(0.97);
+			}
+		}
+
+		@media (min-width: 64rem) {
+			:root {
+				--wt-sheet-surface: var(--wt-surface-0);
+				--wt-sheet-spine-bg: var(--wt-surface-1);
+				--wt-sheet-edge-line: color-mix(in srgb, var(--wt-ink-primary) 13%, transparent);
+				--wt-sheet-fore-edge: repeating-linear-gradient(
+					90deg,
+					var(--wt-sheet-surface) 0 2px,
+					var(--wt-sheet-edge-line) 2px 3px
+				);
+			}
+
+			html.wt-has-stacked-deck body {
+				max-width: 100%;
+			}
+			/* Desk surface behind the fanned stack of physical paper sheets */
+			.wt-stacked-deck {
+				@apply relative flex w-full items-stretch overflow-x-auto px-4 pt-4 pb-16;
+				height: calc(100dvh - 5.5rem);
+				min-height: 36rem;
+				scroll-snap-type: x proximity;
+				perspective: 2200px;
+				background:
+					radial-gradient(ellipse at 50% 0%, color-mix(in srgb, var(--wt-ink-primary) 5.5%, transparent), transparent 68%),
+					repeating-linear-gradient(
+						-45deg,
+						transparent 0 18px,
+						color-mix(in srgb, var(--wt-ink-primary) 1.5%, transparent) 18px 19px
+					),
+					color-mix(in srgb, var(--wt-ink-primary) 4%, var(--wt-surface-0));
+				border: 1px solid var(--wt-border-subtle);
+				border-radius: var(--wt-radius-lg);
+				box-shadow: inset 0 2px 10px color-mix(in srgb, var(--wt-ink-primary) 7%, transparent);
+			}
+			.wt-stacked-pane {
+				@apply relative flex shrink-0 flex-col overflow-hidden;
+				width: min(var(--wt-pane-width), 72vw);
+				height: calc(100% - var(--wt-pane-index, 0) * 6px);
+				position: sticky;
+				left: calc(var(--wt-pane-index, 0) * var(--wt-pane-spine-width));
+				background: var(--wt-sheet-surface);
+				border: 1px solid var(--wt-border-strong);
+				border-radius: var(--wt-sheet-radius, 2px var(--wt-radius-md) var(--wt-radius-md) 2px);
+				z-index: calc(10 + var(--wt-pane-index, 0));
+				transform-origin: left center;
+				margin-top: calc(var(--wt-pane-index, 0) * 4px);
+				transform: scale(calc(1 - var(--wt-pane-overlap, 0) * 0.014));
+				filter: brightness(calc(1 - var(--wt-pane-overlap, 0) * 0.055));
+				transition:
+					transform 240ms var(--wt-ease),
+					box-shadow 240ms var(--wt-ease),
+					filter 200ms var(--wt-ease),
+					border-color 200ms var(--wt-ease);
+			}
+			.wt-stacked-pane:first-child {
+				border-inline-start: 1px solid var(--wt-border-strong);
+				box-shadow: 0 8px 24px -10px color-mix(in srgb, var(--wt-ink-primary) 16%, transparent);
+			}
+			/* Physical paper-stack riffle edges & cascading curved sheet shadow on every unfurled sheet */
+			.wt-stacked-pane:not(:first-child) {
+				border-inline-start: 1px solid var(--wt-border-strong);
+				box-shadow:
+					-1px 0 0 var(--wt-sheet-surface),
+					-3px 0 0 var(--wt-sheet-edge-line),
+					-5px 0 0 color-mix(in srgb, var(--wt-sheet-surface) 92%, var(--wt-ink-primary)),
+					-6px 0 0 var(--wt-sheet-edge-line),
+					calc(-14px - var(--wt-pane-pinned, 0) * 10px) 4px calc(30px + var(--wt-pane-pinned, 0) * 18px) -8px color-mix(in srgb, var(--wt-ink-primary) 26%, transparent),
+					-34px 6px 64px -18px color-mix(in srgb, var(--wt-ink-primary) 18%, transparent);
+			}
+			/* Hide desktop TOC inside stacked panes & strip page-level vertical watoji/frame noise inside sheets */
+			.wt-stacked-pane .toc-container,
+			.wt-stacked-pane .bottom-toc-button,
+			.wt-stacked-pane .copy-floating-btn,
+			.wt-stacked-pane #to-top-btn {
+				display: none;
+			}
+			.wt-stacked-pane #main > .reading-column:has(> .toc-container),
+			.wt-stacked-pane .reading-column {
+				display: block;
+				max-width: 100%;
+			}
+			/* Tactile paper-fold crease & recessed gutter sheen along left edge */
+			.wt-stacked-pane:not(:first-child)::before {
+				content: "";
+				@apply pointer-events-none absolute inset-y-0 left-0 z-10 w-5;
+				background: linear-gradient(
+					90deg,
+					color-mix(in srgb, var(--wt-ink-primary) 9%, transparent) 0%,
+					color-mix(in srgb, var(--wt-surface-0) 45%, transparent) 28%,
+					color-mix(in srgb, var(--wt-ink-primary) 3%, transparent) 55%,
+					transparent 100%
+				);
+			}
+			/* Fanned fore-edge page-stack thickness on the rightmost active sheet */
+			.wt-stacked-pane:last-child::after {
+				content: "";
+				@apply pointer-events-none absolute inset-y-2 left-full w-2.5;
+				background: var(--wt-sheet-fore-edge);
+				border-radius: 0 3px 3px 0;
+				border: 1px solid var(--wt-border-subtle);
+				border-inline-start: 0;
+				box-shadow: 4px 6px 16px -4px color-mix(in srgb, var(--wt-ink-primary) 16%, transparent);
+			}
+			.wt-stacked-pane.wt-pane-unfurling {
+				animation: wt-pane-unfurl 410ms var(--wt-ease) both;
+			}
+			.wt-stacked-pane.wt-pane-closing {
+				animation: wt-pane-refold 200ms var(--wt-ease) forwards;
+			}
+			/* Hover-fan peek: hovering a collapsed book spine gently fans ALL following sheets right */
+			@media (hover: hover) {
+				.wt-stacked-pane.wt-is-collapsed:has(.wt-stacked-spine:hover) ~ .wt-stacked-pane {
+					transform: translateX(0.85rem);
+				}
+				.wt-stacked-pane.wt-is-collapsed:has(.wt-stacked-spine:hover) .wt-stacked-spine {
+					background: var(--wt-surface-accent);
+					color: var(--wt-ink-primary);
+				}
+			}
+			.wt-stacked-pane-body {
+				@apply flex-1 overflow-y-auto px-7 pt-6 pb-20;
+				min-height: 0;
+				scrollbar-width: thin;
+				opacity: calc(1 - max(0, (var(--wt-pane-overlap, 0) - 0.35) * 1.65));
+				transition: opacity 160ms linear;
+			}
+			.wt-stacked-pane .listing-grid:has(> aside) {
+				grid-template-columns: minmax(0, 1fr);
+				gap: 1.5rem;
+			}
+			.wt-stacked-pane .listing-grid > aside {
+				border-inline-start: 0;
+				border-inline-end: 0;
+				border-top: 1px solid var(--wt-border-subtle);
+				padding-inline: 0;
+				padding-top: 0.75rem;
+			}
+			.wt-stacked-pane .listing-grid > aside ul {
+				@apply flex flex-row flex-wrap gap-1.5;
+			}
+			.wt-stacked-pane .listing-grid > aside li {
+				@apply border-0 p-0;
+			}
+			.wt-stacked-pane.wt-is-collapsed .wt-stacked-pane-body,
+			.wt-stacked-pane.wt-is-collapsed .wt-stacked-pane-toolbar {
+				pointer-events: none;
+			}
+			/* Tactile vertical rotated paper spine with progressive overlap cross-fade */
+			.wt-stacked-spine {
+				@apply pointer-events-none absolute inset-y-0 left-0 z-20 flex flex-col items-center justify-start gap-3 pt-4;
+				width: var(--wt-pane-spine-width);
+				opacity: clamp(0, calc((var(--wt-pane-overlap, 0) - 0.55) * 3.5), 1);
+				background: linear-gradient(
+					90deg,
+					var(--wt-sheet-spine-bg) 0%,
+					var(--wt-sheet-spine-bg) 80%,
+					color-mix(in srgb, var(--wt-ink-primary) 8%, var(--wt-sheet-spine-bg)) 100%
+				);
+				border-inline-end: 1px solid var(--wt-border-strong);
+				color: var(--wt-ink-muted);
+				cursor: pointer;
+				transition: background 160ms var(--wt-ease), color 160ms var(--wt-ease);
+			}
+			.wt-stacked-pane.wt-is-collapsed .wt-stacked-spine {
+				@apply pointer-events-auto opacity-100;
+			}
+			.wt-stacked-spine-num {
+				@apply font-mono text-[0.65rem] font-bold tracking-wider tabular-nums;
+				color: var(--wt-ink-accent);
+			}
+			.wt-stacked-spine-title {
+				writing-mode: vertical-rl;
+				text-orientation: mixed;
+				font-family: var(--wt-font-display);
+				@apply max-h-[68vh] truncate text-xs font-semibold tracking-wide;
+			}
+			/* Folio toolbar with sheet counter (02 / 03), Open full page ↗, and × close */
+			.wt-stacked-pane-toolbar {
+				@apply flex shrink-0 items-center justify-between gap-2 px-7 py-2.5 text-xs;
+				border-top: 3px solid var(--theme-accent);
+				border-bottom: 1px solid var(--wt-border-subtle);
+				background: var(--wt-surface-1);
+				color: var(--wt-ink-muted);
+			}
+			.wt-stacked-pane-meta {
+				@apply flex items-center gap-3;
+			}
+			.wt-stacked-pane-folio {
+				@apply font-mono text-[0.68rem] font-semibold tracking-wider tabular-nums;
+				color: var(--wt-ink-subtle);
+			}
+			.wt-stacked-pane-open {
+				@apply font-medium no-underline;
+				color: var(--theme-link);
+			}
+			.wt-stacked-pane-open:hover {
+				text-decoration: underline;
+			}
+			.wt-stacked-pane-close {
+				@apply inline-flex size-6 cursor-pointer items-center justify-center border-0 bg-transparent text-base leading-none;
+				color: var(--wt-ink-muted);
+				border-radius: var(--wt-radius-sm);
+			}
+			.wt-stacked-pane-close:hover {
+				background: var(--wt-surface-2);
+				color: var(--wt-ink-primary);
+			}
+
+			/* Floating Mini-Deck Folio Scrubber Trail (visible when >= 2 sheets are unfurled; inherits theme radius!) */
+			.wt-stacked-scrubber {
+				@apply fixed bottom-3 left-1/2 z-40 flex max-w-[calc(100vw-3rem)] -translate-x-1/2 items-center gap-1 overflow-x-auto px-2 py-1 text-xs;
+				background: var(--wt-surface-popover);
+				backdrop-filter: blur(16px);
+				border: 1px solid var(--wt-border-strong);
+				border-radius: var(--wt-radius-md);
+				box-shadow: var(--wt-shadow-popover);
+			}
+			.wt-stacked-scrubber-pip {
+				@apply inline-flex max-w-40 shrink-0 cursor-pointer items-center gap-1.5 border-0 bg-transparent px-2.5 py-1 text-xs font-medium transition-colors;
+				color: var(--wt-ink-muted);
+				border-radius: var(--wt-radius-sm);
+			}
+			.wt-stacked-scrubber-pip:hover {
+				background: var(--wt-surface-2);
+				color: var(--wt-ink-primary);
+			}
+			.wt-stacked-scrubber-pip.wt-is-active {
+				background: var(--theme-accent);
+				color: var(--wt-ink-on-accent);
+			}
+			.wt-stacked-scrubber-num {
+				@apply font-mono text-[0.65rem] font-bold tabular-nums opacity-75;
+			}
+			.wt-stacked-scrubber-label {
+				@apply truncate;
+			}
+			.wt-stacked-scrubber-clear {
+				@apply ms-1 inline-flex size-6 shrink-0 cursor-pointer items-center justify-center border-0 bg-transparent text-sm leading-none;
+				color: var(--wt-ink-muted);
+				border-inline-start: 1px solid var(--wt-border-subtle);
+			}
+			.wt-stacked-scrubber-clear:hover {
+				color: var(--wt-ink-primary);
+			}
+		}
+
+		@media (prefers-reduced-motion: reduce) {
+			.wt-stacked-pane.wt-pane-unfurling,
+			.wt-stacked-pane.wt-pane-closing {
+				animation: none;
+			}
+		}
+	}
+}

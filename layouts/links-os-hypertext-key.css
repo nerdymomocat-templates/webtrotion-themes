@@ -1,0 +1,21 @@
+/* OS Hypertext Keycap Links & Mini Dialog-Window Popovers */
+@layer layout {
+	@media screen {
+		.post-body span.site-page-link:has([data-popover-target]) {
+			text-decoration: none;
+			padding: 0 0.3em;
+			background: var(--wt-surface-1);
+			border: 1px solid var(--wt-border-strong);
+			border-radius: var(--wt-radius-sm);
+		}
+		.post-body span.site-page-link:has([data-popover-target]):hover {
+			background: var(--wt-surface-accent);
+			border-color: var(--theme-accent);
+		}
+		.notion-popover-title {
+			@apply block px-2.5 py-1 text-xs font-semibold;
+			background: var(--wt-surface-2);
+			border-bottom: 1px solid var(--wt-border-strong);
+		}
+	}
+}

@@ -1,0 +1,2008 @@
+@layer preset {
+	@media screen {
+		:root {
+			--wt-radius-sm: 2px;
+			--wt-radius-md: 2px;
+			--wt-radius-lg: 3px;
+			--wt-avatar-radius: 2px;
+			--wt-measure-site: 66rem;
+			--wt-measure-prose: 42rem;
+			--wt-shadow-sm: none;
+			--wt-shadow-md: none;
+			--wt-dur: 380ms;
+			--wt-ease: cubic-bezier(0.22, 1, 0.36, 1);
+			--theme-toggle-duration: 600ms;
+			--theme-toggle-feather: 22%;
+			--wt-selection-bg: color-mix(in srgb, var(--theme-accent) 20%, var(--wt-surface-0));
+			--wt-kintsugi: color-mix(in srgb, var(--theme-quote) 74%, var(--theme-accent));
+			--wt-paper-lift: 0 10px 26px -20px color-mix(in srgb, var(--wt-ink-primary) 26%, transparent);
+
+			/* Kyoto Kozo Mulberry-Paper & Hanko Seal Search Modal Tokens */
+			--wt-search-bg: var(--wt-surface-0);
+			--wt-search-backdrop-filter: none;
+			--wt-search-border: 1px solid var(--wt-border-strong);
+			--wt-search-radius: 0px;
+			--wt-search-shadow:
+				inset 0 0 0 4px var(--wt-surface-0),
+				inset 0 0 0 5px color-mix(in srgb, var(--wt-border-strong) 62%, transparent),
+				0 28px 58px -22px color-mix(in srgb, var(--wt-ink-primary) 30%, transparent);
+			--wt-search-header-bg: var(--wt-surface-1);
+			--wt-search-header-padding: 0.75rem 0.9rem;
+			--wt-search-rule: 1px solid var(--wt-border-subtle);
+			--wt-search-filters-bg: var(--wt-surface-0);
+			--wt-search-filters-border: 1px solid var(--wt-border-subtle);
+			--wt-search-filters-padding: 0.5rem 0.9rem;
+			--wt-search-filter-icon-color: var(--wt-ink-accent);
+
+			--wt-search-input-bg: var(--wt-surface-0);
+			--wt-search-input-color: var(--wt-ink-primary);
+			--wt-search-input-placeholder: var(--wt-ink-muted);
+			--wt-search-input-border: 1px solid var(--wt-border-strong);
+			--wt-search-input-radius: 0px;
+			--wt-search-input-font: var(--font-sans);
+			--wt-search-input-shadow: none;
+			--wt-search-focus-border: var(--theme-accent);
+			--wt-search-focus-shadow: inset 3px 0 0 var(--theme-accent);
+			--wt-search-input-icon-color: var(--wt-ink-muted);
+			--wt-search-clear-color: var(--theme-accent);
+
+			--wt-search-chip-bg: var(--wt-surface-0);
+			--wt-search-chip-color: var(--wt-ink-primary);
+			--wt-search-chip-border: 1px solid color-mix(in srgb, var(--theme-accent-2) 38%, var(--wt-border-strong));
+			--wt-search-chip-radius: 0px;
+			--wt-search-chip-shadow: none;
+			--wt-search-chip-font: var(--font-mono);
+			--wt-search-chip-text-transform: uppercase;
+			--wt-search-chip-letter-spacing: 0.08em;
+			--wt-search-chip-padding: 0 0.7rem;
+			--wt-search-chip-hover-bg: color-mix(in srgb, var(--theme-accent) 6%, var(--wt-surface-0));
+			--wt-search-chip-hover-border: var(--theme-accent);
+			--wt-search-chip-hover-color: var(--wt-ink-accent);
+			--wt-search-chip-hover-shadow: none;
+			--wt-search-chip-active-bg: color-mix(in srgb, var(--theme-accent) 10%, var(--wt-surface-0));
+			--wt-search-chip-active-color: var(--wt-ink-accent);
+			--wt-search-chip-active-shadow: inset 3px 0 0 var(--theme-accent);
+			--wt-search-chevron-color: currentColor;
+			--wt-search-badge-bg: var(--theme-accent);
+			--wt-search-badge-color: var(--wt-ink-on-accent);
+			--wt-search-badge-radius: 0px;
+
+			--wt-search-dropdown-bg: var(--wt-surface-0);
+			--wt-search-dropdown-border: 1px solid var(--wt-border-strong);
+			--wt-search-dropdown-radius: 0px;
+			--wt-search-dropdown-shadow:
+				inset 0 0 0 3px var(--wt-surface-0),
+				inset 0 0 0 4px var(--wt-border-subtle),
+				0 18px 40px -18px color-mix(in srgb, var(--wt-ink-primary) 28%, transparent);
+			--wt-search-dropdown-padding: 0.45rem;
+			--wt-search-option-color: var(--wt-ink-primary);
+			--wt-search-option-font: var(--font-sans);
+			--wt-search-option-border: 1px solid transparent;
+			--wt-search-option-radius: 0px;
+			--wt-search-option-hover-bg: color-mix(in srgb, var(--wt-ink-primary) 5%, var(--wt-surface-0));
+			--wt-search-option-hover-color: var(--wt-ink-primary);
+			--wt-search-option-active-bg: color-mix(in srgb, var(--theme-accent) 10%, var(--wt-surface-0));
+			--wt-search-option-active-color: var(--wt-ink-accent);
+			--wt-search-option-active-shadow: inset 2.5px 0 0 var(--theme-accent);
+			--wt-search-checkbox-radius: 0px;
+			--wt-search-checkbox-border: 1px solid var(--wt-border-strong);
+			--wt-search-checkbox-bg: var(--wt-surface-0);
+			--wt-search-checkbox-shadow: none;
+			--wt-search-checkbox-checked-bg: var(--theme-accent);
+			--wt-search-checkbox-checked-border: var(--theme-accent);
+			--wt-search-checkbox-check-color: var(--wt-ink-on-accent);
+			--wt-search-count-bg: color-mix(in srgb, var(--theme-accent) 6%, var(--wt-surface-0));
+			--wt-search-count-color: var(--wt-ink-accent);
+			--wt-search-count-radius: 0px;
+			--wt-search-count-border: 1px solid var(--theme-accent);
+			--wt-search-count-active-bg: var(--theme-accent);
+			--wt-search-count-active-color: var(--wt-ink-on-accent);
+
+			--wt-search-section-label-font: var(--wt-font-display);
+			--wt-search-section-label-color: var(--wt-ink-accent);
+			--wt-search-nav-bg: transparent;
+			--wt-search-nav-border: 1px solid transparent;
+			--wt-search-nav-radius: 0px;
+			--wt-search-nav-hover-bg: color-mix(in srgb, var(--theme-accent) 6%, var(--wt-surface-0));
+			--wt-search-nav-hover-border: var(--wt-border-subtle);
+			--wt-search-nav-hover-color: var(--wt-ink-accent);
+			--wt-search-pinned-bg: var(--wt-surface-1);
+			--wt-search-pinned-border: 1px solid var(--wt-border-strong);
+			--wt-search-pinned-radius: 0px;
+			--wt-search-pinned-shadow: inset 3px 0 0 var(--theme-accent);
+			--wt-search-pin-color: var(--theme-accent);
+			--wt-search-card-bg: transparent;
+			--wt-search-card-border: 1px solid var(--wt-border-subtle);
+			--wt-search-card-radius: 0px;
+			--wt-search-card-shadow: none;
+			--wt-search-card-hover-bg: color-mix(in srgb, var(--wt-surface-1) 82%, transparent);
+			--wt-search-card-hover-border: var(--wt-border-strong);
+			--wt-search-card-focus-bg: color-mix(in srgb, var(--theme-accent) 9%, var(--wt-surface-0));
+			--wt-search-card-focus-shadow: inset 3px 0 0 var(--theme-accent);
+			--wt-search-title-font: var(--wt-font-display);
+			--wt-search-sub-radius: 0px;
+			--wt-search-sub-border: 1px solid transparent;
+			--wt-search-sub-hover-bg: color-mix(in srgb, var(--theme-accent) 6%, var(--wt-surface-0));
+			--wt-search-sub-icon-color: var(--theme-accent);
+
+			--wt-search-preview-bg: var(--wt-surface-1);
+			--wt-search-preview-border: 1px solid var(--wt-border-strong);
+			--wt-search-preview-kind-bg: transparent;
+			--wt-search-preview-kind-color: var(--wt-ink-accent);
+			--wt-search-preview-kind-border: 1px solid var(--theme-accent);
+			--wt-search-preview-kind-radius: 0px;
+			--wt-search-preview-kind-padding: 0.1rem 0.45rem;
+			--wt-search-preview-title-font: var(--wt-font-display);
+			--wt-search-mark-radius: 0px;
+			--wt-search-mark-bg: transparent;
+			--wt-search-mark-color: var(--wt-ink-primary);
+			--wt-search-mark-underline: 1.5px solid var(--theme-accent);
+			--wt-search-footer-bg: color-mix(in srgb, var(--wt-surface-1) 68%, var(--wt-surface-0));
+			--wt-search-footer-border: 3px double color-mix(in srgb, var(--wt-border-strong) 75%, transparent);
+			--wt-search-footer-color: var(--wt-ink-muted);
+			--wt-search-kbd-bg: var(--wt-surface-0);
+			--wt-search-kbd-border: 1px solid var(--wt-border-strong);
+			--wt-search-kbd-radius: 0px;
+			--wt-search-kbd-shadow: none;
+			--wt-search-kbd-color: var(--wt-ink-primary);
+			--wt-search-kbd-font: var(--font-mono);
+
+			--wt-pagefind-highlight-bg: color-mix(in srgb, var(--theme-accent) 20%, var(--wt-surface-0));
+			--wt-pagefind-highlight-color: var(--wt-ink-primary);
+		}
+
+		/* Handmade Kozo Mulberry Paper Horizontal Fiber Grain (Light) & Urushi Dark-Lacquer Sheen with Kintsugi Glow (Dark) */
+		body {
+			background-image:
+				radial-gradient(ellipse 90% 42% at 50% 0%, color-mix(in srgb, var(--theme-accent) 3.5%, transparent), transparent 68%),
+				url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='64' viewBox='0 0 180 64'%3E%3Cpath d='M0 11 Q42 9 88 12 T180 10 M12 29 Q64 31 118 28 T176 30 M0 49 Q54 47 104 50 T180 48' fill='none' stroke='%23000' stroke-opacity='0.036' stroke-width='0.8'/%3E%3Cpath d='M26 19 C38 18 48 20 58 19 M124 39 C136 40 150 38 162 39 M66 57 C78 56 90 58 102 57' fill='none' stroke='%23000' stroke-opacity='0.044' stroke-width='0.95' stroke-linecap='round'/%3E%3C/svg%3E"),
+				radial-gradient(color-mix(in srgb, var(--wt-ink-primary) 3.2%, transparent) 0.75px, transparent 0.75px);
+			background-size: 100% 100%, 180px 64px, 28px 28px;
+		}
+		:root.dark {
+			--wt-kintsugi: var(--theme-quote);
+			--wt-paper-lift: 0 14px 32px -18px color-mix(in srgb, black 64%, transparent);
+		}
+		:root.dark body {
+			background-image:
+				radial-gradient(ellipse 75% 48% at 52% 0%, color-mix(in srgb, var(--wt-kintsugi) 7%, transparent), transparent 72%),
+				radial-gradient(ellipse 55% 40% at 12% 30%, color-mix(in srgb, var(--theme-accent) 4.5%, transparent), transparent 70%),
+				url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='64' viewBox='0 0 180 64'%3E%3Cpath d='M0 11 Q42 9 88 12 T180 10 M12 29 Q64 31 118 28 T176 30 M0 49 Q54 47 104 50 T180 48' fill='none' stroke='%23fff' stroke-opacity='0.028' stroke-width='0.75'/%3E%3C/svg%3E");
+			background-size: 100% 100%, 100% 100%, 180px 64px;
+		}
+
+		/* Sumi Ink Selection, Vermilion Focus, Target & Marginalia Highlights */
+		::selection {
+			background: var(--wt-selection-bg);
+			color: var(--wt-ink-primary);
+		}
+		:focus-visible {
+			outline: 1.5px solid var(--theme-accent);
+			outline-offset: 3px;
+		}
+		#main [id]:target:not(:where(.code-injected, .external-html, .wt-raw-html) [id]) {
+			background-color: transparent;
+			background-image:
+				radial-gradient(ellipse 96% 86% at 22% 50%, color-mix(in srgb, var(--wt-kintsugi) 20%, transparent) 0%, transparent 76%),
+				radial-gradient(ellipse 94% 82% at 78% 50%, color-mix(in srgb, var(--theme-accent) 14%, transparent) 0%, transparent 78%);
+			box-shadow: -2px 0 0 0 var(--theme-accent);
+			border-radius: 9999px;
+			padding-inline: 0.5rem;
+			margin-inline: -0.5rem;
+		}
+		[data-margin-note].highlighted {
+			background: color-mix(in srgb, var(--theme-accent) 10%, var(--wt-surface-1));
+			box-shadow: inset 2px 0 var(--theme-accent);
+			border-radius: 0;
+		}
+		.footnote-inline-item.highlighted {
+			background: color-mix(in srgb, var(--theme-accent) 10%, var(--wt-surface-1));
+			border-inline-start: 2px solid var(--theme-accent);
+			border-radius: 0;
+			box-shadow: none;
+		}
+
+		@media (pointer: fine) {
+			html {
+				cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='4.2' fill='%23221e1a' stroke='%23f6f2e9' stroke-width='1.8'/%3E%3Ccircle cx='12' cy='12' r='1.1' fill='%23f6f2e9'/%3E%3C/svg%3E") 12 12, auto;
+			}
+			a, button, summary, [role="tab"], [data-popover-target] {
+				cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Crect x='6' y='6' width='12' height='12' rx='1.5' fill='%23b83220' stroke='%23f6f2e9' stroke-width='1.8'/%3E%3Ccircle cx='12' cy='12' r='2' fill='%23f6f2e9'/%3E%3C/svg%3E") 12 12, pointer;
+			}
+			input, textarea, select, [contenteditable] {
+				cursor: text;
+			}
+		}
+
+		/* Kyoto Wahon Vertical Spine Rail Header with Pure Geometric Vermilion Seal-Dot (ZERO kanji!) */
+		.site-header {
+			border-color: var(--wt-border-subtle);
+		}
+		@media (min-width: 28rem) {
+			.site-header > div:first-child > a::after {
+				content: "";
+				display: inline-block;
+				width: 1.2rem;
+				height: 1.2rem;
+				flex-shrink: 0;
+				background: var(--theme-accent);
+				-webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='2' y='2' width='20' height='20' rx='1.5' fill='none' stroke='%23000' stroke-width='1.8'/%3E%3Crect x='6' y='6' width='12' height='12' fill='none' stroke='%23000' stroke-width='1'/%3E%3Ccircle cx='12' cy='12' r='3.2' fill='%23000'/%3E%3C/svg%3E") center / contain no-repeat;
+				mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='2' y='2' width='20' height='20' rx='1.5' fill='none' stroke='%23000' stroke-width='1.8'/%3E%3Crect x='6' y='6' width='12' height='12' fill='none' stroke='%23000' stroke-width='1'/%3E%3Ccircle cx='12' cy='12' r='3.2' fill='%23000'/%3E%3C/svg%3E") center / contain no-repeat;
+			}
+		}
+		.site-header .nav-link {
+			transition: color var(--wt-dur) var(--wt-ease), background-color var(--wt-dur) var(--wt-ease);
+		}
+		.site-header .nav-link:hover {
+			color: var(--wt-ink-primary);
+			background: color-mix(in srgb, var(--wt-ink-primary) 5%, transparent);
+		}
+		.site-header .nav-link:active {
+			opacity: 0.78;
+		}
+		.site-header .nav-link[aria-current="page"] {
+			position: relative;
+			color: var(--wt-ink-accent);
+			font-weight: 600;
+		}
+		.site-header .nav-link[aria-current="page"]::before {
+			content: "";
+			display: block;
+			position: absolute;
+			inset-inline: 0.1rem;
+			bottom: -2px;
+			height: 2px;
+			background: var(--theme-accent);
+		}
+		/* The reading controls occupy the foot of the book spine. */
+		@media (min-width: 64rem) and (min-height: 44rem) {
+			html:not(.wt-has-stacked-deck):not(:has(.site-header .nav-link:nth-child(7))) .site-header {
+				gap: 0.65rem;
+				padding-block: 0.75rem;
+				padding-inline-end: 0.55rem;
+				background: color-mix(in srgb, var(--wt-surface-0) 94%, var(--wt-surface-1));
+				box-shadow: inset -1px 0 0 var(--wt-border-subtle), 6px 0 22px -18px color-mix(in srgb, var(--wt-ink-primary) 28%, transparent);
+			}
+			html:not(.wt-has-stacked-deck):not(:has(.site-header .nav-link:nth-child(7))) .site-header .nav-link {
+				padding: 0.25rem 0.55rem;
+				font-size: var(--wt-text-xs);
+				letter-spacing: 0.1em;
+				line-height: 1.25;
+			}
+			html:not(.wt-has-stacked-deck):not(:has(.site-header .nav-link:nth-child(7))) .site-header .nav-link[aria-current="page"]::before {
+				top: 0.1rem;
+				bottom: 0.1rem;
+				left: -0.35rem;
+				right: auto;
+				width: 2px;
+				height: auto;
+			}
+			html:not(.wt-has-stacked-deck):not(:has(.site-header .nav-link:nth-child(7))) .site-header .nav-link:focus-visible {
+				outline-offset: -1px;
+			}
+			html:not(.wt-has-stacked-deck):not(:has(.site-header .nav-link:nth-child(7))) .site-header > div:last-child {
+				flex-shrink: 0;
+				flex-direction: column;
+				align-items: center;
+				gap: 0.2rem;
+				padding-top: 0.5rem;
+				width: 100%;
+			}
+			html:not(.wt-has-stacked-deck):not(:has(.site-header .nav-link:nth-child(7))) .site-header > div:last-child > div,
+			html:not(.wt-has-stacked-deck):not(:has(.site-header .nav-link:nth-child(7))) .site-header > div:last-child site-search,
+			html:not(.wt-has-stacked-deck):not(:has(.site-header .nav-link:nth-child(7))) .site-header > div:last-child theme-toggle {
+				display: inline-flex;
+				align-items: center;
+				justify-content: center;
+				width: 1.85rem;
+				height: 1.85rem;
+				padding: 0;
+				margin: 0;
+			}
+			html:not(.wt-has-stacked-deck):not(:has(.site-header .nav-link:nth-child(7))) .site-header > div:last-child > div > a,
+			html:not(.wt-has-stacked-deck):not(:has(.site-header .nav-link:nth-child(7))) .site-header > div:last-child site-search > button,
+			html:not(.wt-has-stacked-deck):not(:has(.site-header .nav-link:nth-child(7))) .site-header > div:last-child theme-toggle > button {
+				display: inline-flex;
+				align-items: center;
+				justify-content: center;
+				width: 1.85rem;
+				height: 1.85rem;
+				padding: 0.2rem;
+			}
+			html:not(.wt-has-stacked-deck):not(:has(.site-header .nav-link:nth-child(7))) .site-header > div:last-child svg {
+				width: 1.15rem;
+				height: 1.15rem;
+			}
+		}
+		/* Mobile Full-Screen Index Drawer — Crisp Contrast & Exact 01–05 Alignment */
+		@media (max-width: 39.99rem) {
+			.site-header.menu-open .nav-menu {
+				background: var(--wt-surface-0);
+			}
+			.site-header.menu-open .nav-link {
+				padding-inline: 0.75rem;
+				color: var(--wt-ink-primary);
+			}
+			.site-header.menu-open .nav-link[aria-current="page"] {
+				background: color-mix(in srgb, var(--theme-accent) 16%, var(--wt-surface-0));
+				color: var(--wt-ink-primary);
+				border-inline-start: 3px solid var(--theme-accent);
+				padding-inline: 0.75rem;
+				border-radius: 0;
+			}
+			.site-header.menu-open .nav-link[aria-current="page"]::before {
+				content: counter(wt-mnav, decimal-leading-zero);
+				position: static;
+				inset: auto;
+				display: inline-block;
+				width: auto;
+				height: auto;
+				background: none;
+				color: var(--theme-accent);
+			}
+		}
+
+		/* Authentic Yotsume-Toji 4-Hole Sewn-Binding Stitch Margin (Full-Height Spine on Short Pages) */
+		@media (min-width: 64rem) {
+			#main {
+				position: relative;
+				min-height: calc(100dvh - 10rem);
+				padding-inline-start: 2.75rem;
+			}
+			#main::before {
+				content: "";
+				position: absolute;
+				inset-block: 1.25rem;
+				inset-inline-start: 0.25rem;
+				width: 1.25rem;
+				pointer-events: none;
+				background: linear-gradient(
+					180deg,
+					var(--theme-accent) 0 18%,
+					color-mix(in srgb, var(--theme-accent) 68%, var(--wt-border-strong)) 18% 82%,
+					var(--theme-accent) 82% 100%
+				);
+				opacity: 0.84;
+				-webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='360' viewBox='0 0 20 360'%3E%3Cpath d='M1 0 V360' stroke='%23000' stroke-width='1' opacity='0.4'/%3E%3Cpath d='M13 0 V360' stroke='%23000' stroke-width='0.9' stroke-dasharray='4 5' opacity='0.35'/%3E%3Cpath d='M1 32 H13 M13 32 V132 M1 132 H13 M13 132 V228 M1 228 H13 M13 228 V328 M1 328 H13' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='square'/%3E%3Ccircle cx='13' cy='32' r='2.6' fill='%23000'/%3E%3Ccircle cx='13' cy='132' r='2.6' fill='%23000'/%3E%3Ccircle cx='13' cy='228' r='2.6' fill='%23000'/%3E%3Ccircle cx='13' cy='328' r='2.6' fill='%23000'/%3E%3C/svg%3E") left top / 20px 360px repeat-y;
+				mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='360' viewBox='0 0 20 360'%3E%3Cpath d='M1 0 V360' stroke='%23000' stroke-width='1' opacity='0.4'/%3E%3Cpath d='M13 0 V360' stroke='%23000' stroke-width='0.9' stroke-dasharray='4 5' opacity='0.35'/%3E%3Cpath d='M1 32 H13 M13 32 V132 M1 132 H13 M13 132 V228 M1 228 H13 M13 228 V328 M1 328 H13' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='square'/%3E%3Ccircle cx='13' cy='32' r='2.6' fill='%23000'/%3E%3Ccircle cx='13' cy='132' r='2.6' fill='%23000'/%3E%3Ccircle cx='13' cy='228' r='2.6' fill='%23000'/%3E%3Ccircle cx='13' cy='328' r='2.6' fill='%23000'/%3E%3C/svg%3E") left top / 20px 360px repeat-y;
+			}
+			#main::after {
+				content: "";
+				position: absolute;
+				top: 1.25rem;
+				inset-inline-start: 0.25rem;
+				width: 1.25rem;
+				height: 1.5rem;
+				pointer-events: none;
+				border-top: 2px solid var(--theme-accent);
+				border-inline-start: 2px solid var(--theme-accent);
+				background: color-mix(in srgb, var(--theme-accent-2) 14%, transparent);
+			}
+		}
+
+		/* Architectural Page-Name / Archive Title Block (#main > h1.title + q description) */
+		#main > h1.title {
+			position: relative;
+			margin-bottom: 1.75rem;
+			padding: 1.25rem 3.25rem 1.35rem 0;
+			color: var(--wt-ink-primary);
+			font-family: var(--wt-font-display);
+			font-size: var(--wt-text-display);
+			font-weight: 500;
+			letter-spacing: 0.02em;
+			line-height: 1.12;
+			border-top: 1px solid var(--wt-border-strong);
+			border-bottom: 3px double color-mix(in srgb, var(--wt-border-strong) 82%, transparent);
+		}
+		#main > h1.title::before {
+			content: "";
+			position: absolute;
+			top: -1px;
+			inset-inline-start: 0;
+			width: 4.5rem;
+			height: 2.5px;
+			background: var(--theme-accent);
+			pointer-events: none;
+		}
+		#main > h1.title::after {
+			content: "";
+			position: absolute;
+			top: 1.35rem;
+			inset-inline-end: 0;
+			width: 1.55rem;
+			height: 1.55rem;
+			pointer-events: none;
+			background: var(--theme-accent);
+			-webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='2' y='2' width='20' height='20' fill='none' stroke='%23000' stroke-width='1.8'/%3E%3Ccircle cx='12' cy='12' r='3.5' fill='%23000'/%3E%3C/svg%3E") center / contain no-repeat;
+			mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='2' y='2' width='20' height='20' fill='none' stroke='%23000' stroke-width='1.8'/%3E%3Ccircle cx='12' cy='12' r='3.5' fill='%23000'/%3E%3C/svg%3E") center / contain no-repeat;
+		}
+		#main > h1.title + q {
+			display: block;
+			margin: -0.75rem 0 2.25rem;
+			padding: 0.5rem 0 0.5rem 1.25rem;
+			border-inline-start: 2px solid color-mix(in srgb, var(--theme-accent) 65%, transparent);
+			color: var(--wt-ink-muted);
+			font-size: var(--wt-text-base);
+			line-height: 1.8;
+		}
+		#main > h1.title:has(.count-badge) .count-badge {
+			border-radius: 0;
+			border: 1px solid var(--theme-accent);
+			background: var(--wt-surface-0);
+			color: var(--wt-ink-accent);
+			padding: 0.14rem 0.55rem;
+		}
+
+		/* Persistent TOC Rail with Shiori Woven Bookmark Active Indicator (ZERO kanji!) */
+		@media (72rem <= width < 86rem) {
+			#main > .reading-column:has(> .toc-container):has([data-margin-note]) {
+				grid-template-columns: 12.25rem minmax(0, var(--wt-measure-prose)) 11.5rem;
+				column-gap: 1.5rem;
+			}
+		}
+		@media (min-width: 96rem) {
+			#main > .reading-column:has(> .toc-container):has([data-margin-note]) {
+				grid-template-columns: 15rem minmax(0, var(--wt-measure-prose)) 13rem;
+				column-gap: 1.5rem;
+			}
+		}
+		@media (min-width: 72rem) {
+			#main > .reading-column:has(> .toc-container) > .toc-container .toc-content {
+				border-inline-start: 0;
+				border-inline-end: 3px double color-mix(in srgb, var(--wt-border-strong) 70%, transparent);
+				padding-inline-start: 0;
+				padding-inline-end: 1.15rem;
+			}
+			#main > .reading-column:has(> .toc-container) > .toc-container .toc-content::before {
+				letter-spacing: 0.18em;
+				color: var(--wt-ink-accent);
+				padding-bottom: 0.45rem;
+				border-bottom: 1px solid color-mix(in srgb, var(--theme-accent) 38%, var(--wt-border-subtle));
+			}
+			#main > .reading-column:has(> .toc-container) > .toc-container .toc-link {
+				position: relative;
+				padding-inline-start: 0.65rem;
+				border-inline-start: 2px solid transparent;
+				transition: color var(--wt-dur) var(--wt-ease), border-color var(--wt-dur) var(--wt-ease), background-color var(--wt-dur) var(--wt-ease);
+			}
+			#main > .reading-column:has(> .toc-container) > .toc-container .toc-link:hover {
+				color: var(--wt-ink-primary);
+				border-inline-start-color: var(--wt-border-strong);
+			}
+		}
+		.toc-link:is(.wt-toc-active, [aria-current="location"]),
+		#main > .reading-column:has(> .toc-container) > .toc-container .toc-link:is(.wt-toc-active, [aria-current="location"], [class~="text-quote!"]) {
+			color: var(--wt-ink-accent);
+			font-weight: 600;
+			border-inline-start: 2.5px solid var(--theme-accent);
+			background: linear-gradient(90deg, color-mix(in srgb, var(--theme-accent) 10%, transparent), transparent);
+		}
+
+		/* Calm Sumi-Hairline Date Seals & Vertical Tategaki Date Spine on Desktop Listing */
+		#blog-hero time,
+		.post-card-meta-date,
+		.post-card-date {
+			font-family: var(--font-mono);
+			font-size: var(--wt-text-xs);
+			letter-spacing: 0.1em;
+			color: var(--wt-ink-accent);
+		}
+		#blog-hero time {
+			display: inline-flex;
+			align-items: center;
+			padding: 0.12rem 0.55rem;
+			border-inline-start: 2.5px solid var(--theme-accent);
+			border-block: 1px solid var(--wt-border-subtle);
+			border-inline-end: 1px solid var(--wt-border-subtle);
+			background: var(--wt-surface-1);
+		}
+		.listing-section-heading {
+			position: relative;
+			padding-bottom: 0.6rem;
+			border-bottom: 1px solid var(--wt-border-strong);
+			font-family: var(--wt-font-display);
+			font-weight: 500;
+			letter-spacing: 0.03em;
+			color: var(--wt-ink-primary);
+		}
+		.listing-section-heading::after {
+			content: "";
+			position: absolute;
+			inset-inline-start: 0;
+			bottom: -1px;
+			width: 3rem;
+			height: 2px;
+			background: var(--theme-accent);
+		}
+		.view-all-link {
+			display: inline-flex;
+			align-items: center;
+			gap: 0.35rem;
+			padding: 0.2rem 0.65rem;
+			border: 1px solid var(--wt-border-strong);
+			border-inline-start: 2.5px solid var(--theme-accent);
+			background: var(--wt-surface-0);
+			color: var(--wt-ink-primary);
+			font-family: var(--font-mono);
+			font-size: var(--wt-text-xs);
+			letter-spacing: 0.1em;
+			text-transform: uppercase;
+			transition: border-color var(--wt-dur) var(--wt-ease), color var(--wt-dur) var(--wt-ease), background-color var(--wt-dur) var(--wt-ease);
+		}
+		.view-all-link:hover {
+			border-color: var(--theme-accent);
+			color: var(--wt-ink-accent);
+			background: color-mix(in srgb, var(--theme-accent) 6%, var(--wt-surface-0));
+		}
+
+		/* Editorial Stack Listing with Serene Ma Spacing & Vertical Tategaki Date Spine */
+		:is(.post-list-item, #auto-recent-posts + section > ul > li) {
+			padding-block: 1.5rem;
+			border-top: 1px solid var(--wt-border-subtle);
+			transition: border-color var(--wt-dur) var(--wt-ease), background-color var(--wt-dur) var(--wt-ease), box-shadow var(--wt-dur) var(--wt-ease), transform var(--wt-dur) var(--wt-ease);
+		}
+		:is(.post-list-item, #auto-recent-posts + section > ul > li):hover {
+			background: color-mix(in srgb, var(--theme-accent) 7%, var(--wt-surface-0));
+			box-shadow: -4px 0 var(--theme-accent);
+			border-top-color: var(--theme-accent);
+			padding-inline-start: .4rem;
+			margin-inline-start: -.4rem;
+		}
+		:is(.post-list-item, #auto-recent-posts + section > ul > li) .site-page-link {
+			font-family: var(--wt-font-display);
+			font-size: clamp(1.3rem, 2.2vw, 1.65rem);
+			font-weight: 500;
+			line-height: 1.3;
+			color: var(--wt-ink-primary);
+			text-decoration: none;
+			background-image: linear-gradient(var(--theme-accent), var(--theme-accent));
+			background-position: 0 100%;
+			background-repeat: no-repeat;
+			background-size: 0% 1px;
+			padding-bottom: 2px;
+			transition: background-size var(--wt-dur) var(--wt-ease), color var(--wt-dur) var(--wt-ease);
+		}
+		:is(.post-list-item, #auto-recent-posts + section > ul > li):hover .site-page-link {
+			background-size: 100% 1px;
+			color: var(--wt-ink-accent);
+		}
+		:is(.post-list-item, #auto-recent-posts + section > ul > li) > q {
+			color: color-mix(in srgb, var(--wt-ink-primary) 50%, var(--wt-ink-muted));
+			line-height: 1.82;
+			padding-inline-start: 0.75rem;
+			border-inline-start: 1px solid color-mix(in srgb, var(--wt-border-strong) 75%, transparent);
+		}
+		@media (min-width: 23rem) {
+			:is(.post-list-item, #auto-recent-posts + section > ul > li) {
+				display: grid;
+				grid-template-columns: 1.85rem minmax(0, 1fr);
+				column-gap: clamp(.55rem, 2.5vw, 1.5rem);
+				align-items: start;
+			}
+			:is(.post-list-item, #auto-recent-posts + section > ul > li) > :not(.post-card-date) {
+				grid-column: 2;
+				min-width: 0;
+			}
+			:is(.post-list-item, #auto-recent-posts + section > ul > li) .post-card-date {
+				grid-column: 1;
+				grid-row: 1 / span 4;
+				@apply static m-0 block w-7 min-w-0 py-1 text-xs tracking-widest;
+				writing-mode: vertical-rl;
+				&:not(:has(~ :is(q, div))) {
+					grid-row: 2;
+					grid-column: 2;
+					writing-mode: horizontal-tb;
+					width: fit-content;
+					border: 0;
+					letter-spacing: .05em;
+				}
+				text-orientation: mixed;
+				height: max-content;
+				white-space: nowrap;
+				color: var(--wt-ink-accent);
+				border-inline-end: 1.5px solid color-mix(in srgb, var(--theme-accent) 55%, var(--wt-border-subtle));
+				padding-inline-end: 0.45rem;
+			}
+		}
+
+		/* Topics Bottom-Band Framed as Kyoto Slip Ledger */
+		.listing-grid > aside {
+			margin-top: 2rem;
+			padding: 1.5rem 1.25rem;
+			border-top: 3px double color-mix(in srgb, var(--wt-border-strong) 85%, transparent);
+			border-bottom: 1px solid var(--wt-border-subtle);
+			background: color-mix(in srgb, var(--wt-surface-1) 52%, transparent);
+		}
+		.listing-grid > aside > :is(h2, h3, span) {
+			font-family: var(--wt-font-display);
+			font-weight: 500;
+			letter-spacing: 0.08em;
+			color: var(--wt-ink-primary);
+		}
+
+		/* Hyogu Stepped Silk-Matted Exhibition Plates with Disciplined 4:3 Framing & Serene Hover */
+		.post-card {
+			position: relative;
+			padding: 0.95rem;
+			border: 1px solid var(--wt-border-strong);
+			border-radius: 0;
+			background: var(--wt-surface-0);
+			box-shadow:
+				inset 0 0 0 5px var(--wt-surface-1),
+				inset 0 0 0 6px color-mix(in srgb, var(--wt-border-subtle) 86%, transparent),
+				var(--wt-paper-lift);
+			transition: border-color var(--wt-dur) var(--wt-ease), transform var(--wt-dur) var(--wt-ease), box-shadow var(--wt-dur) var(--wt-ease);
+		}
+		:root.dark .post-card {
+			background: color-mix(in srgb, var(--wt-surface-1) 62%, var(--wt-surface-0));
+			border-color: color-mix(in srgb, var(--wt-kintsugi) 28%, var(--wt-border-strong));
+			box-shadow:
+				inset 0 0 0 5px var(--wt-surface-0),
+				inset 0 0 0 6px color-mix(in srgb, var(--wt-kintsugi) 22%, var(--wt-border-subtle)),
+				var(--wt-paper-lift);
+		}
+		.gallery-grid > .post-card .post-card-image-container,
+		.gallery-grid > .post-card:nth-child(3n + 2) .post-card-image-container {
+			aspect-ratio: 4 / 3;
+			overflow: hidden;
+			border-radius: 0;
+		}
+		.post-card-image-container img,
+		.post-card-image {
+			width: 100%;
+			height: 100%;
+			object-fit: cover;
+			object-position: top;
+			border-radius: 0;
+		}
+		.post-card::before {
+			content: "";
+			position: absolute;
+			bottom: 0.35rem;
+			inset-inline-start: 0.35rem;
+			width: 0.75rem;
+			height: 0.75rem;
+			border-bottom: 2px solid var(--theme-accent);
+			border-inline-start: 2px solid var(--theme-accent);
+			opacity: 0;
+			pointer-events: none;
+			transition: opacity var(--wt-dur) var(--wt-ease);
+		}
+		.post-card::after {
+			content: "";
+			position: absolute;
+			top: 0.35rem;
+			inset-inline-end: 0.35rem;
+			width: 0.75rem;
+			height: 0.75rem;
+			border-top: 2px solid var(--theme-accent);
+			border-inline-end: 2px solid var(--theme-accent);
+			opacity: 0.5;
+			pointer-events: none;
+			transition: opacity var(--wt-dur) var(--wt-ease);
+		}
+		@media (hover: hover) {
+			.post-card:hover {
+				border-color: var(--theme-accent);
+				transform: translateY(-3px);
+				box-shadow:
+					inset 0 0 0 5px var(--wt-surface-1),
+					inset 0 0 0 6px color-mix(in srgb, var(--theme-accent) 34%, var(--wt-border-subtle)),
+					0 14px 28px -16px color-mix(in srgb, var(--wt-ink-primary) 26%, transparent);
+			}
+			.post-card:hover::before,
+			.post-card:hover::after {
+				opacity: 1;
+			}
+			.post-card:hover .post-card-title {
+				background-size: 100% 1.5px;
+				color: var(--wt-ink-accent);
+			}
+		}
+		.post-card:active {
+			opacity: 0.88;
+			transform: translateY(0);
+		}
+		.post-card-title {
+			font-family: var(--wt-font-display);
+			font-weight: 500;
+			letter-spacing: 0.01em;
+			text-decoration: none;
+			background-image: linear-gradient(var(--theme-accent), var(--theme-accent));
+			background-position: 0 100%;
+			background-repeat: no-repeat;
+			background-size: 0% 1.5px;
+			padding-bottom: 2px;
+			transition: background-size var(--wt-dur) var(--wt-ease), color var(--wt-dur) var(--wt-ease);
+		}
+		.post-card-excerpt {
+			color: var(--wt-ink-muted);
+			line-height: 1.75;
+		}
+		.post-card-image-container > div:has(> [aria-label="Pinned Post"]) {
+			border-radius: 0;
+			border: 1px solid var(--theme-accent);
+			background: var(--wt-surface-0);
+			box-shadow: inset 0 0 0 2px var(--wt-surface-0), inset 0 0 0 3px color-mix(in srgb, var(--theme-accent) 32%, transparent);
+		}
+
+		/* Tanzaku Hanging Poetry-Slip Tags with Eyelet + Double Vermilion End-Rule */
+		.notion-tag,
+		.post-card-tags a,
+		#blog-hero a[class*="bg-tag"],
+		.listing-grid > aside li > a {
+			position: relative;
+			padding: 0.22rem 0.68rem 0.22rem 1.38rem;
+			border-radius: 0;
+			border-block: 1px solid color-mix(in srgb, var(--theme-accent-2) 34%, transparent);
+			border-inline-end: 1px solid color-mix(in srgb, var(--theme-accent-2) 34%, transparent);
+			border-inline-start: 3px double var(--theme-accent);
+			transition: border-color var(--wt-dur) var(--wt-ease), color var(--wt-dur) var(--wt-ease), background-color var(--wt-dur) var(--wt-ease);
+		}
+		.notion-tag:hover,
+		.post-card-tags a:hover,
+		#blog-hero a[class*="bg-tag"]:hover,
+		.listing-grid > aside li > a:hover {
+			border-color: var(--theme-accent);
+			color: var(--wt-ink-accent);
+			background: color-mix(in srgb, var(--theme-accent) 7%, var(--wt-surface-0));
+		}
+		.notion-tag::before,
+		.post-card-tags a::before,
+		#blog-hero a[class*="bg-tag"]::before,
+		.listing-grid > aside li > a::before {
+			content: "";
+			position: absolute;
+			inset-inline-start: 0.42rem;
+			top: 50%;
+			width: 0.4rem;
+			height: 0.4rem;
+			transform: translateY(-50%);
+			border-radius: 9999px;
+			pointer-events: none;
+			background: var(--wt-surface-0);
+			border: 1.5px solid color-mix(in srgb, var(--theme-accent-2) 65%, var(--theme-accent));
+		}
+		.count-badge {
+			font-family: var(--font-mono);
+			font-size: var(--wt-text-xs);
+			color: var(--wt-ink-accent);
+		}
+
+		/* Authors, Bylines & Bookcraft Directories */
+		.author-byline {
+			color: var(--wt-ink-muted);
+			letter-spacing: 0.02em;
+		}
+		.author-byline .author-name-link {
+			color: var(--wt-ink-primary);
+			text-decoration-color: color-mix(in srgb, var(--theme-accent) 55%, transparent);
+		}
+		.author-byline .author-name-link:hover {
+			color: var(--wt-ink-accent);
+		}
+		/* Compact Okuzuke Colophon Authors, Hyogu-Matted Portrait & Bookcraft Directories */
+		.author-profile-hero,
+		#main > div:has(h1.title .count-badge) {
+			max-width: min(100%, 44rem);
+			padding: 1rem 1.25rem;
+			gap: 0.9rem;
+			background: var(--wt-surface-0);
+			border: 1px solid var(--wt-border-strong);
+			box-shadow:
+				inset 0 0 0 4px var(--wt-surface-1),
+				inset 0 0 0 5px var(--wt-border-subtle);
+		}
+		.author-profile-hero .author-avatar,
+		#main > div:has(h1.title .count-badge) > img {
+			width: 3.25rem;
+			height: 3.25rem;
+			border-radius: var(--wt-avatar-radius);
+			padding: 3px;
+			background: var(--wt-surface-1);
+			border: 1px solid var(--wt-border-strong);
+			box-shadow: inset 0 0 0 2px var(--wt-surface-0);
+		}
+		.author-profile-hero h1.title > span,
+		#main > div:has(h1.title .count-badge) h1.title > span {
+			font-size: var(--wt-text-2xl);
+			line-height: 1.18;
+		}
+		.author-profile-hero .author-bio {
+			font-size: var(--wt-text-sm);
+			line-height: 1.55;
+			color: var(--wt-ink-muted);
+		}
+		.author-profile-hero .author-website-link {
+			margin-top: 0.45rem;
+			padding: 0.18rem 0.6rem;
+			font-size: var(--wt-text-xs);
+			border-radius: 0;
+			border: 1px solid var(--wt-border-strong);
+			border-inline-start: 3px double var(--theme-accent);
+			background: var(--wt-surface-0);
+			color: var(--wt-ink-primary);
+		}
+		#main > .grid:has(.count-badge) {
+			--wt-index-track: 13rem;
+			--wt-index-gap: .5rem 1.2rem;
+			max-width: 44rem;
+		}
+		#main > .grid:has(.count-badge):has([data-author-initials], .author-avatar) {
+			max-width: min(100%, 44rem);
+			grid-template-columns: repeat(auto-fill, minmax(min(100%, 15.5rem), 1fr));
+			gap: 0.65rem;
+		}
+		#main > .grid:has(.count-badge):has([data-author-initials], .author-avatar) > div {
+			padding: 0.55rem 2.5rem 0.55rem 1.45rem;
+		}
+		.author-profile-hero .author-website-link:hover {
+			border-color: var(--theme-accent);
+			color: var(--wt-ink-accent);
+		}
+		#main > .grid:has(.count-badge) > div {
+			position: relative;
+			padding: 0.5rem 2.4rem 0.5rem 1.45rem;
+			background: var(--wt-surface-0);
+			border: 1px solid color-mix(in srgb, var(--theme-accent-2) 34%, var(--wt-border-subtle));
+			border-inline-start: 3px double var(--theme-accent);
+			border-radius: 0;
+			box-shadow: var(--wt-paper-lift);
+			transition: border-color var(--wt-dur) var(--wt-ease), background-color var(--wt-dur) var(--wt-ease), transform var(--wt-dur) var(--wt-ease), box-shadow var(--wt-dur) var(--wt-ease);
+		}
+		#main > .grid:has(.count-badge) > div .count-badge {
+			padding: 0.08rem 0.42rem;
+			border: 1px solid color-mix(in srgb, var(--theme-accent) 48%, var(--wt-border-subtle));
+			background: color-mix(in srgb, var(--theme-accent) 5%, var(--wt-surface-0));
+		}
+		#main > .grid:has(.count-badge) > div::before {
+			content: "";
+			position: absolute;
+			inset-inline-start: 0.45rem;
+			top: 50%;
+			width: 0.42rem;
+			height: 0.42rem;
+			transform: translateY(-50%);
+			border-radius: 9999px;
+			background: var(--wt-surface-0);
+			border: 1.5px solid color-mix(in srgb, var(--theme-accent-2) 65%, var(--theme-accent));
+			pointer-events: none;
+		}
+		#main > .grid:has(.count-badge) > div:hover {
+			border-color: var(--theme-accent);
+			background: color-mix(in srgb, var(--theme-accent) 6%, var(--wt-surface-0));
+			transform: translateY(-1px);
+		}
+		#main > ul:has(> li > div > .site-page-link) > li {
+			position: relative;
+			border: 1px solid color-mix(in srgb, var(--wt-border-subtle) 85%, transparent);
+			border-inline-start: 3px double var(--theme-accent);
+			padding: 1rem 2.75rem 1rem 1.35rem;
+			background: color-mix(in srgb, var(--wt-surface-0) 78%, var(--wt-surface-1));
+			box-shadow: var(--wt-paper-lift);
+			transition: background-color var(--wt-dur) var(--wt-ease), border-color var(--wt-dur) var(--wt-ease), transform var(--wt-dur) var(--wt-ease);
+		}
+		#main > ul:has(> li > div > .site-page-link) > li::after {
+			content: "";
+			position: absolute;
+			inset-inline-end: 1rem;
+			top: 50%;
+			width: 0.8rem;
+			height: 0.8rem;
+			transform: translateY(-50%);
+			background: var(--theme-accent);
+			opacity: 0.52;
+			pointer-events: none;
+			-webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 14'%3E%3Cpolygon points='7,1 13,7 7,13 1,7' fill='none' stroke='%23000' stroke-width='1.6'/%3E%3Ccircle cx='7' cy='7' r='1.8' fill='%23000'/%3E%3C/svg%3E") center / contain no-repeat;
+			mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 14'%3E%3Cpolygon points='7,1 13,7 7,13 1,7' fill='none' stroke='%23000' stroke-width='1.6'/%3E%3Ccircle cx='7' cy='7' r='1.8' fill='%23000'/%3E%3C/svg%3E") center / contain no-repeat;
+			transition: opacity var(--wt-dur) var(--wt-ease), transform var(--wt-dur) var(--wt-ease);
+		}
+		#main > ul:has(> li > div > .site-page-link) > li:hover {
+			border-color: var(--theme-accent);
+			background: var(--wt-surface-1);
+			transform: translateX(3px);
+		}
+		#main > ul:has(> li > div > .site-page-link) > li:hover::after {
+			opacity: 1;
+			transform: translateY(-50%) scale(1.12);
+		}
+
+		/* Daisen Title-Slip Hero Anchor with Pure Geometric Vermilion Seal-Dot (ZERO kanji!) */
+		#blog-hero {
+			position: relative;
+			padding: 1.35rem 1.35rem 1.5rem;
+			background: color-mix(in srgb, var(--wt-surface-1) 46%, var(--wt-surface-0));
+			border: 1px solid color-mix(in srgb, var(--wt-border-subtle) 88%, transparent);
+			border-top: 2px solid var(--theme-accent);
+			border-bottom: 3px double color-mix(in srgb, var(--wt-border-strong) 80%, transparent);
+			box-shadow: inset 0 0 0 4px var(--wt-surface-0), var(--wt-paper-lift);
+		}
+		:root.dark #blog-hero {
+			border-color: color-mix(in srgb, var(--wt-kintsugi) 26%, var(--wt-border-strong));
+			border-top-color: var(--wt-kintsugi);
+		}
+		#blog-hero span:has(> time) {
+			display: inline-flex;
+			align-items: center;
+			gap: 0.4rem;
+			background: transparent;
+			border: 0;
+			padding: 0;
+		}
+		#blog-hero span:has(> time) > time {
+			border: 0;
+			border-inline-start: 0;
+			background: transparent;
+			padding: 0;
+			box-shadow: none;
+		}
+		#blog-hero h1.title {
+			padding-inline-end: 2.75rem;
+			font-weight: 500;
+			letter-spacing: 0.015em;
+			line-height: 1.15;
+		}
+		#blog-hero::after {
+			content: "";
+			position: absolute;
+			top: 0.65rem;
+			right: 0.65rem;
+			inset-inline-end: 0.65rem;
+			z-index: 4;
+			width: 1.75rem;
+			height: 1.75rem;
+			pointer-events: none;
+			background: var(--theme-accent);
+			-webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='2' y='2' width='20' height='20' fill='none' stroke='%23000' stroke-width='1.8'/%3E%3Crect x='6' y='6' width='12' height='12' fill='none' stroke='%23000' stroke-width='1'/%3E%3Ccircle cx='12' cy='12' r='3.2' fill='%23000'/%3E%3C/svg%3E") center / contain no-repeat;
+			mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='2' y='2' width='20' height='20' fill='none' stroke='%23000' stroke-width='1.8'/%3E%3Crect x='6' y='6' width='12' height='12' fill='none' stroke='%23000' stroke-width='1'/%3E%3Ccircle cx='12' cy='12' r='3.2' fill='%23000'/%3E%3C/svg%3E") center / contain no-repeat;
+		}
+		.wt-stacked-pane #blog-hero {
+			padding-top: 2.75rem;
+		}
+		#blog-hero .cover-hero-container,
+		.cover-hero-container,
+		.listing-grid .wt-stream-item > .cover-hero-container {
+			border-radius: 0;
+			padding: 0.45rem;
+			background: var(--wt-surface-1);
+			border: 1px solid var(--wt-border-strong);
+			box-shadow: inset 0 0 0 3px var(--wt-surface-0), inset 0 0 0 4px var(--wt-border-subtle);
+		}
+		.cover-hero-container img {
+			border-radius: 0;
+		}
+
+		/* Suppress default # anchor hashes across all headings */
+		.hasId::before,
+		.non-toggle-h2::before,
+		#auto-recent-posts::before {
+			content: none;
+			display: none;
+		}
+
+		/* Serene Ma Reading Rhythm & Cohesive Sumi H1–H4 Heading System (ZERO # hashes) */
+		.post-body {
+			line-height: 1.9;
+		}
+		.post-body .notion-h1:not(.toggle-heading):not(:where(.code-injected, .external-html, .wt-raw-html) *) {
+			position: relative;
+			margin-top: 3.5rem;
+			margin-bottom: 1.25rem;
+			padding-inline-start: 0;
+			padding-bottom: 0.6rem;
+			border-inline-start: 0;
+			border-bottom: 1px solid color-mix(in srgb, var(--wt-border-strong) 78%, transparent);
+			font-weight: 500;
+			letter-spacing: 0.015em;
+		}
+		.post-body .notion-h1:not(.toggle-heading):not(:where(.code-injected, .external-html, .wt-raw-html) *)::after {
+			content: "";
+			position: absolute;
+			inset-inline-start: 0;
+			bottom: -1.5px;
+			width: 4.5rem;
+			height: 2.5px;
+			background: linear-gradient(90deg, var(--wt-kintsugi) 0 2.75rem, var(--theme-accent) 2.75rem 4.5rem);
+			pointer-events: none;
+		}
+		.post-body .notion-h2:not(.toggle-heading):not(:where(.code-injected, .external-html, .wt-raw-html) *),
+		.post-body .non-toggle-h2:not(:where(.code-injected, .external-html, .wt-raw-html) *) {
+			position: relative;
+			display: flex;
+			align-items: center;
+			gap: 0.52rem;
+			margin-top: 2.5rem;
+			margin-bottom: 0.9rem;
+			padding-bottom: 0.28rem;
+			border-bottom: 1px solid color-mix(in srgb, var(--wt-border-subtle) 85%, transparent);
+			font-weight: 500;
+		}
+		.post-body .notion-h2:not(.toggle-heading):not(:where(.code-injected, .external-html, .wt-raw-html) *)::before,
+		.post-body .non-toggle-h2:not(:where(.code-injected, .external-html, .wt-raw-html) *)::before {
+			content: "";
+			display: inline-block;
+			position: static;
+			margin-left: 0;
+			width: 0.62rem;
+			height: 0.62rem;
+			flex-shrink: 0;
+			background: var(--theme-accent);
+			opacity: 0.85;
+			-webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpolygon points='6,1 11,6 6,11 1,6' fill='none' stroke='%23000' stroke-width='1.5'/%3E%3Ccircle cx='6' cy='6' r='1.4' fill='%23000'/%3E%3C/svg%3E") center / contain no-repeat;
+			mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpolygon points='6,1 11,6 6,11 1,6' fill='none' stroke='%23000' stroke-width='1.5'/%3E%3Ccircle cx='6' cy='6' r='1.4' fill='%23000'/%3E%3C/svg%3E") center / contain no-repeat;
+		}
+		.post-body .notion-h3:not(.toggle-heading):not(:where(.code-injected, .external-html, .wt-raw-html) *) {
+			margin-top: 1.85rem;
+			padding-bottom: 0.25rem;
+			border-bottom: 1px dotted color-mix(in srgb, var(--theme-accent-2) 45%, var(--wt-border-subtle));
+			font-weight: 500;
+			letter-spacing: 0.02em;
+		}
+		.post-body .notion-h4:not(.toggle-heading):not(:where(.code-injected, .external-html, .wt-raw-html) *) {
+			display: flex;
+			align-items: center;
+			gap: 0.42rem;
+			margin-top: 1.45rem;
+			font-family: var(--font-mono);
+			font-size: var(--wt-text-sm);
+			font-weight: 500;
+			letter-spacing: 0.08em;
+			text-transform: uppercase;
+			color: var(--wt-ink-muted);
+		}
+		.post-body .notion-h4:not(.toggle-heading):not(:where(.code-injected, .external-html, .wt-raw-html) *)::before {
+			content: "";
+			display: inline-block;
+			position: static;
+			margin-left: 0;
+			width: 0.34rem;
+			height: 0.34rem;
+			flex-shrink: 0;
+			border-radius: 9999px;
+			background: var(--wt-kintsugi);
+			opacity: 0.9;
+		}
+
+		/* Ink emphasis, seal-red corrections and corner brackets for literal text. */
+		.post-body strong.font-semibold:not(:where(.code-injected, .external-html, .wt-raw-html) *) {
+			font-weight: 700;
+			letter-spacing: 0.02em;
+		}
+		.post-body em.font-italic:not(:where(.code-injected, .external-html, .wt-raw-html) *) {
+			font-style: italic;
+		}
+		.post-body em.font-italic:is(:lang(ja), :lang(zh), :lang(ko)):not(:where(.code-injected, .external-html, .wt-raw-html) *) {
+			font-style: normal;
+			text-emphasis: filled sesame;
+			text-emphasis-position: over right;
+			text-emphasis-color: var(--wt-kintsugi);
+		}
+		.post-body .annotation-underline:not(:where(.code-injected, .external-html, .wt-raw-html) *) {
+			text-decoration: underline solid var(--wt-kintsugi);
+			text-decoration-thickness: 0.055em;
+			text-underline-offset: 0.19em;
+			text-decoration-skip-ink: auto;
+		}
+		.post-body .annotation-strikethrough:not(:where(.code-injected, .external-html, .wt-raw-html) *) {
+			text-decoration: line-through var(--theme-accent);
+			text-decoration-thickness: 0.085em;
+		}
+		.post-body code.annotation-code.bg-default:not(:where(.code-injected, .external-html, .wt-raw-html) *) {
+			--wt-bracket: linear-gradient(var(--wt-kintsugi) 0 0);
+			background:
+				var(--wt-bracket) top left / 0.42em 1px no-repeat,
+				var(--wt-bracket) top left / 1px 0.42em no-repeat,
+				var(--wt-bracket) bottom right / 0.42em 1px no-repeat,
+				var(--wt-bracket) bottom right / 1px 0.42em no-repeat,
+				var(--wt-surface-1);
+			border: 0;
+			border-radius: 0;
+			box-decoration-break: clone;
+		}
+
+		/* Tapered Calligraphic Sumi/Vermilion Brush-Stroke Pure-SVG Prose Links */
+		.post-body a:not(.notion-tag, .bookmark-card, .notion-file-link, .notion-file-preview, .footnote-marker-ref, .citation-marker-ref, .mediaglightbox):not(:has(> img)):not(:where(.code-injected, .external-html, .wt-raw-html) *) {
+			text-decoration: none;
+			color: var(--theme-link);
+			padding-bottom: 3px;
+			background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='6' viewBox='0 0 120 6' preserveAspectRatio='none'%3E%3Cpath d='M0 3.6 Q24 1.6 58 2.8 T120 2.6 Q86 4.4 50 4 T0 3.6 Z' fill='%23b83220' fill-opacity='0.78'/%3E%3C/svg%3E");
+			background-repeat: no-repeat;
+			background-position: 0 100%;
+			background-size: 100% 5px;
+			-webkit-box-decoration-break: clone;
+			box-decoration-break: clone;
+			transition: background-size var(--wt-dur) var(--wt-ease), color var(--wt-dur) var(--wt-ease), background-color var(--wt-dur) var(--wt-ease);
+		}
+		:root.dark .post-body a:not(.notion-tag, .bookmark-card, .notion-file-link, .notion-file-preview, .footnote-marker-ref, .citation-marker-ref, .mediaglightbox):not(:has(> img)):not(:where(.code-injected, .external-html, .wt-raw-html) *) {
+			background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='6' viewBox='0 0 120 6' preserveAspectRatio='none'%3E%3Cpath d='M0 3.6 Q24 1.6 58 2.8 T120 2.6 Q86 4.4 50 4 T0 3.6 Z' fill='%23ec7a60' fill-opacity='0.82'/%3E%3C/svg%3E");
+		}
+		.post-body a:not(.notion-tag, .bookmark-card, .notion-file-link, .notion-file-preview, .footnote-marker-ref, .citation-marker-ref, .mediaglightbox):not(:has(> img)):not(:where(.code-injected, .external-html, .wt-raw-html) *):hover,
+		.post-body a:not(.notion-tag, .bookmark-card, .notion-file-link, .notion-file-preview, .footnote-marker-ref, .citation-marker-ref, .mediaglightbox):not(:has(> img)):not(:where(.code-injected, .external-html, .wt-raw-html) *):focus-visible {
+			color: var(--wt-ink-accent);
+			background-size: 100% 6px;
+			background-color: color-mix(in srgb, var(--theme-accent) 8%, transparent);
+		}
+
+		/* Soft Kintsugi Gold-Leaf / Pale Vermilion Watercolor Brush-Wash Highlights */
+		.post-body mark:not(:where(.code-injected, .external-html, .wt-raw-html) mark),
+		.pagefind-highlight {
+			background-color: transparent;
+			background-image:
+				radial-gradient(ellipse 96% 82% at 22% 52%, color-mix(in srgb, var(--wt-kintsugi) 28%, transparent) 0%, transparent 72%),
+				radial-gradient(ellipse 94% 78% at 76% 48%, color-mix(in srgb, var(--theme-accent) 22%, transparent) 0%, transparent 74%),
+				linear-gradient(90deg, transparent 0%, color-mix(in srgb, var(--wt-kintsugi) 18%, transparent) 12%, color-mix(in srgb, var(--theme-accent) 16%, transparent) 88%, transparent 100%);
+			color: var(--wt-ink-primary);
+			padding: 0.08em 0.42em;
+			border-radius: 9999px;
+			border: 0;
+			box-shadow: none;
+			-webkit-box-decoration-break: clone;
+			box-decoration-break: clone;
+		}
+
+		/* Sculptural Kagikakko Corner-Bracket Quotes (Pure geometric borders, ZERO kanji!) */
+		.post-body .nquote:not(:where(.code-injected, .external-html, .wt-raw-html) *) {
+			position: relative;
+			margin-block: 2.35rem;
+			border: 0;
+			padding-block: 1.65rem;
+			background: linear-gradient(
+				180deg,
+				color-mix(in srgb, var(--wt-surface-1) 92%, transparent),
+				color-mix(in srgb, var(--wt-surface-1) 62%, transparent)
+			);
+			color: var(--wt-ink-primary);
+		}
+		.post-body .nquote:not(:where(.code-injected, .external-html, .wt-raw-html) *) > .quote-children {
+			padding: 0.25rem 2.25rem 0.25rem 2rem;
+		}
+		.post-body .nquote:not(:where(.code-injected, .external-html, .wt-raw-html) *)::before {
+			content: "";
+			position: absolute;
+			top: 0.65rem;
+			inset-inline-start: 0.75rem;
+			width: 1.25rem;
+			height: 1.25rem;
+			pointer-events: none;
+			border-top: 2.5px solid var(--theme-accent);
+			border-inline-start: 2.5px solid var(--theme-accent);
+		}
+		.post-body .nquote:not(:where(.code-injected, .external-html, .wt-raw-html) *)::after {
+			content: "";
+			position: absolute;
+			bottom: 0.65rem;
+			inset-inline-end: 0.75rem;
+			width: 1.25rem;
+			height: 1.25rem;
+			pointer-events: none;
+			border-bottom: 2.5px solid var(--theme-accent);
+			border-inline-end: 2.5px solid var(--theme-accent);
+		}
+
+		/* Mizuhiki Twisted Washi-Cord & Awaji-Musubi Knot Callouts + Kintsugi Gold-Seam Depth */
+		.post-body .callout:not(:where(.code-injected, .external-html, .wt-raw-html) *) {
+			position: relative;
+			border: 1px solid color-mix(in srgb, var(--wt-border-strong) 88%, transparent);
+			background: color-mix(in srgb, var(--wt-surface-1) 88%, var(--wt-surface-0));
+			padding: 1.45rem 1.35rem 1.25rem;
+			box-shadow:
+				inset 0 0 0 4px var(--wt-surface-0),
+				inset 0 0 0 5px color-mix(in srgb, var(--wt-border-subtle) 85%, transparent),
+				var(--wt-paper-lift);
+		}
+		:root.dark .post-body .callout:not(:where(.code-injected, .external-html, .wt-raw-html) *) {
+			border-color: color-mix(in srgb, var(--wt-kintsugi) 44%, var(--wt-border-strong));
+			box-shadow:
+				inset 0 0 0 4px var(--wt-surface-0),
+				inset 0 0 0 5px color-mix(in srgb, var(--wt-kintsugi) 34%, transparent),
+				0 14px 32px -18px color-mix(in srgb, black 68%, transparent);
+		}
+		.post-body .callout:not(:where(.code-injected, .external-html, .wt-raw-html) *) > .callout-icon {
+			display: inline-flex;
+			align-items: center;
+			justify-content: center;
+			min-width: 2rem;
+			height: 2rem;
+			padding: 0.2rem;
+			background: var(--wt-surface-0);
+			border: 1px solid color-mix(in srgb, var(--theme-accent) 52%, var(--wt-border-strong));
+			box-shadow: inset 0 0 0 2px var(--wt-surface-0), inset 0 0 0 3px color-mix(in srgb, var(--theme-accent) 22%, transparent);
+		}
+		.post-body .callout:not(:where(.code-injected, .external-html, .wt-raw-html) *)::before {
+			content: "";
+			position: absolute;
+			top: -7px;
+			left: 50%;
+			width: 7.5rem;
+			height: 14px;
+			transform: translateX(-50%);
+			z-index: 2;
+			pointer-events: none;
+			background: linear-gradient(90deg, var(--theme-accent) 0 46%, var(--theme-accent-2) 54% 100%);
+			-webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 14'%3E%3Cpath d='M2 6 H48 M72 6 H118 M2 8.5 H48 M72 8.5 H118' stroke='%23000' stroke-width='1.1' fill='none'/%3E%3Ccircle cx='54' cy='7' r='4.2' fill='none' stroke='%23000' stroke-width='1.4'/%3E%3Ccircle cx='66' cy='7' r='4.2' fill='none' stroke='%23000' stroke-width='1.4'/%3E%3Ccircle cx='60' cy='7' r='2.4' fill='none' stroke='%23000' stroke-width='1.4'/%3E%3C/svg%3E") center / contain no-repeat;
+			mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 14'%3E%3Cpath d='M2 6 H48 M72 6 H118 M2 8.5 H48 M72 8.5 H118' stroke='%23000' stroke-width='1.1' fill='none'/%3E%3Ccircle cx='54' cy='7' r='4.2' fill='none' stroke='%23000' stroke-width='1.4'/%3E%3Ccircle cx='66' cy='7' r='4.2' fill='none' stroke='%23000' stroke-width='1.4'/%3E%3Ccircle cx='60' cy='7' r='2.4' fill='none' stroke='%23000' stroke-width='1.4'/%3E%3C/svg%3E") center / contain no-repeat;
+		}
+		.post-body .callout:not(:where(.code-injected, .external-html, .wt-raw-html) *)::after {
+			content: "";
+			position: absolute;
+			top: -2px;
+			left: 50%;
+			width: 7.75rem;
+			height: 4px;
+			transform: translateX(-50%);
+			background: var(--wt-surface-0);
+			z-index: 1;
+			pointer-events: none;
+		}
+		.post-body .callout .callout {
+			box-shadow: none;
+			border: 1px solid color-mix(in srgb, var(--wt-border-subtle) 90%, transparent);
+			padding: 0.9rem 1rem;
+		}
+		.post-body .callout .callout::before,
+		.post-body .callout .callout::after {
+			display: none;
+		}
+
+		/* Bookcraft Square-Framed Tabular Ordered Lists (Pure index digits, ZERO kanji!) */
+		.post-body .notion-list-ol:not(:where(.code-injected, .external-html, .wt-raw-html) *) {
+			list-style: none;
+			counter-reset: wt-wahon-ol;
+			padding-inline-start: 0;
+		}
+		.post-body .notion-list-ol:not(:where(.code-injected, .external-html, .wt-raw-html) *) > li {
+			position: relative;
+			counter-increment: wt-wahon-ol;
+			padding-inline-start: 2.15rem;
+			margin-block: 0.45rem;
+		}
+		.post-body .notion-list-ol[data-level="1"]:not(:where(.code-injected, .external-html, .wt-raw-html) *) > li::before {
+			content: counter(wt-wahon-ol, decimal-leading-zero);
+			position: absolute;
+			inset-inline-start: 0;
+			top: 0.25em;
+			display: inline-flex;
+			align-items: center;
+			justify-content: center;
+			width: 1.55rem;
+			height: 1.45rem;
+			font-family: var(--font-mono);
+			font-size: var(--wt-text-xs);
+			font-variant-numeric: tabular-nums;
+			line-height: 1;
+			color: var(--wt-ink-accent);
+			border: 1px solid color-mix(in srgb, var(--theme-accent) 62%, transparent);
+			background: color-mix(in srgb, var(--theme-accent) 6%, var(--wt-surface-0));
+		}
+		.post-body .notion-list-ol[data-level="2"]:not(:where(.code-injected, .external-html, .wt-raw-html) *) > li::before {
+			content: counter(wt-wahon-ol);
+			position: absolute;
+			inset-inline-start: 0.15rem;
+			top: 0.28em;
+			display: inline-flex;
+			align-items: center;
+			justify-content: center;
+			width: 1.25rem;
+			height: 1.25rem;
+			border-radius: 9999px;
+			font-family: var(--font-mono);
+			font-size: var(--wt-text-xs);
+			line-height: 1;
+			color: var(--wt-ink-primary);
+			border: 1px solid color-mix(in srgb, var(--theme-accent-2) 65%, transparent);
+		}
+		.post-body .notion-list-ol[data-level="0"]:not(:where(.code-injected, .external-html, .wt-raw-html) *) > li::before {
+			content: counter(wt-wahon-ol, lower-roman) ".";
+			position: absolute;
+			inset-inline-start: 0.1rem;
+			top: 0.15em;
+			font-family: var(--font-mono);
+			font-size: var(--wt-text-xs);
+			color: var(--wt-ink-muted);
+		}
+
+		/* Hanabishi Diamond & Geometric Dot Bulleted Lists */
+		.post-body .notion-list-ul:not(:where(.code-injected, .external-html, .wt-raw-html) *) {
+			list-style: none;
+			padding-inline-start: 0;
+		}
+		.post-body .notion-list-ul:not(:where(.code-injected, .external-html, .wt-raw-html) *) > li {
+			position: relative;
+			padding-inline-start: 1.55rem;
+			margin-block: 0.35rem;
+		}
+		.post-body .notion-list-ul:not(:where(.code-injected, .external-html, .wt-raw-html) *) > li::before {
+			content: "";
+			position: absolute;
+			inset-inline-start: 0.2rem;
+			top: 0.62em;
+			width: 0.52rem;
+			height: 0.52rem;
+			background: var(--theme-accent);
+			-webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpolygon points='6,1 11,6 6,11 1,6' fill='%23000'/%3E%3C/svg%3E") center / contain no-repeat;
+			mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpolygon points='6,1 11,6 6,11 1,6' fill='%23000'/%3E%3C/svg%3E") center / contain no-repeat;
+		}
+		.post-body .notion-list-ul .notion-list-ul:not(:where(.code-injected, .external-html, .wt-raw-html) *) > li::before {
+			content: "·";
+			top: 0.02em;
+			width: auto;
+			height: auto;
+			font-size: var(--wt-text-xl);
+			line-height: 1.2;
+			background: none;
+			-webkit-mask: none;
+			mask: none;
+			color: var(--theme-accent-2);
+		}
+
+		/* Vermilion Geometric Circle-Check Approval Checkboxes */
+		.post-body .to-do:not(:where(.code-injected, .external-html, .wt-raw-html) *) .todo-item {
+			align-items: flex-start;
+			gap: 0.55rem;
+			padding-block: 0.15rem;
+		}
+		.post-body .to-do:not(:where(.code-injected, .external-html, .wt-raw-html) *) .todo-checkbox-wrapper {
+			position: relative;
+			display: inline-flex;
+			align-items: center;
+			justify-content: center;
+			width: 1.25rem;
+			height: 1.25rem;
+			margin-top: 0.3rem;
+			flex-shrink: 0;
+		}
+		.post-body .to-do:not(:where(.code-injected, .external-html, .wt-raw-html) *) .todo-checkbox-icon {
+			opacity: 0;
+			width: 100%;
+			height: 100%;
+		}
+		.post-body .to-do:not(:where(.code-injected, .external-html, .wt-raw-html) *) .todo-checkbox-wrapper:has([aria-label="checkbox-unchecked"])::after {
+			content: "";
+			position: absolute;
+			inset: 2px;
+			border: 1.25px solid color-mix(in srgb, var(--wt-ink-muted) 70%, transparent);
+			background: var(--wt-surface-0);
+			pointer-events: none;
+		}
+		.post-body .to-do:not(:where(.code-injected, .external-html, .wt-raw-html) *) .todo-checkbox-wrapper:has([aria-label="checkbox-checked"])::after {
+			content: "";
+			position: absolute;
+			inset: 0;
+			background: var(--theme-accent);
+			pointer-events: none;
+			-webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Ccircle cx='10' cy='10' r='8.2' fill='none' stroke='%23000' stroke-width='1.7'/%3E%3Cpath d='M5.8 10.2 L8.7 13.2 L14.4 6.8' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
+			mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Ccircle cx='10' cy='10' r='8.2' fill='none' stroke='%23000' stroke-width='1.7'/%3E%3Cpath d='M5.8 10.2 L8.7 13.2 L14.4 6.8' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
+		}
+		.post-body .to-do:not(:where(.code-injected, .external-html, .wt-raw-html) *) .todo-item:has([aria-label="checkbox-checked"]) .todo-text {
+			color: var(--wt-ink-muted);
+			text-decoration-color: color-mix(in srgb, var(--theme-accent) 55%, transparent);
+		}
+
+		/* Orihon Concertina Accordion-Fold Toggles */
+		.post-body details.toggle:not(:where(.code-injected, .external-html, .wt-raw-html) *) {
+			position: relative;
+			margin-block: 0.75rem;
+			padding: 0.55rem 0.9rem;
+			border-top: 1px solid var(--wt-border-subtle);
+			border-bottom: 1px solid var(--wt-border-subtle);
+			background: linear-gradient(
+				180deg,
+				color-mix(in srgb, var(--wt-surface-1) 65%, transparent) 0%,
+				transparent 38%
+			);
+			transition: border-color var(--wt-dur) var(--wt-ease), background var(--wt-dur) var(--wt-ease);
+		}
+		.post-body details.toggle:not(:where(.code-injected, .external-html, .wt-raw-html) *)[open] {
+			border-top-color: color-mix(in srgb, var(--theme-accent) 55%, var(--wt-border-subtle));
+			border-inline-start: 2px solid color-mix(in srgb, var(--theme-accent-2) 60%, transparent);
+			background: color-mix(in srgb, var(--wt-surface-1) 50%, var(--wt-surface-0));
+		}
+		.post-body details.toggle:not(:where(.code-injected, .external-html, .wt-raw-html) *) > summary.toggle-summary {
+			padding-block: 0.15rem;
+			font-weight: 500;
+		}
+		.post-body details.toggle:not(:where(.code-injected, .external-html, .wt-raw-html) *) > summary .toggle-icon-box {
+			color: var(--theme-accent);
+		}
+
+		/* Bookmarks, Hanmoku Woodblock Code Containers & Keisen Double-Ruled Tables */
+		.post-body .bookmark-card:not(:where(.code-injected, .external-html, .wt-raw-html) *) {
+			border-radius: 0;
+			background: var(--wt-surface-0);
+			border: 1px solid var(--wt-border-strong);
+			border-inline-start: 3px double var(--theme-accent);
+			transition: border-color var(--wt-dur) var(--wt-ease), background-color var(--wt-dur) var(--wt-ease);
+		}
+		.post-body .bookmark-card:not(:where(.code-injected, .external-html, .wt-raw-html) *):hover {
+			border-color: var(--theme-accent);
+			background: var(--wt-surface-1);
+		}
+		.post-body .code:not(:where(.code-injected, .external-html, .wt-raw-html) *) {
+			position: relative;
+			padding: 0.3rem;
+			background: var(--wt-surface-1);
+			border: 1px solid var(--wt-border-strong);
+			border-top: 2.5px solid var(--theme-accent-2);
+			border-radius: 0;
+			box-shadow:
+				inset 0 0 0 3px var(--wt-surface-0),
+				inset 0 0 0 4px color-mix(in srgb, var(--wt-border-subtle) 85%, transparent),
+				var(--wt-paper-lift);
+		}
+		:root.dark .post-body .code:not(:where(.code-injected, .external-html, .wt-raw-html) *) {
+			border-top-color: var(--wt-kintsugi);
+		}
+		.post-body .code:not(:where(.code-injected, .external-html, .wt-raw-html) *) button[data-code] {
+			border-radius: 0;
+			border: 1px solid color-mix(in srgb, var(--theme-accent) 55%, var(--wt-border-strong));
+			background: var(--wt-surface-0);
+			color: var(--wt-ink-accent);
+			transition: background-color var(--wt-dur) var(--wt-ease), color var(--wt-dur) var(--wt-ease), border-color var(--wt-dur) var(--wt-ease);
+		}
+		.post-body .code:not(:where(.code-injected, .external-html, .wt-raw-html) *) button[data-code]:hover {
+			background: var(--theme-accent);
+			border-color: var(--theme-accent);
+			color: var(--wt-ink-on-accent);
+		}
+		.post-body .code figcaption:empty,
+		.post-body .code .caption:empty {
+			display: none;
+		}
+		.post-body .code:has(> figcaption:not(:empty), > .caption:not(:empty)):not(:where(.code-injected, .external-html, .wt-raw-html) *)::after {
+			content: "";
+			position: absolute;
+			inset-inline: 0.45rem;
+			bottom: 0.35rem;
+			height: 0.65rem;
+			pointer-events: none;
+			background: var(--theme-accent);
+			opacity: 0.58;
+			-webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 10' preserveAspectRatio='none'%3E%3Cpath d='M2 8 H22 M288 2 V8 H298' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='square'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+			mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 10' preserveAspectRatio='none'%3E%3Cpath d='M2 8 H22 M288 2 V8 H298' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='square'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+		}
+		.post-body .ntable:not(:where(.code-injected, .external-html, .wt-raw-html) *) {
+			padding: 0.4rem;
+			border: 1px solid var(--wt-border-strong);
+			background: var(--wt-surface-0);
+			box-shadow: var(--wt-paper-lift);
+		}
+		.post-body .ntable:not(:where(.code-injected, .external-html, .wt-raw-html) *) table {
+			border-collapse: collapse;
+			border: 1px solid color-mix(in srgb, var(--wt-border-subtle) 90%, transparent);
+		}
+		.post-body .ntable:not(:where(.code-injected, .external-html, .wt-raw-html) *) th {
+			background: color-mix(in srgb, var(--wt-surface-1) 86%, transparent);
+			color: var(--wt-ink-primary);
+			font-weight: 500;
+			border-bottom: 3px double var(--theme-accent);
+			border-inline-end: 1px solid color-mix(in srgb, var(--wt-border-subtle) 75%, transparent);
+		}
+		.post-body .ntable:not(:where(.code-injected, .external-html, .wt-raw-html) *) td {
+			border-bottom: 1px solid color-mix(in srgb, var(--wt-border-subtle) 70%, transparent);
+			border-inline-end: 1px solid color-mix(in srgb, var(--wt-border-subtle) 45%, transparent);
+		}
+		.post-body .ntable:not(:where(.code-injected, .external-html, .wt-raw-html) *) tbody tr:nth-child(even) td {
+			background: color-mix(in srgb, var(--wt-surface-1) 42%, transparent);
+		}
+		@media (hover: hover) {
+			.post-body .ntable:not(:where(.code-injected, .external-html, .wt-raw-html) *) tbody tr:hover td {
+				background: color-mix(in srgb, var(--theme-accent) 6%, var(--wt-surface-0));
+			}
+		}
+
+		/* Shiori Bookmark Tabs, Popovers, Search Modal & Stacked Spine */
+		.post-body .notion-tab-button {
+			border-radius: 0;
+			@apply px-4 py-2 transition-colors;
+		}
+		.post-body .notion-tab-button:hover {
+			color: var(--wt-ink-primary);
+			background: color-mix(in srgb, var(--theme-accent) 6%, var(--wt-surface-0));
+		}
+		.post-body .notion-tab-button.is-active {
+			background: var(--wt-surface-0);
+			color: var(--wt-ink-accent);
+			box-shadow: inset 3px 0 0 var(--theme-accent);
+		}
+		site-search dialog.pf-modal[open] {
+			border: 1px solid var(--wt-border-strong);
+			border-top: 3px solid var(--theme-accent);
+			border-radius: 0;
+			background: var(--wt-surface-0);
+			box-shadow: var(--wt-search-shadow);
+		}
+		:root.dark site-search dialog.pf-modal[open] {
+			border-color: color-mix(in srgb, var(--wt-kintsugi) 42%, var(--wt-border-strong));
+			border-top-color: var(--wt-kintsugi);
+		}
+		site-search .webtrotion-search-navigation-hints {
+			border-top: 3px double color-mix(in srgb, var(--wt-border-strong) 75%, transparent);
+			background: color-mix(in srgb, var(--wt-surface-1) 68%, var(--wt-surface-0));
+		}
+		site-search .webtrotion-search-result-card {
+			border-radius: 0;
+			border-bottom: 1px solid var(--wt-border-subtle);
+			transition: background-color var(--wt-dur) var(--wt-ease), box-shadow var(--wt-dur) var(--wt-ease);
+		}
+		site-search .webtrotion-search-result-card:hover {
+			background: color-mix(in srgb, var(--wt-surface-1) 80%, transparent);
+			box-shadow: inset 2px 0 0 var(--wt-border-strong);
+		}
+		site-search .webtrotion-search-result-card:has(.webtrotion-search-result-link:focus-visible) {
+			background: color-mix(in srgb, var(--theme-accent) 9%, var(--wt-surface-0));
+			box-shadow: inset 3px 0 0 var(--theme-accent);
+		}
+		site-search .webtrotion-search-preview-slot {
+			background: var(--wt-surface-1);
+			border-inline-start: 1px solid var(--wt-border-strong);
+		}
+		site-search .webtrotion-search-navigation-hints kbd {
+			border-radius: 0;
+			border: 1px solid var(--wt-border-strong);
+			background: var(--wt-surface-0);
+			color: var(--wt-ink-primary);
+		}
+		.notion-popover {
+			border-top: 2px solid var(--theme-accent);
+		}
+		.wt-stacked-spine-num {
+			border: 1px solid var(--theme-accent);
+			color: var(--wt-ink-accent);
+			padding: 2px 3px;
+		}
+		.wt-stacked-pane-toolbar {
+			border-top: 2px solid var(--theme-accent);
+			border-bottom: 1px solid var(--wt-border-strong);
+			background: var(--wt-surface-1);
+		}
+		.wt-stacked-scrubber {
+			border-radius: 0;
+			border: 1px solid var(--wt-border-strong);
+			border-top: 2px solid var(--theme-accent);
+			background: color-mix(in srgb, var(--wt-surface-0) 92%, transparent);
+		}
+		.wt-stacked-scrubber-pip {
+			border-radius: 0;
+		}
+		aside.auto-imported-section :is(#autogenerated-links-to-this-page, #autogenerated-site-links, #autogenerated-external-links, #autogenerated-media-links),
+		#autogenerated-post-comments {
+			border-radius: 0;
+			border: 1px solid var(--wt-border-strong);
+			background: var(--wt-surface-1);
+			padding: 1.25rem;
+			box-shadow:
+				inset 0 0 0 3px var(--wt-surface-0),
+				inset 0 0 0 4px color-mix(in srgb, var(--wt-border-subtle) 85%, transparent);
+		}
+		.post-body .code :is(figcaption, .caption):not(:empty):not(:where(.code-injected, .external-html, .wt-raw-html) *) {
+			background: transparent;
+			border: 0;
+			box-shadow: none;
+			color: var(--wt-ink-muted);
+			font-style: italic;
+			font-size: var(--wt-text-xs);
+			padding: 0.35rem 0.75rem 0.15rem;
+		}
+		.post-body :is(h2, h3).hasId:not(.toggle-heading):not(:where(.code-injected, .external-html, .wt-raw-html) *) {
+			text-decoration: none;
+		}
+		@media (max-width: 63.99rem) {
+			.gallery-grid > .post-card:nth-child(even) {
+				margin-top: 0;
+			}
+		}
+		@media (max-width: 26rem) {
+			.post-body .callout:not(:where(.code-injected, .external-html, .wt-raw-html) *) {
+				padding: 1.15rem 0.85rem 0.95rem;
+			}
+		}
+
+		/* Gyobi Fishtail Page-Fold Woodblock Dividers */
+		.post-body hr.notion-divider:not(:where(.code-injected, .external-html, .wt-raw-html) *),
+		.post-body hr.divider:not(:where(.code-injected, .external-html, .wt-raw-html) *) {
+			margin: 2.75rem auto;
+			height: 1.15rem;
+			width: min(100%, 16rem);
+			border: 0;
+			background: linear-gradient(
+				90deg,
+				transparent 0%,
+				var(--wt-border-strong) 18%,
+				var(--theme-accent) 44%,
+				var(--theme-accent) 56%,
+				var(--wt-border-strong) 82%,
+				transparent 100%
+			);
+			opacity: 0.88;
+			-webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 18'%3E%3Cline x1='0' y1='9' x2='92' y2='9' stroke='%23000' stroke-width='1.1'/%3E%3Cline x1='148' y1='9' x2='240' y2='9' stroke='%23000' stroke-width='1.1'/%3E%3Cpolygon points='98,9 102,5 106,9 102,13' fill='%23000'/%3E%3Cpolygon points='134,9 138,5 142,9 138,13' fill='%23000'/%3E%3Cpath d='M110 3 L120 7.5 L130 3 L127 15 L120 11 L113 15 Z' fill='%23000'/%3E%3C/svg%3E") center / contain no-repeat;
+			mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 18'%3E%3Cline x1='0' y1='9' x2='92' y2='9' stroke='%23000' stroke-width='1.1'/%3E%3Cline x1='148' y1='9' x2='240' y2='9' stroke='%23000' stroke-width='1.1'/%3E%3Cpolygon points='98,9 102,5 106,9 102,13' fill='%23000'/%3E%3Cpolygon points='134,9 138,5 142,9 138,13' fill='%23000'/%3E%3Cpath d='M110 3 L120 7.5 L130 3 L127 15 L120 11 L113 15 Z' fill='%23000'/%3E%3C/svg%3E") center / contain no-repeat;
+		}
+
+		/* Carved Square Vermilion Seal-Framed Floating Controls & Quiet Bookcraft Pagination */
+		.to-top-btn,
+		#to-top-btn,
+		.bottom-toc-button,
+		.copy-floating-btn {
+			border-radius: 2px;
+			background: var(--wt-surface-0);
+			color: var(--wt-ink-accent);
+			border: 1.5px solid var(--theme-accent);
+			box-shadow: inset 0 0 0 2px var(--wt-surface-0), inset 0 0 0 3px color-mix(in srgb, var(--theme-accent) 32%, transparent);
+			transition: background-color var(--wt-dur) var(--wt-ease), color var(--wt-dur) var(--wt-ease);
+		}
+		.to-top-btn:hover,
+		#to-top-btn:hover,
+		.bottom-toc-button:hover,
+		.copy-floating-btn:hover {
+			background: var(--theme-accent);
+			color: var(--wt-ink-on-accent);
+		}
+		.pagination-nav {
+			border-top: 3px double color-mix(in srgb, var(--wt-border-strong) 80%, transparent);
+		}
+		.pagination-nav > a {
+			@apply px-4 py-1.5 font-mono text-xs tracking-widest uppercase transition-colors;
+			border-radius: 0;
+			background: var(--wt-surface-0);
+			color: var(--wt-ink-primary);
+			border: 1px solid var(--wt-border-strong);
+			border-inline-start: 2.5px solid var(--theme-accent);
+			box-shadow: none;
+		}
+		.pagination-nav > a:hover {
+			border-color: var(--theme-accent);
+			color: var(--wt-ink-accent);
+			background: color-mix(in srgb, var(--theme-accent) 6%, var(--wt-surface-0));
+		}
+		.pagination-nav > a:active {
+			opacity: 0.8;
+		}
+
+		/* Shoji Kumiko Lattice Sliding-Screen 404 Stage with Hikite Pull & Geometric Seal-Dot (ZERO kanji!) */
+		#main > h1.title + p + div:has(> img) {
+			position: relative;
+			padding: 2rem 2.25rem;
+			border: 2px solid var(--wt-border-strong);
+			background:
+				linear-gradient(90deg, color-mix(in srgb, var(--wt-border-subtle) 55%, transparent) 1px, transparent 1px) 0 0 / 3.5rem 100%,
+				linear-gradient(180deg, color-mix(in srgb, var(--wt-border-subtle) 55%, transparent) 1px, transparent 1px) 0 0 / 100% 3.5rem,
+				var(--wt-surface-1);
+			box-shadow:
+				inset 0 0 0 8px var(--wt-surface-0),
+				inset 0 0 0 9.5px var(--wt-border-strong);
+		}
+		#main > h1.title + p + div:has(> img)::before {
+			content: "";
+			position: absolute;
+			top: 50%;
+			inset-inline-end: 0.7rem;
+			width: 0.65rem;
+			height: 2.1rem;
+			transform: translateY(-50%);
+			border-radius: 9999px;
+			border: 1.5px solid var(--wt-border-strong);
+			background: color-mix(in srgb, var(--wt-ink-primary) 12%, var(--wt-surface-0));
+			pointer-events: none;
+		}
+		#main > h1.title + p + div:has(> img)::after {
+			content: "";
+			position: absolute;
+			top: 1.15rem;
+			inset-inline-start: 1.15rem;
+			width: 1.5rem;
+			height: 1.5rem;
+			background: var(--theme-accent);
+			pointer-events: none;
+			-webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='2' y='2' width='20' height='20' fill='none' stroke='%23000' stroke-width='1.8'/%3E%3Ccircle cx='12' cy='12' r='3.5' fill='%23000'/%3E%3C/svg%3E") center / contain no-repeat;
+			mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='2' y='2' width='20' height='20' fill='none' stroke='%23000' stroke-width='1.8'/%3E%3Ccircle cx='12' cy='12' r='3.5' fill='%23000'/%3E%3C/svg%3E") center / contain no-repeat;
+		}
+
+		/* Subtle Ink-Settle View Reveal inside prefers-reduced-motion */
+		@media (prefers-reduced-motion: no-preference) {
+			@keyframes wt-sumi-settle {
+				from { opacity: 0.35; transform: translateY(8px); }
+				to { opacity: 1; transform: translateY(0); }
+			}
+			@supports (animation-timeline: view()) {
+				.post-card,
+				.post-list-item {
+					animation: wt-sumi-settle ease-out both;
+					animation-timeline: view();
+					animation-range: entry 0% entry 22%;
+				}
+			}
+		}
+
+		/* Okuzuke Woodblock Colophon Footer */
+		.site-footer {
+			position: relative;
+			margin-top: 4rem;
+			padding-top: 2.25rem;
+			border-top: 3px double color-mix(in srgb, var(--wt-border-strong) 80%, transparent);
+		}
+		.site-footer::before {
+			content: "";
+			position: absolute;
+			top: -0.6rem;
+			left: 50%;
+			width: 3.25rem;
+			height: 1.15rem;
+			transform: translateX(-50%);
+			background: var(--wt-surface-0);
+			pointer-events: none;
+		}
+		.site-footer::after {
+			content: "";
+			position: absolute;
+			top: -0.55rem;
+			left: 50%;
+			width: 2.5rem;
+			height: 1.05rem;
+			transform: translateX(-50%);
+			background: var(--theme-accent);
+			opacity: 0.86;
+			pointer-events: none;
+			-webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 16'%3E%3Cpolygon points='4,8 8,4 12,8 8,12' fill='%23000'/%3E%3Cpolygon points='28,8 32,4 36,8 32,12' fill='%23000'/%3E%3Crect x='15' y='3' width='10' height='10' fill='none' stroke='%23000' stroke-width='1.5'/%3E%3Ccircle cx='20' cy='8' r='2' fill='%23000'/%3E%3C/svg%3E") center / contain no-repeat;
+			mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 16'%3E%3Cpolygon points='4,8 8,4 12,8 8,12' fill='%23000'/%3E%3Cpolygon points='28,8 32,4 36,8 32,12' fill='%23000'/%3E%3Crect x='15' y='3' width='10' height='10' fill='none' stroke='%23000' stroke-width='1.5'/%3E%3Ccircle cx='20' cy='8' r='2' fill='%23000'/%3E%3C/svg%3E") center / contain no-repeat;
+		}
+		.site-footer nav a {
+			text-decoration: none;
+			background-image: linear-gradient(var(--theme-accent), var(--theme-accent));
+			background-position: 0 100%;
+			background-repeat: no-repeat;
+			background-size: 0% 1px;
+			padding-bottom: 2px;
+			transition: background-size var(--wt-dur) var(--wt-ease), color var(--wt-dur) var(--wt-ease);
+		}
+		.site-footer nav a:hover {
+			color: var(--wt-ink-accent);
+			background-size: 100% 1px;
+		}
+	}
+}
+
+@layer preset {
+	@media screen {
+		.post-list-item {
+			margin-block: 0;
+		}
+		.post-body .footnote-margin-note.footnote-margin-left {
+			border-inline-end-width: 1px;
+			font-style: normal;
+			text-align: start;
+			line-height: 1.75;
+			padding-inline-end: 1rem;
+		}
+		.post-body .footnote-margin-note.footnote-margin-left::before {
+			width: .5rem;
+			height: .5rem;
+			inset-inline-end: -.28rem;
+			background: var(--theme-accent);
+			box-shadow: inset 0 0 0 1px var(--wt-surface-0);
+			outline: 1px solid var(--theme-accent);
+		}
+	}
+}
+
+@layer preset {
+	@media screen and (width < 40rem) {
+		#main-header.menu-open .nav-menu {
+			align-items: flex-end;
+			padding-inline: 1.4rem;
+			gap: 0;
+		}
+		#main-header.menu-open .nav-link {
+			flex-direction: row-reverse;
+			align-items: center;
+			font-size: clamp(1.15rem, 5vw, 1.55rem);
+			text-align: end;
+			padding-block: 1.05rem;
+		}
+		#main-header.menu-open .nav-link::before {
+			border: 1px solid currentColor;
+			padding: .25rem;
+			font-weight: 500;
+		}
+
+		:root { --wt-bamboo: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 60'%3E%3Cpath d='M86 61L94 38L99 39L92 61ZM95 36L107 12L109 12L99 37ZM108 10L114 -3L117 -2L111 11ZM93 35L100 36L101 39L92 37ZM103 10L112 10L113 13L105 12Z'/%3E%3Cpath d='M94 37Q55 3 4 20Q59 5 94 40ZM75 24Q58 33 37 32Q61 35 76 25ZM102 18L78 12L59 3L77 13L103 20Z'/%3E%3Cpath d='M34 14Q21 3 4 8Q19 8 34 14M48 14Q28 11 13 33Q36 16 48 14M29 17Q12 17 1 46Q14 27 29 17M44 14Q35 3 24 1Q35 1 44 14M61 18Q53 3 37 0Q59 10 61 18M66 19Q47 17 37 28Q50 24 66 19M59 32Q38 27 23 43Q43 34 59 32M72 27Q60 28 51 54Q66 40 72 27M74 26Q77 31 68 51Q82 36 74 26M87 31Q92 21 76 10Q85 25 87 31M98 40Q106 40 119 22Q99 30 98 40M91 55Q98 39 117 46Q101 47 91 55M99 46Q114 48 118 59Q107 51 99 46' opacity='.83'/%3E%3C/svg%3E"); }
+		#main > h1.title:not(:has(.count-badge)) {
+			padding-inline-end: clamp(5.2rem, 22vw, 8.4rem);
+			background: linear-gradient(90deg, var(--theme-accent), var(--theme-accent)) top left / 4.5rem 2px no-repeat;
+		}
+		#main > h1.title:not(:has(.count-badge))::before {
+			inset: auto 0 0 auto;
+			width: clamp(4.6rem, 20vw, 7.5rem);
+			height: 100%;
+			background: var(--wt-ink-primary);
+			mask: var(--wt-bamboo) right bottom / contain no-repeat;
+		}
+		#main > h1.title:not(:has(.count-badge))::after {
+			inset: auto clamp(3.9rem, 17vw, 6.5rem) .32rem auto;
+			width: .8rem;
+			height: .8rem;
+		}
+		.post-body :nth-child(4n+1 of .notion-h1:not(.toggle-heading)):not(:where(.code-injected, .external-html, .wt-raw-html) *) {
+			padding-inline-end: 4.8rem;
+		}
+		.post-body :nth-child(4n+1 of .notion-h1:not(.toggle-heading)):not(:where(.code-injected, .external-html, .wt-raw-html) *)::before {
+			content: "";
+			position: absolute;
+			inset: auto 0 0 auto;
+			margin: 0;
+			display: block;
+			width: 4.5rem;
+			height: 2.25rem;
+			background: var(--wt-ink-primary);
+			mask: var(--wt-bamboo) right bottom / contain no-repeat;
+			opacity: .75;
+			pointer-events: none;
+		}
+
+		/* Brush edge on marked passages, corner strokes on references. */
+		.post-body .ann-bg-c:not(:where(.code-injected, .external-html, .wt-raw-html) *) {
+			background: linear-gradient(178deg, transparent 10%, var(--wt-mark) 15% 83%, transparent 91%);
+			border-radius: 40% .12em 34% .2em;
+			padding: .12em .35em;
+		}
+		.post-body :is(.notion-text, li, figcaption, .callout-content, .nquote, td) a.site-page-link[href]:not(:has(> img)):not(:where(.code-injected, .external-html, .wt-raw-html) *) {
+			padding: 0 .32em;
+			--wt-corner: linear-gradient(currentColor, currentColor);
+			background:
+				var(--wt-corner) left top / 1px .48em,
+				var(--wt-corner) left top / .31em 1px,
+				var(--wt-corner) right bottom / 1px .48em,
+				var(--wt-corner) right bottom / .31em 1px;
+			background-repeat: no-repeat;
+			transition: color var(--wt-dur);
+			&:hover { background-color: var(--wt-surface-accent); }
+		}
+		:is(.post-list-item, .post-card, #blog-hero) a.notion-tag {
+			padding: .25em .45em;
+			border: 0;
+			background-clip: text;
+			gap: .4em;
+			&::before {
+				position: static;
+				transform: none;
+				width: .55em;
+				height: .55em;
+				border: 0;
+				box-shadow: none;
+				background: var(--theme-accent);
+				border-radius: 68% 35% 54% 44%;
+			}
+			&:hover { background-clip: border-box; }
+		}
+		.post-list-item > div:has(> .notion-tag) > svg[data-icon="tag-outline"] {
+			display: none;
+		}
+	}
+}
+
+@layer preset {
+	@media screen {
+		.post-body :is(.notion-text, .todo-item-colored)[class*="bg-n"][class*="-bg-light"]:not(:where(.code-injected, .external-html, .wt-raw-html) *) {
+			padding: .34em .85em;
+			border-radius: 0;
+			background-image: linear-gradient(93deg, transparent 38%, var(--theme-bg) 100%),
+				radial-gradient(ellipse 19% 125% at left 72%, color-mix(in srgb, currentColor 11%, transparent), transparent);
+			&:has(+ .notion-text[class*="-bg-light"]) {
+				border-start-start-radius: 80% .45em;
+			}
+		}
+		.post-body .mention-date:not(:where(.code-injected, .external-html, .wt-raw-html) *) {
+			font-variant-numeric: tabular-nums;
+			font-size: .92em;
+			letter-spacing: .045em;
+		}
+		.post-body .audio-elem:has(> audio):not(:where(.code-injected, .external-html, .wt-raw-html) *) {
+			padding: .5rem 0;
+			background: radial-gradient(ellipse 48% 2px at center bottom, currentColor, transparent);
+		}
+		.post-body .audio-elem > audio:not(:where(.code-injected, .external-html, .wt-raw-html) *) {
+			display: block;
+			width: 100%;
+		}
+		.post-body .notion-tab-header:not(:where(.code-injected, .external-html, .wt-raw-html) *) {
+			background: transparent;
+			border-bottom: 0;
+		}
+		.post-body .notion-tab-button.is-active:not(:where(.code-injected, .external-html, .wt-raw-html) *) {
+			box-shadow: none;
+			font-weight: 700;
+			background: radial-gradient(ellipse 45% .14em at center 89%, var(--theme-accent) 60%, transparent 98%);
+		}
+	}
+}
+
+@layer preset {
+	@media screen {
+		#main #blog-hero {
+			div:has(> p > time) { display: grid; gap: .2rem; }
+			p > time { letter-spacing: .06em; color: var(--theme-accent); }
+			a[data-pagefind-filter="tags"] { font-style: italic; }
+			a[data-pagefind-filter="tags"]::before { content: none; }
+			a[data-pagefind-filter="tags"] + a::before {
+				content: "・" / "";
+				position: static;
+				display: inline;
+				width: auto;
+				height: auto;
+				transform: none;
+				background: none;
+				border: 0;
+				margin-inline-end: .4em;
+			}
+		}
+	}
+}
+
+@layer preset {
+	@media screen {
+		@media (width < 24rem) {
+			#main #blog-hero {
+				padding-inline: .8rem;
+
+				h1.title { font-size: clamp(1.2rem, 9vw, 1.83rem); line-height: 1.1; }
+			}
+		}
+	}
+}
+
+@layer preset {
+	@media screen {
+		#main #blog-hero {
+			container-type: inline-size;
+			.cover-hero-content { padding: 0 clamp(.35rem, 2cqi, .9rem) .75rem; }
+			@container (width < 36rem) {
+				.cover-hero-container {
+					grid-template-columns: minmax(0, 1fr);
+					gap: 1rem;
+				}
+				.cover-hero-content { grid-area: 2 / 1; }
+				.cover-hero-image {
+					grid-area: 1 / 1;
+					height: auto;
+					aspect-ratio: 2;
+					background-position: center;
+					background-size: cover;
+				}
+				h1.title { padding-inline-end: 0; }
+			}
+			&:not(:has(.cover-hero-image)) { padding-top: 2.7rem; }
+			h1.title { padding-inline-end: 0; }
+		}
+	}
+}
+
+@layer preset {
+	@media screen {
+		#main .wt-stream-item > .wt-stream-meta {
+			& > time {
+				border-inline-start: .38rem solid var(--theme-accent);
+				padding-inline-start: .5rem;
+				letter-spacing: .08em;
+			}
+		}
+	}
+}
+
+@layer preset {
+	@media screen {
+		.wt-index > summary {
+			border-inline-end: .3rem solid var(--theme-accent);
+			font-family: var(--wt-font-display);
+		}
+	}
+}
+
+@layer preset {
+	@media screen {
+		#main .wt-tag-disclosure summary {
+			border: none;
+			font-family: var(--wt-font-display);
+			font-size: .95rem;
+			letter-spacing: .03em;
+		}
+	}
+}

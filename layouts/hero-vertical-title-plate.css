@@ -1,0 +1,69 @@
+/* Exhibition Vertical Title-Plate Hero — gallery book-opening spread with framed cover left & serene title right */
+@layer layout {
+	@media screen {
+		#blog-hero {
+			@apply mb-10 pb-6;
+			border-bottom: 1px solid var(--wt-border-subtle);
+		}
+		/* Reset Classic's grid-area: stack so cover & title occupy true separate non-overlapping cells! */
+		#blog-hero .cover-hero-container {
+			@apply relative grid grid-cols-1 gap-6 overflow-visible bg-transparent p-0;
+			grid-template-areas: none;
+			min-height: 0;
+		}
+		#blog-hero .cover-hero-image {
+			grid-area: auto;
+			inset: auto;
+			@apply static aspect-[16/10] w-full object-cover opacity-100;
+			border: 1px solid var(--wt-border-strong);
+			padding: 0.4rem;
+			background: var(--wt-surface-0);
+		}
+		#blog-hero .cover-hero-tint {
+			@apply hidden;
+		}
+		#blog-hero .cover-hero-content {
+			grid-area: auto;
+			@apply static flex min-w-0 flex-col justify-center gap-3 p-0;
+			color: var(--wt-ink-primary);
+			text-shadow: none;
+		}
+		@media (min-width: 60rem) {
+			#blog-hero .cover-hero-container {
+				grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.3fr);
+				align-items: center;
+			}
+			#blog-hero .cover-hero-image {
+				grid-column: 1;
+				grid-row: 1;
+				aspect-ratio: 4 / 3;
+			}
+			#blog-hero .cover-hero-content {
+				grid-column: 2;
+				grid-row: 1;
+			}
+			.wt-stacked-pane #blog-hero .cover-hero-container {
+				grid-template-columns: minmax(0, 1fr);
+			}
+			.wt-stacked-pane #blog-hero .cover-hero-image {
+				grid-column: 1;
+				grid-row: 1;
+				aspect-ratio: 16 / 9;
+			}
+			.wt-stacked-pane #blog-hero .cover-hero-content {
+				grid-column: 1;
+				grid-row: 2;
+			}
+		}
+		#blog-hero h1.title {
+			font-size: clamp(1.55rem, 2.5vw, 2.35rem);
+			line-height: 1.14;
+			overflow-wrap: break-word;
+			word-break: normal;
+			hyphens: none;
+		}
+		#blog-hero hr.divider {
+			@apply hidden;
+		}
+	}
+}

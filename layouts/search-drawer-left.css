@@ -1,0 +1,19 @@
+@layer layout {
+	@media screen {
+		@media (min-width: 48rem) {
+			:root {
+				--wt-search-placement: 0 auto 0 0;
+				--wt-search-radius: 0px;
+				--wt-search-height: 100dvh;
+				--wt-search-max-height: 100dvh;
+				--wt-search-width: min(31rem, 46vw);
+				--wt-search-preview-width: min(56rem, 88vw);
+			}
+			site-search dialog.pf-modal[open] {
+				margin: 0 auto 0 0;
+				border-block: 0;
+				border-inline-start: 0;
+			}
+		}
+	}
+}

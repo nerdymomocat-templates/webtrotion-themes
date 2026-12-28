@@ -1,0 +1,24 @@
+@layer layout {
+	@media screen {
+		.site-footer {
+			@apply mt-14 flex flex-wrap items-center justify-between gap-4 px-4 py-3 font-mono text-xs;
+			background: var(--wt-surface-1);
+			border: 1px solid var(--wt-border-strong);
+			color: var(--wt-ink-muted);
+		}
+		.site-footer .footer-nav {
+			@apply flex flex-wrap items-center gap-x-4 gap-y-1 border-0 p-0;
+		}
+		.site-footer .footer-link {
+			@apply py-0.5 font-mono text-xs uppercase tracking-wider no-underline;
+			color: var(--wt-ink-muted);
+		}
+		.site-footer .footer-link:hover,
+		.site-footer .footer-link[aria-current="page"] {
+			color: var(--wt-ink-primary);
+		}
+		.site-footer .footer-separator {
+			@apply hidden;
+		}
+	}
+}

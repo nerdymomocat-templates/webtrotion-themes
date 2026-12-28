@@ -1,0 +1,31 @@
+/* Editorial Hairline Hyperlinks & Colophon Popovers */
+@layer layout {
+	@media screen {
+		.post-body a.site-page-link[target="_blank"] {
+			text-decoration: none;
+			background-image: linear-gradient(currentColor, currentColor);
+			background-repeat: no-repeat;
+			background-position: 0 100%;
+			background-size: 100% 1px;
+			transition: background-size 160ms var(--wt-ease), color 160ms var(--wt-ease);
+		}
+		.post-body a.site-page-link[target="_blank"]:hover {
+			background-size: 100% 2px;
+		}
+		.post-body a.site-page-link[target="_blank"]::after {
+			content: "↗";
+			@apply ms-0.5 inline-block align-super text-[0.65em] opacity-65;
+		}
+		.post-body span.site-page-link:has([data-popover-target]) {
+			text-decoration: underline dotted color-mix(in srgb, var(--theme-accent) 65%, transparent);
+			text-underline-offset: 0.22em;
+			transition: background 160ms var(--wt-ease);
+		}
+		.post-body span.site-page-link:has([data-popover-target]):hover {
+			background: var(--wt-surface-accent);
+		}
+		.notion-popover {
+			border-top: 3px double var(--wt-border-strong);
+		}
+	}
+}

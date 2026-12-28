@@ -1,0 +1,187 @@
+{
+	"name": "System 6",
+	"tagline": "1987 Classic Macintosh SE & HyperCard stack — rounded CRT menu bar, 6-stripe pinstripe windows, 1-bit Bayer dithers, and double-ring alert dialogs.",
+	"iconSet": "system6",
+	"layout": {
+		"header": "os-menubar",
+		"mobileNav": "dropdown-card",
+		"toc": "tree-outline-rail",
+		"footnotes": "inline-below",
+		"topics": "sidebar-left",
+		"listing": "ruled-ledger",
+		"gallery": "uniform-grid",
+		"directory": "ledger-table",
+		"hero": "academic-title",
+		"footer": "status-strip",
+		"search": "command-center",
+		"appendix": "terminal-tree",
+		"links": "os-hypertext-key"
+	},
+	"colors": {
+		"bg": {
+			"light": "251 251 248",
+			"dark": "19 19 20"
+		},
+		"text": {
+			"light": "14 14 16",
+			"dark": "248 248 244"
+		},
+		"link": {
+			"light": "35 36 41",
+			"dark": "224 224 219"
+		},
+		"accent": {
+			"light": "11 12 14",
+			"dark": "242 242 238"
+		},
+		"accent-2": {
+			"light": "72 72 78",
+			"dark": "184 184 190"
+		},
+		"quote": {
+			"light": "52 52 58",
+			"dark": "198 198 204"
+		}
+	},
+	"fonts": {
+		"sans-font-name": "Atkinson Hyperlegible",
+		"mono-font-name": "IBM Plex Mono",
+		"accent-font-name": "DotGothic16"
+	},
+	"normalOnly": [
+		"DotGothic16"
+	],
+	"shiki": {
+		"light": "min-light",
+		"dark": "min-dark"
+	},
+	"og": {
+		"style": "brutal",
+		"radius": 0,
+		"pattern": "dots"
+	},
+	"notionColors": {
+		"ngray": {
+			"light": [
+				"#3c3c40",
+				"#eeeeeb",
+				"#e0e0db"
+			],
+			"dark": [
+				"#c8c8cc",
+				"#202024",
+				"#2e2e34"
+			]
+		},
+		"nbrown": {
+			"light": [
+				"#623f2a",
+				"#f4ece5",
+				"#e7d9ce"
+			],
+			"dark": [
+				"#dfb49a",
+				"#261f1b",
+				"#362c26"
+			]
+		},
+		"norange": {
+			"light": [
+				"#8b440e",
+				"#f7ede2",
+				"#ecdac6"
+			],
+			"dark": [
+				"#f0b484",
+				"#2a2018",
+				"#3b2d21"
+			]
+		},
+		"nyellow": {
+			"light": [
+				"#6a5008",
+				"#f6f1d9",
+				"#eae1b9"
+			],
+			"dark": [
+				"#e8ce82",
+				"#282417",
+				"#393320"
+			]
+		},
+		"ngreen": {
+			"light": [
+				"#1b583c",
+				"#e6f1eb",
+				"#d1e4d9"
+			],
+			"dark": [
+				"#88d2aa",
+				"#17261f",
+				"#20362c"
+			]
+		},
+		"nblue": {
+			"light": [
+				"#184b82",
+				"#e6eff9",
+				"#cfe0f3"
+			],
+			"dark": [
+				"#8ec2ee",
+				"#17222e",
+				"#203042"
+			]
+		},
+		"npurple": {
+			"light": [
+				"#52377c",
+				"#efeaf8",
+				"#dfd6f0"
+			],
+			"dark": [
+				"#c4ace6",
+				"#211c2c",
+				"#302840"
+			]
+		},
+		"npink": {
+			"light": [
+				"#842952",
+				"#f6e8ef",
+				"#ead3de"
+			],
+			"dark": [
+				"#ea9ec0",
+				"#2a1b22",
+				"#3c2731"
+			]
+		},
+		"nred": {
+			"light": [
+				"#902424",
+				"#f7e8e8",
+				"#edd2d2"
+			],
+			"dark": [
+				"#ef9898",
+				"#2c1b1b",
+				"#3e2626"
+			]
+		}
+	},
+	"fontWeights": {
+		"Atkinson Hyperlegible": [
+			400,
+			700
+		],
+		"DotGothic16": [
+			400
+		],
+		"IBM Plex Mono": [
+			400,
+			600,
+			700
+		]
+	}
+}

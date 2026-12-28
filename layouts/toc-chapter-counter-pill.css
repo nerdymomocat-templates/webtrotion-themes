@@ -1,0 +1,101 @@
+/* Thumb-Zone Chapter Counter Pill TOC with Radial SVG Progress Ring (works identically on Desktop & Mobile!) */
+@layer layout {
+	@media screen {
+		html.wt-has-toc-pill .toc-container,
+		html.wt-has-toc-pill #show-bottom-toc {
+			@apply hidden;
+		}
+		.wt-toc-pill {
+			@apply fixed right-4 bottom-4 z-40 flex flex-col items-end;
+			max-width: calc(100vw - 2rem);
+		}
+		@media (min-width: 64rem) {
+			.wt-toc-pill {
+				right: 1.5rem;
+				bottom: 8.5rem;
+			}
+		}
+		html[data-wt-header="bottom-dock"] .wt-toc-pill {
+			bottom: 4.75rem;
+		}
+		@media (min-width: 64rem) {
+			html[data-wt-header="bottom-dock"] .wt-toc-pill {
+				right: 1.5rem;
+				bottom: 8.5rem;
+			}
+		}
+		@media (max-width: 63.99rem) {
+			html.wt-has-toc-pill .post-body {
+				padding-bottom: 4.5rem;
+			}
+		}
+		.wt-toc-pill-trigger {
+			min-height: 2.5rem;
+			@apply inline-flex max-w-full cursor-pointer items-center gap-2.5 px-3.5 py-2 text-xs font-medium transition-colors;
+			background: color-mix(in srgb, var(--wt-surface-popover) 94%, transparent);
+			backdrop-filter: blur(16px);
+			color: var(--wt-ink-primary);
+			border: 1px solid var(--wt-border-strong);
+			border-radius: var(--wt-radius-pill);
+			box-shadow: var(--wt-shadow-popover);
+		}
+		.wt-toc-pill-trigger:hover {
+			border-color: var(--theme-accent);
+		}
+		.wt-toc-pill-ring {
+			@apply size-4 shrink-0 -rotate-90;
+			color: var(--theme-accent);
+		}
+		.wt-toc-pill-count {
+			@apply shrink-0 font-mono text-[0.7rem] font-semibold tracking-wider tabular-nums;
+			color: var(--wt-ink-accent);
+		}
+		.wt-toc-pill-current {
+			@apply max-w-48 truncate sm:max-w-64;
+			color: var(--wt-ink-primary);
+		}
+		.wt-toc-pill-caret {
+			@apply shrink-0 text-[0.7rem] transition-transform;
+			color: var(--wt-ink-muted);
+		}
+		.wt-toc-pill[data-open="true"] .wt-toc-pill-caret {
+			transform: rotate(180deg);
+		}
+		.wt-toc-pill-sheet {
+			max-width: 100%;
+			overscroll-behavior: contain;
+			overflow-wrap: anywhere;
+			@apply pointer-events-none mb-2 hidden max-h-[55dvh] w-72 overflow-y-auto p-3 sm:w-80;
+			background: var(--wt-surface-popover);
+			border: 1px solid var(--wt-border-strong);
+			border-radius: var(--wt-radius-lg);
+			box-shadow: var(--wt-shadow-popover);
+		}
+		.wt-toc-pill[data-open="true"] .wt-toc-pill-sheet {
+			@apply pointer-events-auto block;
+		}
+		.wt-toc-pill-sheet-head {
+			@apply mb-2 pb-1.5 font-mono text-[0.68rem] font-semibold tracking-widest uppercase;
+			color: var(--wt-ink-subtle);
+			border-bottom: 1px solid var(--wt-border-subtle);
+		}
+		.wt-toc-pill-list {
+			@apply m-0 list-none space-y-0.5 p-0;
+		}
+		.wt-toc-pill-link {
+			min-height: 2.25rem;
+			@apply flex items-baseline gap-2.5 px-2 py-1.5 text-xs no-underline transition-colors;
+			color: var(--wt-ink-muted);
+			border-radius: var(--wt-radius-sm);
+		}
+		.wt-toc-pill-link:hover,
+		.wt-toc-pill-link.wt-is-active {
+			background: var(--wt-surface-accent);
+			color: var(--wt-ink-primary);
+		}
+		.wt-toc-pill-num {
+			@apply shrink-0 font-mono text-[0.65rem] tabular-nums;
+			color: var(--wt-ink-accent);
+		}
+	}
+}

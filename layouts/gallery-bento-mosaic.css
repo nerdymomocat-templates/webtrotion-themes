@@ -1,0 +1,97 @@
+@layer layout {
+	@media screen {
+		.gallery-grid {
+			@apply grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4;
+		}
+		.post-card {
+			@apply flex h-full min-w-0 flex-col overflow-hidden;
+			background: var(--wt-surface-1);
+			border: 1px solid var(--wt-border-subtle);
+			border-radius: var(--wt-radius-lg);
+			box-shadow: var(--wt-shadow-sm);
+			transition:
+				transform 180ms var(--wt-ease),
+				border-color 180ms var(--wt-ease),
+				box-shadow 180ms var(--wt-ease);
+		}
+		.post-card:hover {
+			border-color: var(--wt-border-strong);
+			box-shadow: var(--wt-shadow-md);
+		}
+		.post-card-link {
+			@apply flex flex-1 flex-col no-underline;
+		}
+		/* Asymmetric 3-column bento: Card 1 spans 2 cols with display:contents split; Card 2 sits beside it in col 3! */
+		@media (min-width: 64rem) {
+			.gallery-grid > :first-child {
+				grid-column: span 2;
+				display: grid;
+				grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+				grid-template-rows: auto auto auto;
+				align-content: center;
+				align-items: stretch;
+			}
+			.gallery-grid > :first-child > .post-card-link {
+				display: contents;
+			}
+			.gallery-grid > :first-child .post-card-image-container {
+				grid-column: 1;
+				grid-row: 1 / -1;
+				aspect-ratio: auto;
+				min-height: 14.5rem;
+				height: 100%;
+			}
+			.gallery-grid > :first-child .post-card-link > div:last-child {
+				grid-column: 2;
+				grid-row: 1;
+				@apply flex flex-col justify-center gap-2 px-6 pt-5 pb-2;
+			}
+			.gallery-grid > :first-child .post-card-title {
+				@apply text-xl leading-snug;
+			}
+			.gallery-grid > :first-child > .post-card-authors {
+				grid-column: 2;
+				grid-row: 2;
+				@apply px-6 py-1;
+			}
+			.gallery-grid > :first-child > .post-card-tags {
+				grid-column: 2;
+				grid-row: 3;
+				@apply mt-0 px-6 pt-1 pb-5;
+			}
+		}
+		.post-card-image-container {
+			@apply relative aspect-[16/10] w-full overflow-hidden;
+			background: var(--wt-surface-2);
+		}
+		.post-card-image {
+			@apply size-full object-cover;
+		}
+		.post-card-placeholder {
+			@apply flex size-full items-center justify-center font-mono text-2xl font-semibold tracking-wider;
+			background:
+				radial-gradient(circle at 25% 25%, var(--wt-surface-accent), transparent 65%),
+				var(--wt-surface-2);
+			color: var(--wt-ink-muted);
+		}
+		.post-card-link > div:last-child {
+			@apply flex flex-1 flex-col gap-1.5 px-5 pt-4 pb-2;
+		}
+		.post-card-title {
+			font-family: var(--wt-font-display);
+			@apply text-lg font-semibold leading-snug tracking-tight;
+			color: var(--wt-ink-primary);
+		}
+		.post-card-excerpt {
+			@apply text-sm leading-relaxed;
+			color: var(--wt-ink-muted);
+		}
+		.post-card-authors {
+			@apply flex flex-wrap items-center gap-1 px-5 py-1 text-xs;
+			color: var(--wt-ink-muted);
+		}
+		.post-card-tags {
+			@apply mt-auto flex flex-wrap gap-1.5 px-5 pt-2 pb-4;
+		}
+	}
+}

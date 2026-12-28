@@ -1,0 +1,54 @@
+/* 35mm Darkroom Contact Sheet Listing — multi-column negative frame grid with sprocket perforations & 01A indices */
+@layer layout {
+	@media screen {
+		ul:has(> .post-list-item),
+		#auto-recent-posts + section > ul {
+			@apply grid grid-cols-1 gap-4 space-y-0 sm:grid-cols-2 lg:grid-cols-3;
+			counter-reset: wt-frame;
+		}
+		:is(.post-list-item, #auto-recent-posts + section > ul > li) {
+			@apply relative m-0 flex min-w-0 flex-col flex-nowrap gap-2 overflow-hidden px-4 pt-6 pb-5;
+			counter-increment: wt-frame;
+			background: var(--wt-surface-1);
+			border: 1px solid var(--wt-border-strong);
+			border-radius: var(--wt-radius-sm);
+			transition:
+				border-color 180ms var(--wt-ease),
+				transform 180ms var(--wt-ease);
+		}
+		/* Pure-CSS 35mm top & bottom film sprocket perforation strips */
+		:is(.post-list-item, #auto-recent-posts + section > ul > li)::before {
+			content: counter(wt-frame, decimal-leading-zero) "A";
+			@apply absolute top-1.5 left-3 font-mono text-[0.65rem] font-bold tracking-[0.2em] tabular-nums;
+			color: var(--theme-accent);
+		}
+		:is(.post-list-item, #auto-recent-posts + section > ul > li)::after {
+			content: "";
+			@apply pointer-events-none absolute inset-x-0 bottom-0 h-2;
+			background: repeating-linear-gradient(
+				90deg,
+				transparent 0 8px,
+				var(--wt-border-strong) 8px 16px
+			);
+			opacity: 0.45;
+		}
+		:is(.post-list-item, #auto-recent-posts + section > ul > li):hover {
+			border-color: var(--theme-accent);
+		}
+		:is(.post-list-item, #auto-recent-posts + section > ul > li) .post-card-date {
+			@apply ms-auto font-mono text-[0.7rem] tracking-wider uppercase;
+			color: var(--wt-ink-subtle);
+		}
+		:is(.post-list-item, #auto-recent-posts + section > ul > li) > :is(h2, h3, h4) {
+			font-family: var(--wt-font-display);
+			@apply text-base font-semibold leading-snug;
+		}
+		:is(.post-list-item, #auto-recent-posts + section > ul > li) > q {
+			@apply text-xs leading-relaxed;
+			color: var(--wt-ink-muted);
+		}
+		:is(.post-list-item, #auto-recent-posts + section > ul > li) > div.mt-1 {
+			@apply mt-auto flex flex-wrap gap-1 pt-1;
+		}
+	}
+}

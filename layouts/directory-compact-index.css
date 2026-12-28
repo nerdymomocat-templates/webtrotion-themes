@@ -1,0 +1,26 @@
+@layer layout {
+	@media screen {
+		#main > .grid:has(.count-badge) {
+			display: grid;
+			grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--wt-index-track, 15rem)), 1fr));
+			gap: var(--wt-index-gap, .75rem);
+			align-items: stretch;
+		}
+		#main > .grid:has(.count-badge) > div {
+			@apply inline-flex items-center gap-1.5 p-0;
+			background: transparent;
+			border: 0;
+		}
+		#main > .grid:has(.count-badge) > div .count-badge {
+			@apply align-super;
+			font-size: var(--wt-text-xs);
+		}
+		#main > ul:has(> li > div > .site-page-link) {
+			@apply flex flex-col gap-3;
+		}
+		#main > ul:has(> li > div > .site-page-link) > li {
+			@apply pb-3;
+			border-bottom: 1px solid var(--wt-border-subtle);
+		}
+	}
+}

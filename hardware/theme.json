@@ -1,0 +1,171 @@
+{
+	"name": "Hardware",
+	"tagline": "Dieter Rams Braun & Teenage Engineering OP-1 industrial design — matte anodized aluminum surfaces, precision chamfers, and signal orange LEDs.",
+	"iconSet": "hardware",
+	"layout": {
+		"header": "corner-brackets-hud",
+		"mobileNav": "dropdown-card",
+		"toc": "top-ribbon",
+		"footnotes": "index-cards-below",
+		"topics": "sidebar-right",
+		"listing": "ruled-ledger",
+		"gallery": "bento-mosaic",
+		"directory": "ledger-table",
+		"hero": "dossier-spec-sheet",
+		"footer": "status-strip",
+		"search": "command-center",
+		"appendix": "marginal-dossier",
+		"links": "drafting-callout"
+	},
+	"colors": {
+		"bg": {
+			"light": "238 238 233",
+			"dark": "19 23 24"
+		},
+		"text": {
+			"light": "26 27 29",
+			"dark": "234 235 237"
+		},
+		"link": {
+			"light": "166 56 14",
+			"dark": "255 138 76"
+		},
+		"accent": {
+			"light": "170 57 9",
+			"dark": "255 131 64"
+		},
+		"accent-2": {
+			"light": "44 47 52",
+			"dark": "176 180 188"
+		},
+		"quote": {
+			"light": "136 58 22",
+			"dark": "240 144 92"
+		}
+	},
+	"fonts": {
+		"sans-font-name": "Overpass",
+		"mono-font-name": "Azeret Mono",
+		"accent-font-name": "Barlow Semi Condensed"
+	},
+	"normalOnly": [],
+	"shiki": {
+		"light": "github-light",
+		"dark": "one-dark-pro"
+	},
+	"og": {
+		"style": "craft",
+		"radius": 8,
+		"pattern": "dots"
+	},
+	"notionColors": {
+		"ngray": {
+			"light": [
+				"#424448",
+				"#e4e3de",
+				"#d7d6d0"
+			],
+			"dark": [
+				"#c0c3c9",
+				"#242629",
+				"#313438"
+			]
+		},
+		"nbrown": {
+			"light": [
+				"#64402a",
+				"#ece4dc",
+				"#dfd3c7"
+			],
+			"dark": [
+				"#deb297",
+				"#2a221d",
+				"#3a2f28"
+			]
+		},
+		"norange": {
+			"light": [
+				"#8c420c",
+				"#f2e5d7",
+				"#e6d2bc"
+			],
+			"dark": [
+				"#f2b27c",
+				"#2d2219",
+				"#3f3023"
+			]
+		},
+		"nyellow": {
+			"light": [
+				"#6a5008",
+				"#f0ead0",
+				"#e3dab2"
+			],
+			"dark": [
+				"#e8cd7a",
+				"#2b2618",
+				"#3c3521"
+			]
+		},
+		"ngreen": {
+			"light": [
+				"#1b583a",
+				"#dfece4",
+				"#cadfd2"
+			],
+			"dark": [
+				"#84d1a5",
+				"#192921",
+				"#23392e"
+			]
+		},
+		"nblue": {
+			"light": [
+				"#184c76",
+				"#e0eaf2",
+				"#c8daea"
+			],
+			"dark": [
+				"#8cc1e8",
+				"#19242f",
+				"#233342"
+			]
+		},
+		"npurple": {
+			"light": [
+				"#523576",
+				"#e7e2f0",
+				"#d6cde6"
+			],
+			"dark": [
+				"#c3aae2",
+				"#241e2d",
+				"#332b40"
+			]
+		},
+		"npink": {
+			"light": [
+				"#83284d",
+				"#efe1e7",
+				"#e2cbd5"
+			],
+			"dark": [
+				"#eb9ebc",
+				"#2e1e25",
+				"#402a33"
+			]
+		},
+		"nred": {
+			"light": [
+				"#902222",
+				"#f1e1e1",
+				"#e5c8c8"
+			],
+			"dark": [
+				"#f09696",
+				"#301d1d",
+				"#422828"
+			]
+		}
+	}
+}

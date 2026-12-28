@@ -1,0 +1,183 @@
+{
+	"name": "Arcade",
+	"tagline": "1984 CRT arcade cabinet & 8-bit pixel console — stepped pixel frames, phosphor scanline bezels, Silkscreen display headers, and crisp pixel-art icons.",
+	"iconSet": "arcade",
+	"layout": {
+		"header": "os-menubar",
+		"mobileNav": "full-screen-index",
+		"toc": "rail-left",
+		"footnotes": "inline-below",
+		"topics": "top-strip",
+		"listing": "indexed-catalog",
+		"gallery": "uniform-grid",
+		"directory": "ledger-table",
+		"hero": "cover-overlay",
+		"footer": "status-strip",
+		"search": "command-center",
+		"appendix": "terminal-tree",
+		"links": "os-hypertext-key"
+	},
+	"colors": {
+		"bg": {
+			"light": "245 246 252",
+			"dark": "11 13 32"
+		},
+		"text": {
+			"light": "20 22 30",
+			"dark": "234 238 248"
+		},
+		"link": {
+			"light": "15 78 148",
+			"dark": "90 238 236"
+		},
+		"accent": {
+			"light": "177 19 86",
+			"dark": "255 105 157"
+		},
+		"accent-2": {
+			"light": "68 44 136",
+			"dark": "242 204 84"
+		},
+		"quote": {
+			"light": "16 96 92",
+			"dark": "104 224 198"
+		}
+	},
+	"fonts": {
+		"sans-font-name": "IBM Plex Sans",
+		"mono-font-name": "Share Tech Mono",
+		"accent-font-name": "Silkscreen"
+	},
+	"normalOnly": [
+		"Share Tech Mono",
+		"Silkscreen"
+	],
+	"shiki": {
+		"light": "github-light",
+		"dark": "tokyo-night"
+	},
+	"og": {
+		"style": "brutal",
+		"radius": 0,
+		"pattern": "grid"
+	},
+	"notionColors": {
+		"ngray": {
+			"light": [
+				"#424552",
+				"#e9e7df",
+				"#dcd9ce"
+			],
+			"dark": [
+				"#b8c0d4",
+				"#1b1f2e",
+				"#262c40"
+			]
+		},
+		"nbrown": {
+			"light": [
+				"#6c4028",
+				"#f1e8e0",
+				"#e4d5c8"
+			],
+			"dark": [
+				"#e2b090",
+				"#261f1e",
+				"#362b29"
+			]
+		},
+		"norange": {
+			"light": [
+				"#96400e",
+				"#f6e8dc",
+				"#ebd5c0"
+			],
+			"dark": [
+				"#f6b078",
+				"#2a1f1c",
+				"#3c2c26"
+			]
+		},
+		"nyellow": {
+			"light": [
+				"#705204",
+				"#f5eed0",
+				"#e8ddb2"
+			],
+			"dark": [
+				"#f2d26e",
+				"#282419",
+				"#393322"
+			]
+		},
+		"ngreen": {
+			"light": [
+				"#145c44",
+				"#dff0e8",
+				"#c8e3d6"
+			],
+			"dark": [
+				"#72dba8",
+				"#142824",
+				"#1c3832"
+			]
+		},
+		"nblue": {
+			"light": [
+				"#144d84",
+				"#e0ecf7",
+				"#c9ddf0"
+			],
+			"dark": [
+				"#7cc4fa",
+				"#142236",
+				"#1c304c"
+			]
+		},
+		"npurple": {
+			"light": [
+				"#543288",
+				"#eae5f6",
+				"#d9d0ee"
+			],
+			"dark": [
+				"#c4a6f6",
+				"#201c34",
+				"#2e284a"
+			]
+		},
+		"npink": {
+			"light": [
+				"#8e2256",
+				"#f5e4ec",
+				"#e8cddb"
+			],
+			"dark": [
+				"#f494c2",
+				"#2b1928",
+				"#3d2238"
+			]
+		},
+		"nred": {
+			"light": [
+				"#9c2028",
+				"#f6e4e5",
+				"#eaccce"
+			],
+			"dark": [
+				"#f68e94",
+				"#2d1920",
+				"#40222c"
+			]
+		}
+	},
+	"fontWeights": {
+		"Share Tech Mono": [
+			400
+		],
+		"Silkscreen": [
+			400,
+			700
+		]
+	}
+}

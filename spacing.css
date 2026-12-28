@@ -1,0 +1,299 @@
+@layer preset {
+	@media screen {
+		:root {
+			--wt-entry-size: clamp(1.12rem, 1rem + 0.6vw, 1.2rem);
+		}
+		:is(
+			[data-wt-theme="brutalist"],
+			[data-wt-theme="risograph"],
+			[data-wt-theme="swiss"],
+			[data-wt-theme="neobrutal"]
+		) {
+			--wt-entry-size: clamp(1.22rem, 1rem + 0.9vw, 1.33rem);
+		}
+		/* Limit archive previews while the article keeps its complete excerpt. */
+		#main .listing-grid :is(.post-card-excerpt, .post-list-item > q.line-clamp-3) {
+			display: -webkit-box;
+			-webkit-box-orient: vertical;
+			-webkit-line-clamp: 4;
+			overflow: hidden;
+		}
+		@media (min-width: 48rem) and (pointer: fine) {
+			#main .post-card-tags .wt-tag-disclosure summary {
+				padding-block: 0;
+				line-height: 1.5rem;
+			}
+		}
+		#main .post-list-item > :is(h2, h3, h4) {
+			font-size: var(--wt-entry-size);
+			.site-page-link {
+				font-size: inherit;
+			}
+		}
+		:is([data-wt-theme="brutalist"], [data-wt-theme="bauhaus"], [data-wt-theme="swiss"])
+			#main
+			> h1.title {
+			font-size: var(--wt-text-poster);
+		}
+		[data-wt-theme="brutalist"] #main .post-card-title {
+			font-size: var(--wt-entry-size);
+		}
+		[data-wt-theme="win98"] #main .post-body {
+			padding-inline: 0.65rem;
+		}
+		[data-wt-theme="win98"] #main > .reading-column {
+			padding-inline: 0.55rem;
+		}
+	}
+	@media screen and (width < 48rem) {
+		#main .post-body .notion-tab-panel:not(:where(.code-injected, .external-html, .wt-raw-html) *) {
+			padding-inline: 0.65rem;
+		}
+		:is([data-wt-theme="win98"], [data-wt-theme="system6"], [data-wt-theme="skeuomorphic"])
+			#main
+			.post-body
+			.callout:not(:where(.code-injected, .external-html, .wt-raw-html) *) {
+			padding-inline: 0.45rem;
+			gap: 0.4rem;
+		}
+		[data-wt-theme="hardware"]
+			#main
+			.post-body
+			.callout:not(:where(.callout, .code-injected, .external-html, .wt-raw-html) *) {
+			padding-inline: 1.35rem 0.65rem;
+			gap: 0.5rem;
+			&::before {
+				inset-inline-start: 0.45rem;
+				width: 0.55rem;
+			}
+		}
+		[data-wt-theme="stationery"]
+			#main
+			.post-body
+			.callout:not(:where(.callout, .code-injected, .external-html, .wt-raw-html) *) {
+			padding-inline: 0.45rem 0.75rem;
+			padding-block-start: 1.3rem;
+			background-position: 2.65rem top;
+			gap: 0.85rem;
+		}
+		:is([data-wt-theme="win98"], [data-wt-theme="system6"]) #main .gallery-grid .post-card-excerpt,
+		:is(
+				[data-wt-theme="win98"],
+				[data-wt-theme="blueprint"],
+				[data-wt-theme="neobrutal"],
+				[data-wt-theme="risograph"]
+			)
+			#main
+			.listing-grid
+			.post-list-item
+			> q {
+			padding-inline-start: 0.3rem;
+		}
+		[data-wt-theme="system6"] #main .gallery-grid {
+			--wt-card-inset: 0.4rem;
+		}
+		#main .gallery-grid {
+			--wt-card-inset: 0.65rem;
+			.post-card-link > div:last-child,
+			.post-card > :is(.post-card-authors, .post-card-tags) {
+				padding-inline: var(--wt-card-inset);
+			}
+		}
+		:is([data-wt-theme="sumi"], [data-wt-theme="film"], [data-wt-theme="win98"])
+			#main
+			.gallery-grid {
+			--wt-card-inset: 0.35rem;
+		}
+		:is([data-wt-theme="stationery"], [data-wt-theme="swiss"], [data-wt-theme="brutalist"])
+			#main
+			.gallery-grid {
+			--wt-card-inset: 0;
+		}
+		[data-wt-theme="museum"] #main .gallery-grid {
+			--wt-card-inset: .85rem;
+			.post-card-link > div:last-child,
+			.post-card > :is(.post-card-authors, .post-card-tags) {
+				width: 100%;
+			}
+		}
+		[data-wt-theme="skeuomorphic"] main#main {
+			--wt-binding: 1.25rem;
+			padding-inline-start: .85rem;
+		}
+		:is([data-wt-theme="win98"], [data-wt-theme="system6"], [data-wt-theme="skeuomorphic"]) {
+			#main {
+				padding-inline: 0.35rem;
+			}
+			#main .reading-column {
+				padding-inline: 0.35rem;
+			}
+			#main .post-body {
+				padding-inline: 0.35rem;
+			}
+		}
+		:is(
+			[data-wt-theme="hardware"],
+			[data-wt-theme="neobrutal"],
+			[data-wt-theme="risograph"],
+			[data-wt-theme="system6"],
+			[data-wt-theme="win98"],
+			[data-wt-theme="terminal"]
+		) {
+			#main #blog-hero:not(:has(.cover-hero-container)) {
+				padding-inline: 0.75rem;
+			}
+		}
+	}
+}
+
+@layer preset {
+	@media screen and (width < 40rem) {
+		:is([data-wt-theme="brutalist"], [data-wt-theme="risograph"], [data-wt-theme="terminal"], [data-wt-theme="hardware"]) body:has(#blog-hero) #main-header {
+			margin-block-end: 1.1rem;
+		}
+		:is([data-wt-theme="brutalist"], [data-wt-theme="risograph"], [data-wt-theme="stationery"], [data-wt-theme="hardware"], [data-wt-theme="botanical"], [data-wt-theme="terminal"], [data-wt-theme="neobrutal"]) #main #blog-hero:not(:has(.cover-hero-container)) {
+			margin-block-end: 1rem;
+		}
+		#main #blog-hero:not(:has(.cover-hero-container)) > q {
+			line-height: 1.5;
+		}
+	}
+}
+
+@layer preset {
+	@media screen {
+		:is([data-wt-theme="sumi"], [data-wt-theme="museum"], [data-wt-theme="botanical"], [data-wt-theme="skeuomorphic"])
+		#main .post-body details.toggle:not(.toggle-heading-1, .toggle-heading-2, .toggle-heading-3):not(:where(.code-injected, .external-html, .wt-raw-html) *) {
+			padding-block: 0;
+			margin-block: .35rem;
+			> summary.toggle-summary { min-height: 40px; padding-block: .4rem; }
+			&[open] { padding-block-end: .55rem; }
+		}
+		:is([data-wt-theme="sumi"], [data-wt-theme="museum"]) #main .post-body details.toggle:not(:where(.code-injected, .external-html, .wt-raw-html) *) {
+			&:has(+ details.toggle) { margin-block-end: 0; }
+			& + details.toggle { margin-block-start: 0; border-top: none; }
+		}
+	}
+	@media screen and (width < 48rem) {
+		:is([data-wt-theme="sumi"], [data-wt-theme="botanical"], [data-wt-theme="terminal"], [data-wt-theme="neobrutal"])
+		#main .post-body :is(.notion-h1, .notion-h2, .notion-h3):not(.toggle-heading):not(:where(.code-injected, .external-html, .wt-raw-html) *) {
+			margin-block: 1.3rem .35rem;
+		}
+		[data-wt-theme="terminal"] #main .post-body p.notion-text:not(:where(.code-injected, .external-html, .wt-raw-html) *) {
+			line-height: 1.58;
+		}
+		[data-wt-theme="neobrutal"] #main .post-body .callout:not(:where(.callout, .code-injected, .external-html, .wt-raw-html) *) {
+			padding: .85rem .75rem;
+			gap: .55rem;
+			> .callout-icon {
+				margin-top: -1.45rem;
+				width: 1.9rem;
+				height: 1.9rem;
+			}
+		}
+	}
+}
+
+@layer preset {
+	@media screen {
+		/* The footer provides the gap after the last content block. */
+		body:has(> #main-footer) > #main {
+			padding-block-end: 0;
+		}
+		#main-footer.site-footer {
+			margin-block-start: clamp(1.6rem, 4vw, 3rem);
+			.footer-link { font-size: max(.82rem, 12px); }
+			.footer-nav { gap: .4rem clamp(.6rem, 1.35vw, 1.15rem); }
+		}
+		#main #autogenerated-post-comments {
+			padding: clamp(.75rem, 2vw, 1.2rem);
+			> h2:first-child { margin-block-start: 0; }
+		}
+		#main .pagination-nav {
+			margin-block-start: 1.4rem;
+			padding-block-start: .8rem;
+		}
+	}
+	@media screen and (width < 40rem) {
+		body:has(#to-top-btn) #main-footer.site-footer {
+			padding-block-end: 1rem;
+			margin-block-end: 3.6rem;
+		}
+	}
+	@media screen and (40rem <= width < 88rem) {
+		body:has(#to-top-btn) #main-footer.site-footer {
+			padding-inline-end: 8.25rem;
+			flex-wrap: wrap;
+			row-gap: .6rem;
+		}
+	}
+	@media screen and (width < 24rem) {
+		#main .pagination-nav:has(.prev-link + .next-link) > a {
+			padding-inline: .22rem;
+			letter-spacing: normal;
+			font-size: .875rem;
+			gap: .2rem;
+			> svg { flex-shrink: 0; width: 1rem; }
+		}
+	}
+}
+
+@layer preset {
+	@media screen {
+		:is([data-wt-theme="film"], [data-wt-theme="museum"]) #main .post-list-item > div:has(> .notion-tag) {
+			position: relative;
+			padding-inline-start: 1.35rem;
+			> svg:first-child {
+				position: absolute;
+				inset-inline-start: 0;
+				top: .25rem;
+			}
+		}
+		[data-wt-theme="museum"] #main .listing-grid .post-list-item > h2 .site-page-link {
+			font-size: clamp(1.35rem, 1.2rem + .6vw, 1.6rem);
+			line-height: 1.16;
+		}
+		[data-wt-theme="stationery"] #main .listing-grid .post-list-item > h2 .site-page-link {
+			font-size: 1.32rem;
+			font-weight: 700;
+		}
+		[data-wt-theme="arcade"] #main .listing-grid .post-list-item > h2 .site-page-link[data-long-title] {
+			font-family: var(--font-mono);
+			text-transform: none;
+			letter-spacing: normal;
+			font-size: var(--wt-entry-size);
+			font-weight: 700;
+			line-height: 1.28;
+		}
+	}
+	@media screen and (width >= 80rem) {
+		[data-wt-theme="sumi"] body:has(#to-top-btn) #main-footer.site-footer {
+			padding-inline-end: 4rem;
+		}
+	}
+}
+
+@layer preset {
+	@media screen {
+		/* Keep a section ornament together with its heading. */
+		#main .post-body hr.notion-divider:not(:where(.code-injected, .external-html, .wt-raw-html) *):has(+ :is(.notion-h1, .notion-h2, .notion-h3)) {
+			margin-block: 1.25rem .95rem;
+			+ :is(.notion-h1, .notion-h2, .notion-h3) { margin-block-start: .95rem; }
+		}
+	}
+}
+
+@layer preset {
+	@media screen {
+		@media (40rem <= width < 64rem) {
+			html[data-wt-theme] .reading-column:has(> .toc-container) > #show-bottom-toc.bottom-toc-button {
+				inset-inline-end: calc(var(--wt-gutter) + .75rem);
+				bottom: 1.5rem;
+			}
+			body:has(#show-bottom-toc) #to-top-btn {
+				inset-inline-end: calc(var(--wt-gutter) + 4.15rem);
+				bottom: 1.5rem;
+			}
+		}
+	}
+}

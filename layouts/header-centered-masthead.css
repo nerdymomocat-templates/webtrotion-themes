@@ -1,0 +1,53 @@
+@layer layout {
+	@media screen {
+		.site-header {
+			@apply relative mb-10 flex flex-col items-center gap-3 pb-4 text-center;
+			border-bottom: 1px solid var(--wt-border-strong);
+		}
+		.site-header > div:first-child {
+			@apply flex w-full flex-col items-center gap-3;
+		}
+		.site-header > div:first-child > a {
+			@apply justify-center;
+		}
+		.site-header > div:first-child > a > span:last-child {
+			font-size: clamp(1.35rem, 2.8vw, 2.1rem);
+			letter-spacing: -0.025em;
+		}
+		.site-header > div:last-child {
+			@apply flex items-center gap-1;
+		}
+		@media (min-width: 40rem) {
+			.site-header > div:first-child > a {
+				@apply max-w-full;
+				padding-inline: 7.5rem;
+			}
+			.site-header > div:first-child > a > span:last-child {
+				text-wrap: balance;
+			}
+			.site-header > div:last-child {
+				@apply absolute top-0 right-0;
+			}
+			.site-header .nav-menu {
+				@apply static m-0 flex w-full flex-nowrap items-center justify-center gap-x-4 bg-transparent pt-2.5 shadow-none lg:gap-x-6;
+				border-top: 1px solid var(--wt-border-subtle);
+			}
+			.site-header .nav-link {
+				@apply whitespace-nowrap px-1 py-1 text-xs font-medium uppercase tracking-widest no-underline transition-colors;
+				color: var(--wt-ink-muted);
+			}
+			.site-header .nav-link:hover,
+			.site-header .nav-link[aria-current="page"] {
+				color: var(--wt-ink-primary);
+			}
+		}
+		@media (max-width: 39.99rem) {
+			.site-header {
+				@apply flex-row items-center justify-between text-left;
+			}
+			.site-header > div:first-child {
+				@apply flex-row items-center justify-start;
+			}
+		}
+	}
+}

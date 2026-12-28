@@ -1,0 +1,178 @@
+{
+	"name": "Blueprint",
+	"tagline": "Architectural cyanotype CAD drawing sheet — subtle drafting grid, sheet callout numbers (A-01), diazo pale-blue & deep cyanotype dark mode.",
+	"iconSet": "blueprint",
+	"layout": {
+		"header": "corner-brackets-hud",
+		"mobileNav": "top-ticker-strip",
+		"toc": "rail-right",
+		"footnotes": "margin-left",
+		"topics": "sidebar-left",
+		"listing": "ruled-ledger",
+		"gallery": "uniform-grid",
+		"directory": "ledger-table",
+		"hero": "dossier-spec-sheet",
+		"footer": "status-strip",
+		"search": "drawer-right",
+		"appendix": "marginal-dossier",
+		"links": "drafting-callout"
+	},
+	"colors": {
+		"bg": {
+			"light": "239 246 252",
+			"dark": "7 38 83"
+		},
+		"text": {
+			"light": "14 36 72",
+			"dark": "238 246 255"
+		},
+		"link": {
+			"light": "14 72 164",
+			"dark": "132 212 255"
+		},
+		"accent": {
+			"light": "13 70 145",
+			"dark": "158 225 255"
+		},
+		"accent-2": {
+			"light": "44 72 112",
+			"dark": "172 204 238"
+		},
+		"quote": {
+			"light": "26 74 132",
+			"dark": "152 212 255"
+		}
+	},
+	"fonts": {
+		"sans-font-name": "Barlow",
+		"mono-font-name": "Share Tech Mono",
+		"accent-font-name": "Barlow Condensed"
+	},
+	"normalOnly": [
+		"Share Tech Mono"
+	],
+	"shiki": {
+		"light": "github-light",
+		"dark": "nord"
+	},
+	"og": {
+		"style": "swiss",
+		"radius": 0,
+		"pattern": "grid"
+	},
+	"notionColors": {
+		"ngray": {
+			"light": [
+				"#384a66",
+				"#e4ecf7",
+				"#d4e1f2"
+			],
+			"dark": [
+				"#b8cde6",
+				"#162945",
+				"#20395e"
+			]
+		},
+		"nbrown": {
+			"light": [
+				"#623f2c",
+				"#efe8e4",
+				"#e2d6cf"
+			],
+			"dark": [
+				"#deb8a2",
+				"#22293e",
+				"#2e3752"
+			]
+		},
+		"norange": {
+			"light": [
+				"#8a4412",
+				"#f4ebe2",
+				"#e8d9c8"
+			],
+			"dark": [
+				"#f2b88a",
+				"#262b3c",
+				"#343b52"
+			]
+		},
+		"nyellow": {
+			"light": [
+				"#6a510a",
+				"#f2eed8",
+				"#e5deb8"
+			],
+			"dark": [
+				"#ebd286",
+				"#242e3c",
+				"#324052"
+			]
+		},
+		"ngreen": {
+			"light": [
+				"#185840",
+				"#dff0eb",
+				"#c8e3da"
+			],
+			"dark": [
+				"#84d6b8",
+				"#132f3d",
+				"#1b4052"
+			]
+		},
+		"nblue": {
+			"light": [
+				"#144a88",
+				"#dfecfa",
+				"#c8ddf5"
+			],
+			"dark": [
+				"#8ec6fa",
+				"#142c52",
+				"#1c3d6e"
+			]
+		},
+		"npurple": {
+			"light": [
+				"#4e3682",
+				"#eae6f7",
+				"#d9d2f0"
+			],
+			"dark": [
+				"#c4b0f0",
+				"#1e274a",
+				"#2a3663"
+			]
+		},
+		"npink": {
+			"light": [
+				"#822854",
+				"#f3e6ee",
+				"#e6d0de"
+			],
+			"dark": [
+				"#ec9ec8",
+				"#262542",
+				"#343359"
+			]
+		},
+		"nred": {
+			"light": [
+				"#8e2226",
+				"#f4e6e7",
+				"#e8cfd1"
+			],
+			"dark": [
+				"#f29a9e",
+				"#28243e",
+				"#373254"
+			]
+		}
+	},
+	"fontWeights": {
+		"Share Tech Mono": [
+			400
+		]
+	}
+}

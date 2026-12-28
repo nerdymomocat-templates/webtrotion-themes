@@ -1,0 +1,72 @@
+/* Architectural Dossier / Engineering Spec-Sheet Hero — ruled specification frame around title, meta & cover */
+@layer layout {
+	@media screen {
+		#blog-hero {
+			@apply mb-8 p-5 sm:p-6;
+			background: var(--wt-surface-1);
+			border: 1.5px solid var(--wt-border-strong);
+			border-radius: var(--wt-radius-sm);
+		}
+		/* Reset Classic's grid-area: stack so spec title & cover sit in distinct non-overlapping cells! */
+		#blog-hero .cover-hero-container {
+			@apply relative grid grid-cols-1 gap-5 overflow-visible bg-transparent p-0;
+			grid-template-areas: none;
+			min-height: 0;
+		}
+		#blog-hero .cover-hero-image {
+			grid-area: auto;
+			inset: auto;
+			@apply static order-2 aspect-[16/10] w-full object-cover opacity-100;
+			border: 1px solid var(--wt-border-strong);
+		}
+		#blog-hero .cover-hero-tint {
+			@apply hidden;
+		}
+		#blog-hero .cover-hero-content {
+			grid-area: auto;
+			@apply static order-1 flex min-w-0 flex-col justify-between gap-3 p-0;
+			color: var(--wt-ink-primary);
+			text-shadow: none;
+		}
+		@media (min-width: 60rem) {
+			#blog-hero .cover-hero-container {
+				grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.95fr);
+				align-items: stretch;
+			}
+			#blog-hero .cover-hero-content {
+				grid-column: 1;
+				grid-row: 1;
+			}
+			#blog-hero .cover-hero-image {
+				grid-column: 2;
+				grid-row: 1;
+				height: 100%;
+			}
+			.wt-stacked-pane #blog-hero .cover-hero-container {
+				grid-template-columns: minmax(0, 1fr);
+			}
+			.wt-stacked-pane #blog-hero .cover-hero-content {
+				grid-column: 1;
+				grid-row: 1;
+			}
+			.wt-stacked-pane #blog-hero .cover-hero-image {
+				grid-column: 1;
+				grid-row: 2;
+				height: auto;
+				aspect-ratio: 16 / 9;
+			}
+		}
+		#blog-hero h1.title {
+			@apply pb-3;
+			font-size: clamp(1.5rem, 2.4vw, 2.25rem);
+			line-height: 1.14;
+			overflow-wrap: break-word;
+			word-break: normal;
+			hyphens: none;
+			border-bottom: 1px solid var(--wt-border-strong);
+		}
+		#blog-hero hr.divider {
+			@apply hidden;
+		}
+	}
+}

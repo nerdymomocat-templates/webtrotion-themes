@@ -1,0 +1,90 @@
+/* Right Persistent TOC Rail — directional breakout protection + dedicated left margin-note track */
+@layer layout {
+	@media screen {
+		@media (min-width: 72rem) {
+			#main > .reading-column:has(> .toc-container) {
+				--wt-breakout-left: 0px;
+				--wt-breakout-right: 0px;
+				max-width: min(100%, 64rem);
+				display: grid;
+				grid-template-columns: minmax(0, var(--wt-measure-prose)) 14.5rem;
+				column-gap: 3rem;
+				align-items: start;
+			}
+			#main > .reading-column:has(> .toc-container) > article {
+				grid-column: 1;
+				grid-row: 1;
+				min-width: 0;
+			}
+			#main > .reading-column:has(> .toc-container) > .toc-container {
+				grid-column: 2;
+				grid-row: 1;
+				inset: auto;
+				@apply sticky block max-h-[calc(100dvh-6rem)] w-full overflow-y-auto bg-transparent p-0 pb-8 shadow-none;
+				top: 2rem;
+				mask-image: linear-gradient(180deg, #000 0%, #000 calc(100% - 2.25rem), transparent 100%);
+				-webkit-mask-image: linear-gradient(180deg, #000 0%, #000 calc(100% - 2.25rem), transparent 100%);
+			}
+			/* Dedicated left margin-note track when footnotes sit on the left (margin-left OR scholia-left-gloss) so notes NEVER clip x=0! */
+			html:is([data-wt-footnote-style="margin-left"], [data-wt-footnote-style="scholia-left-gloss"]) #main > .reading-column:has(> .toc-container):has([data-margin-note]) {
+				--wt-breakout-left: min(11rem, 12vw);
+				--wt-breakout-right: 0px;
+				max-width: min(100%, 74rem);
+				grid-template-columns: 12.25rem minmax(0, var(--wt-measure-prose)) 13.5rem;
+				column-gap: 2rem;
+			}
+			html:is([data-wt-footnote-style="margin-left"], [data-wt-footnote-style="scholia-left-gloss"]) #main > .reading-column:has(> .toc-container):has([data-margin-note]) > article {
+				grid-column: 2;
+			}
+			html:is([data-wt-footnote-style="margin-left"], [data-wt-footnote-style="scholia-left-gloss"]) #main > .reading-column:has(> .toc-container):has([data-margin-note]) > .toc-container {
+				grid-column: 3;
+			}
+			/* Auto-shift to left rail when right-margin notes are present so they NEVER collide */
+			html:not([data-wt-footnote-style="margin-left"]):not([data-wt-footnote-style="scholia-left-gloss"]) #main > .reading-column:has(> .toc-container):has([data-margin-note]) {
+				--wt-breakout-left: 0px;
+				--wt-breakout-right: min(11rem, 12vw);
+				max-width: min(100%, 74rem);
+				grid-template-columns: 14rem minmax(0, var(--wt-measure-prose)) minmax(0, 1fr);
+				column-gap: 2.5rem;
+			}
+			html:not([data-wt-footnote-style="margin-left"]):not([data-wt-footnote-style="scholia-left-gloss"]) #main > .reading-column:has(> .toc-container):has([data-margin-note]) > article {
+				grid-column: 2;
+			}
+			html:not([data-wt-footnote-style="margin-left"]):not([data-wt-footnote-style="scholia-left-gloss"]) #main > .reading-column:has(> .toc-container):has([data-margin-note]) > .toc-container {
+				grid-column: 1;
+			}
+			#main > .reading-column:has(> .toc-container) > .toc-container .visual-container {
+				@apply hidden;
+			}
+			#main > .reading-column:has(> .toc-container) > .toc-container .toc-content {
+				@apply visible static block w-full max-w-none translate-x-0 border-0 bg-transparent p-0 opacity-100 shadow-none;
+				border-inline-start: 1px solid var(--wt-border-subtle);
+				padding-inline-start: 1rem;
+			}
+			#main > .reading-column:has(> .toc-container) > .toc-container .toc-content::before {
+				content: "On this page";
+				@apply mb-3 block text-[0.7rem] font-semibold uppercase tracking-widest;
+				color: var(--wt-ink-subtle);
+			}
+			#main > .reading-column:has(> .toc-container) > .toc-container .toc-link {
+				@apply block py-1 text-xs leading-snug no-underline transition-colors;
+				color: var(--wt-ink-muted);
+			}
+			#main > .reading-column:has(> .toc-container) > .toc-container .toc-link:hover,
+			#main > .reading-column:has(> .toc-container) > .toc-container .toc-link[class~="text-quote!"] {
+				color: var(--wt-ink-accent);
+			}
+			#show-bottom-toc,
+			#main > .reading-column > article > .toc-container .visual-container {
+				@apply hidden;
+			}
+		}
+		@media (min-width: 96rem) {
+			html:is([data-wt-footnote-style="margin-left"], [data-wt-footnote-style="scholia-left-gloss"]) #main > .reading-column:has(> .toc-container):has([data-margin-note]) {
+				max-width: min(100%, 84rem);
+				grid-template-columns: 15rem minmax(0, var(--wt-measure-prose)) 15.5rem;
+				column-gap: 2.75rem;
+			}
+		}
+	}
+}

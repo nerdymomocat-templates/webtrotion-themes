@@ -1,0 +1,180 @@
+{
+	"name": "Museum",
+	"tagline": "A gallery catalogue with wall labels, plate captions and a fixed navigation bar.",
+	"iconSet": "museum",
+	"layout": {
+		"header": "bottom-dock",
+		"mobileNav": "bottom-sheet-drawer",
+		"toc": "chapter-counter-pill",
+		"footnotes": "inline-pill-drawers",
+		"topics": "bottom-band",
+		"listing": "timeline-spine",
+		"gallery": "horizontal-strip",
+		"directory": "compact-index",
+		"hero": "vertical-title-plate",
+		"footer": "minimal-band",
+		"search": "editorial-modal",
+		"appendix": "bidirectional-graph",
+		"links": "editorial-hairline"
+	},
+	"colors": {
+		"bg": {
+			"light": "250 248 242",
+			"dark": "22 23 25"
+		},
+		"text": {
+			"light": "32 30 27",
+			"dark": "244 242 236"
+		},
+		"link": {
+			"light": "24 72 168",
+			"dark": "134 178 255"
+		},
+		"accent": {
+			"light": "30 64 136",
+			"dark": "146 185 249"
+		},
+		"accent-2": {
+			"light": "62 62 66",
+			"dark": "182 182 186"
+		},
+		"quote": {
+			"light": "48 76 138",
+			"dark": "154 184 242"
+		}
+	},
+	"fonts": {
+		"sans-font-name": "DM Sans",
+		"mono-font-name": "DM Mono",
+		"accent-font-name": "Instrument Serif"
+	},
+	"normalOnly": [],
+	"shiki": {
+		"light": "min-light",
+		"dark": "min-dark"
+	},
+	"og": {
+		"style": "editorial",
+		"radius": 0,
+		"pattern": "none"
+	},
+	"notionColors": {
+		"ngray": {
+			"light": [
+				"#4a4a4e",
+				"#f2f2ef",
+				"#e6e6e1"
+			],
+			"dark": [
+				"#c4c4c8",
+				"#1e1e21",
+				"#2c2c30"
+			]
+		},
+		"nbrown": {
+			"light": [
+				"#6b452e",
+				"#f7efe8",
+				"#ebdcca"
+			],
+			"dark": [
+				"#deb49a",
+				"#261f1b",
+				"#362c26"
+			]
+		},
+		"norange": {
+			"light": [
+				"#8f4912",
+				"#faf0e5",
+				"#f0dec8"
+			],
+			"dark": [
+				"#f0b484",
+				"#2a2018",
+				"#3b2d21"
+			]
+		},
+		"nyellow": {
+			"light": [
+				"#705508",
+				"#f9f4de",
+				"#ede4bd"
+			],
+			"dark": [
+				"#e8ce82",
+				"#282417",
+				"#393320"
+			]
+		},
+		"ngreen": {
+			"light": [
+				"#1d5b40",
+				"#e9f3ed",
+				"#d4e7dc"
+			],
+			"dark": [
+				"#8ad2aa",
+				"#17261f",
+				"#20362c"
+			]
+		},
+		"nblue": {
+			"light": [
+				"#1b4f82",
+				"#e9f1fa",
+				"#d3e3f4"
+			],
+			"dark": [
+				"#8fc2ee",
+				"#17222e",
+				"#203042"
+			]
+		},
+		"npurple": {
+			"light": [
+				"#553a7c",
+				"#f1ecfa",
+				"#e2d8f2"
+			],
+			"dark": [
+				"#c4ace6",
+				"#211c2c",
+				"#302840"
+			]
+		},
+		"npink": {
+			"light": [
+				"#862c54",
+				"#f8ebf1",
+				"#ecd6e0"
+			],
+			"dark": [
+				"#ea9fc0",
+				"#2a1b22",
+				"#3c2731"
+			]
+		},
+		"nred": {
+			"light": [
+				"#922626",
+				"#f9ebeb",
+				"#efd5d5"
+			],
+			"dark": [
+				"#ef9a9a",
+				"#2c1b1c",
+				"#3e2628"
+			]
+		}
+	},
+	"fontWeights": {
+		"DM Mono": [
+			400,
+			500
+		],
+		"Instrument Serif": [
+			400
+		]
+	}
+}

@@ -1,0 +1,21 @@
+/* Illuminated Jewel Hyperlinks & Frosted Luminous Popovers */
+@layer layout {
+	@media screen {
+		.post-body a.site-page-link,
+		.post-body span.site-page-link:has([data-popover-target]) {
+			text-decoration-thickness: 1.5px;
+			text-underline-offset: 0.26em;
+			text-decoration-color: color-mix(in srgb, var(--theme-accent) 55%, transparent);
+		}
+		.post-body .footnote-marker-ref,
+		.post-body .citation-marker-ref {
+			@apply inline-flex min-w-[1.35em] items-center justify-center px-1;
+			background: var(--wt-surface-accent);
+			border-radius: var(--wt-radius-sm);
+		}
+		.notion-popover {
+			background: color-mix(in srgb, var(--wt-surface-popover) 90%, transparent);
+			backdrop-filter: blur(18px) saturate(1.3);
+		}
+	}
+}

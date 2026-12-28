@@ -1,0 +1,72 @@
+@layer layout {
+	@media screen {
+		.site-header {
+			@apply relative z-40 mb-8 flex items-center justify-between gap-2.5 py-2.5;
+			background: var(--wt-surface-0);
+			border-bottom: 2px solid var(--wt-border-strong);
+		}
+		.site-header > div:first-child {
+			@apply flex min-w-0 flex-1 flex-row items-center gap-3 lg:gap-5;
+		}
+		.site-header > div:last-child {
+			@apply flex shrink-0 items-center gap-1;
+		}
+		/* Tablet & compact desktop (640px–1151px): clean 2-row OS bar so brand never crushes and nav never collides with RSS */
+		@media (min-width: 40rem) and (max-width: 71.99rem) {
+			.site-header {
+				@apply flex-col items-stretch gap-2;
+			}
+			.site-header > div:first-child {
+				@apply flex-col items-stretch gap-2;
+			}
+			.site-header > div:first-child > a {
+				@apply pe-32;
+			}
+			.site-header > div:first-child > a > span:last-child {
+				@apply max-w-none text-base;
+			}
+			.site-header > div:last-child {
+				@apply absolute top-2.5 right-0;
+			}
+			.site-header .nav-menu {
+				@apply static m-0 flex w-full flex-nowrap items-center gap-0 overflow-x-auto bg-transparent pt-2 shadow-none;
+				border-top: 1px solid var(--wt-border-subtle);
+			}
+			.site-header .nav-link {
+				@apply whitespace-nowrap px-2.5 py-1 text-xs font-semibold uppercase tracking-wider no-underline transition-colors;
+				color: var(--wt-ink-muted);
+				border-inline-start: 1px solid var(--wt-border-subtle);
+			}
+			.site-header .nav-link:first-child {
+				border-inline-start: 0;
+			}
+			.site-header .nav-link:hover,
+			.site-header .nav-link[aria-current="page"] {
+				background: var(--wt-ink-primary);
+				color: var(--wt-surface-0);
+			}
+		}
+		/* Desktop (>= 1152px): razor-sharp single-row menubar */
+		@media (min-width: 72rem) {
+			.site-header > div:first-child > a {
+				@apply shrink-0;
+			}
+			.site-header > div:first-child > a > span:last-child {
+				@apply max-w-none text-base;
+			}
+			.site-header .nav-menu {
+				@apply static m-0 flex flex-nowrap items-center gap-0 bg-transparent p-0 shadow-none;
+			}
+			.site-header .nav-link {
+				@apply whitespace-nowrap px-3 py-1 text-xs font-semibold uppercase tracking-wider no-underline transition-colors;
+				color: var(--wt-ink-muted);
+				border-inline-start: 1px solid var(--wt-border-subtle);
+			}
+			.site-header .nav-link:hover,
+			.site-header .nav-link[aria-current="page"] {
+				background: var(--wt-ink-primary);
+				color: var(--wt-surface-0);
+			}
+		}
+	}
+}

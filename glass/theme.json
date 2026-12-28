@@ -1,0 +1,173 @@
+{
+	"name": "Glass",
+	"tagline": "A frost-edged navigation layer over a continuous reading surface.",
+	"iconSet": "glass",
+	"layout": {
+		"header": "split-bar",
+		"mobileNav": "bottom-sheet-drawer",
+		"toc": "rail-right",
+		"footnotes": "margin-right",
+		"topics": "top-strip",
+		"listing": "modular-cards",
+		"gallery": "masonry-editorial",
+		"directory": "plaque-grid",
+		"hero": "cover-overlay",
+		"footer": "minimal-band",
+		"search": "command-center",
+		"appendix": "bidirectional-graph",
+		"links": "editorial-hairline"
+	},
+	"colors": {
+		"bg": {
+			"light": "244 248 249",
+			"dark": "13 20 27"
+		},
+		"text": {
+			"light": "19 24 35",
+			"dark": "236 240 248"
+		},
+		"link": {
+			"light": "26 76 167",
+			"dark": "148 194 255"
+		},
+		"accent": {
+			"light": "0 101 140",
+			"dark": "101 216 232"
+		},
+		"accent-2": {
+			"light": "62 74 96",
+			"dark": "168 182 208"
+		},
+		"quote": {
+			"light": "94 69 152",
+			"dark": "200 174 250"
+		}
+	},
+	"fonts": {
+		"sans-font-name": "Inter",
+		"mono-font-name": "JetBrains Mono",
+		"accent-font-name": "Manrope"
+	},
+	"normalOnly": [
+		"Manrope"
+	],
+	"shiki": {
+		"light": "catppuccin-latte",
+		"dark": "tokyo-night"
+	},
+	"og": {
+		"style": "craft",
+		"radius": 12,
+		"pattern": "none"
+	},
+	"notionColors": {
+		"ngray": {
+			"light": [
+				"#424a5c",
+				"#e8edf5",
+				"#dae1ee"
+			],
+			"dark": [
+				"#bcc5d8",
+				"#191e2b",
+				"#242b3d"
+			]
+		},
+		"nbrown": {
+			"light": [
+				"#66422e",
+				"#f3ebe6",
+				"#e6d8cf"
+			],
+			"dark": [
+				"#deb49c",
+				"#231e22",
+				"#312a30"
+			]
+		},
+		"norange": {
+			"light": [
+				"#8d4512",
+				"#f7ece2",
+				"#eddac8"
+			],
+			"dark": [
+				"#f0b484",
+				"#26201e",
+				"#362c28"
+			]
+		},
+		"nyellow": {
+			"light": [
+				"#6e520a",
+				"#f5f0da",
+				"#e9e0bc"
+			],
+			"dark": [
+				"#e8ce84",
+				"#24231d",
+				"#333128"
+			]
+		},
+		"ngreen": {
+			"light": [
+				"#1a593f",
+				"#e3f0ea",
+				"#cce4d8"
+			],
+			"dark": [
+				"#84d4b0",
+				"#152526",
+				"#1d3536"
+			]
+		},
+		"nblue": {
+			"light": [
+				"#184b86",
+				"#e3eefb",
+				"#cae0f7"
+			],
+			"dark": [
+				"#8ec2f8",
+				"#152136",
+				"#1e2f4c"
+			]
+		},
+		"npurple": {
+			"light": [
+				"#523782",
+				"#ece8f8",
+				"#dcd4f2"
+			],
+			"dark": [
+				"#c4acee",
+				"#1e1c33",
+				"#2b2847"
+			]
+		},
+		"npink": {
+			"light": [
+				"#852a56",
+				"#f6e7ef",
+				"#ebd2df"
+			],
+			"dark": [
+				"#ec9ec4",
+				"#271b29",
+				"#37263a"
+			]
+		},
+		"nred": {
+			"light": [
+				"#922428",
+				"#f7e7e8",
+				"#eed0d2"
+			],
+			"dark": [
+				"#f0989c",
+				"#291b22",
+				"#3a252f"
+			]
+		}
+	}
+}

@@ -1,0 +1,10 @@
+/* Default Mobile Dropdown Card (<40rem) — crisp popover drawer anchored directly under .site-header */
+@layer layout {
+	@media screen {
+		@media (max-width: 39.99rem) {
+			.site-header.menu-open .nav-menu {
+				@apply absolute inset-x-0 top-full z-50 mt-2 flex flex-col items-stretch gap-1 p-3;
+			}
+		}
+	}
+}

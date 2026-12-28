@@ -1,0 +1,176 @@
+{
+	"name": "Botanical",
+	"tagline": "Herbarium sheets with pressed flowers, fern fronds and specimen labels.",
+	"iconSet": "botanical",
+	"layout": {
+		"header": "centered-masthead",
+		"mobileNav": "bottom-sheet-drawer",
+		"toc": "rail-left",
+		"footnotes": "margin-right",
+		"topics": "top-strip",
+		"listing": "modular-cards",
+		"gallery": "staggered-plates",
+		"directory": "plaque-grid",
+		"hero": "cover-split",
+		"footer": "stacked-colophon",
+		"search": "editorial-modal",
+		"appendix": "colophon-grid",
+		"links": "editorial-hairline"
+	},
+	"colors": {
+		"bg": {
+			"light": "248 248 239",
+			"dark": "16 27 23"
+		},
+		"text": {
+			"light": "24 47 38",
+			"dark": "246 240 236"
+		},
+		"link": {
+			"light": "26 90 60",
+			"dark": "142 214 168"
+		},
+		"accent": {
+			"light": "150 57 80",
+			"dark": "244 148 172"
+		},
+		"accent-2": {
+			"light": "150 96 20",
+			"dark": "242 204 126"
+		},
+		"quote": {
+			"light": "116 66 82",
+			"dark": "214 176 190"
+		}
+	},
+	"fonts": {
+		"sans-font-name": "Lora",
+		"mono-font-name": "Courier Prime",
+		"accent-font-name": "Fraunces"
+	},
+	"shiki": {
+		"light": "rose-pine-dawn",
+		"dark": "rose-pine-moon"
+	},
+	"og": {
+		"style": "editorial",
+		"radius": 16,
+		"pattern": "none"
+	},
+	"notionColors": {
+		"ngray": {
+			"light": [
+				"#54444a",
+				"#f5f0ec",
+				"#eae1dc"
+			],
+			"dark": [
+				"#d2c6cc",
+				"#231f27",
+				"#312b36"
+			]
+		},
+		"nbrown": {
+			"light": [
+				"#6f432c",
+				"#f9efe7",
+				"#efe0d1"
+			],
+			"dark": [
+				"#e5bfa6",
+				"#2a211e",
+				"#3a2e29"
+			]
+		},
+		"norange": {
+			"light": [
+				"#8f4518",
+				"#fcf0e4",
+				"#f5dfc9"
+			],
+			"dark": [
+				"#f5be8e",
+				"#2d221c",
+				"#403026"
+			]
+		},
+		"nyellow": {
+			"light": [
+				"#6e5008",
+				"#fcf6dc",
+				"#f3e8be"
+			],
+			"dark": [
+				"#f0d889",
+				"#2b271b",
+				"#3d3724"
+			]
+		},
+		"ngreen": {
+			"light": [
+				"#215c3a",
+				"#eaf5ec",
+				"#d7eadb"
+			],
+			"dark": [
+				"#96d9ae",
+				"#192922",
+				"#233a30"
+			]
+		},
+		"nblue": {
+			"light": [
+				"#274f7e",
+				"#ebf2fb",
+				"#d7e5f6"
+			],
+			"dark": [
+				"#a0ccf2",
+				"#1b2331",
+				"#253145"
+			]
+		},
+		"npurple": {
+			"light": [
+				"#5e387f",
+				"#f4eefb",
+				"#e7dcf5"
+			],
+			"dark": [
+				"#d4baf2",
+				"#251f31",
+				"#352c46"
+			]
+		},
+		"npink": {
+			"light": [
+				"#8c294f",
+				"#fcecf2",
+				"#f5d7e3"
+			],
+			"dark": [
+				"#f5a4c2",
+				"#2e1e27",
+				"#432a38"
+			]
+		},
+		"nred": {
+			"light": [
+				"#962632",
+				"#fdecee",
+				"#f6d5d9"
+			],
+			"dark": [
+				"#f59ea8",
+				"#301d22",
+				"#452830"
+			]
+		}
+	},
+	"fontWeights": {
+		"Courier Prime": [
+			400,
+			700
+		]
+	}
+}

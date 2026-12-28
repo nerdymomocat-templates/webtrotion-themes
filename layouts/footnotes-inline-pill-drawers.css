@@ -1,0 +1,38 @@
+/* Gwern-Style Interactive Expandable Inline Sidenote Drawers directly beneath paragraphs */
+@layer layout {
+	@media screen {
+		.post-body .wt-inline-drawer {
+			display: grid;
+			grid-template-rows: 0fr;
+			opacity: 0;
+			visibility: hidden;
+			transition:
+				grid-template-rows 220ms var(--wt-ease),
+				opacity 180ms var(--wt-ease),
+				margin 180ms var(--wt-ease);
+		}
+		.post-body .wt-inline-drawer[data-open="true"] {
+			grid-template-rows: 1fr;
+			opacity: 1;
+			visibility: visible;
+			@apply my-2.5;
+		}
+		.post-body .wt-inline-drawer[data-open="false"] {
+			height: 0;
+			overflow: clip;
+		}
+		@media (prefers-reduced-motion: reduce) {
+			.post-body .wt-inline-drawer { transition: none; }
+		}
+		.post-body .wt-inline-drawer-inner {
+			min-height: 0;
+			overflow: hidden;
+			@apply px-4 py-2.5 text-[.85rem] leading-relaxed;
+			background: var(--wt-surface-1);
+			color: var(--wt-ink-muted);
+			border: 1px solid var(--wt-border-subtle);
+			border-inline-start: 3px solid var(--theme-accent);
+			border-radius: var(--wt-radius-sm);
+		}
+	}
+}

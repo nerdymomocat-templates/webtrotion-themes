@@ -1,0 +1,59 @@
+/* Broadsheet Multi-Column Newspaper Front Page — spanning Lead Story + 2/3-col hairline-ruled columns */
+@layer layout {
+	@media screen {
+		ul:has(> .post-list-item),
+		#auto-recent-posts + section > ul {
+			@apply space-y-0;
+			border-top: 2px solid var(--wt-border-strong);
+		}
+		:is(.post-list-item, #auto-recent-posts + section > ul > li) {
+			@apply m-0 flex flex-col gap-1.5 py-5;
+			border-bottom: 1px solid var(--wt-border-subtle);
+		}
+		:is(.post-list-item, #auto-recent-posts + section > ul > li) .post-card-date {
+			@apply font-mono text-[0.72rem] tracking-widest uppercase;
+			color: var(--wt-ink-subtle);
+		}
+		:is(.post-list-item, #auto-recent-posts + section > ul > li) > :is(h2, h3, h4) {
+			font-family: var(--wt-font-display);
+			@apply text-xl font-bold leading-snug;
+		}
+		:is(.post-list-item, #auto-recent-posts + section > ul > li) > q {
+			@apply text-sm leading-relaxed;
+			color: var(--wt-ink-muted);
+		}
+		@media (min-width: 48rem) {
+			ul:has(> .post-list-item),
+			#auto-recent-posts + section > ul {
+				@apply grid grid-cols-2 gap-x-8 gap-y-0;
+			}
+			:is(.post-list-item, #auto-recent-posts + section > ul > li):first-child {
+				grid-column: 1 / -1;
+				@apply py-6;
+				border-bottom: 2px solid var(--wt-border-strong);
+			}
+			:is(.post-list-item, #auto-recent-posts + section > ul > li):first-child > :is(h2, h3, h4) {
+				font-size: clamp(1.7rem, 3vw, 2.4rem);
+				line-height: 1.08;
+			}
+			:is(.post-list-item, #auto-recent-posts + section > ul > li):not(:first-child):nth-child(even) {
+				padding-inline-end: 1.5rem;
+				border-inline-end: 1px solid var(--wt-border-subtle);
+			}
+		}
+		@media (min-width: 80rem) {
+			ul:has(> .post-list-item),
+			#auto-recent-posts + section > ul {
+				grid-template-columns: repeat(3, minmax(0, 1fr));
+			}
+			:is(.post-list-item, #auto-recent-posts + section > ul > li):not(:first-child):nth-child(even) {
+				padding-inline-end: 0;
+				border-inline-end: 0;
+			}
+			:is(.post-list-item, #auto-recent-posts + section > ul > li):not(:first-child):not(:nth-child(3n + 1)) {
+				padding-inline-end: 1.5rem;
+				border-inline-end: 1px solid var(--wt-border-subtle);
+			}
+		}
+	}
+}

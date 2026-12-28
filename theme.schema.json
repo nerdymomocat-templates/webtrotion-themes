@@ -1,0 +1,214 @@
+{
+	"$schema": "https://json-schema.org/draft/2020-12/schema",
+	"$id": "https://raw.githubusercontent.com/nerdymomocat-templates/webtrotion-themes/main/theme.schema.json",
+	"title": "Webtrotion Theme Preset Manifest",
+	"type": "object",
+	"additionalProperties": false,
+	"properties": {
+		"$schema": { "type": "string" },
+		"name": { "type": "string", "description": "Display name of the theme preset." },
+		"tagline": { "type": "string", "description": "Short summary of the preset aesthetic." },
+		"iconSet": { "type": "string", "description": "Icon set key from icons.json." },
+		"startMenu": { "type": "boolean", "description": "Optional: enable desktop Start-menu navigation chrome." },
+		"topicIndexLabel": { "type": "string", "description": "Optional: label for collapsible topic index disclosure above listings." },
+		"galleryNoun": { "type": "string", "description": "Optional: counter noun for horizontal-strip gallery controls (e.g. 'Frames' or 'Plates')." },
+		"layout": {
+			"type": "object",
+			"additionalProperties": false,
+			"properties": {
+				"header": {
+					"enum": [
+						"split-bar",
+						"centered-masthead",
+						"floating-pill",
+						"os-menubar",
+						"sidebar-rail",
+						"bottom-dock",
+						"vertical-spine-rail",
+						"dual-tier-broadsheet",
+						"corner-brackets-hud"
+					]
+				},
+				"mobileNav": {
+					"enum": ["dropdown-card", "bottom-sheet-drawer", "full-screen-index", "top-ticker-strip"]
+				},
+				"toc": {
+					"enum": [
+						"floating-minimap",
+						"rail-left",
+						"rail-right",
+						"top-ribbon",
+						"chapter-counter-pill",
+						"collapsible-top-drawer",
+						"tree-outline-rail"
+					]
+				},
+				"footnotes": {
+					"enum": [
+						"margin-right",
+						"margin-left",
+						"inline-below",
+						"index-cards-below",
+						"inline-pill-drawers",
+						"scholia-left-gloss",
+						"two-col-apparatus"
+					]
+				},
+				"topics": { "enum": ["sidebar-right", "top-strip", "sidebar-left", "bottom-band"] },
+				"listing": {
+					"enum": [
+						"editorial-stack",
+						"ruled-ledger",
+						"modular-cards",
+						"indexed-catalog",
+						"film-contact",
+						"broadsheet-multi-col",
+						"timeline-spine",
+						"archival-file-drawer"
+					]
+				},
+				"gallery": {
+					"enum": [
+						"uniform-grid",
+						"lead-story",
+						"bento-mosaic",
+						"staggered-plates",
+						"horizontal-strip",
+						"masonry-editorial"
+					]
+				},
+				"directory": { "enum": ["ruled-columns", "plaque-grid", "compact-index", "ledger-table"] },
+				"hero": {
+					"enum": [
+						"poster-type",
+						"cover-overlay",
+						"cover-split",
+						"academic-title",
+						"dateline",
+						"dossier-spec-sheet",
+						"vertical-title-plate"
+					]
+				},
+				"footer": { "enum": ["split-bar", "stacked-colophon", "minimal-band", "status-strip"] },
+				"search": { "enum": ["command-center", "drawer-left", "drawer-right", "top-sheet", "editorial-modal"] },
+				"appendix": {
+					"enum": [
+						"colophon-grid",
+						"compact-scroll",
+						"marginal-dossier",
+						"stacked-ledger",
+						"library-checkout-cards",
+						"bidirectional-graph",
+						"terminal-tree",
+						"wide-gutter-dock"
+					]
+				},
+				"links": {
+					"enum": [
+						"editorial-hairline",
+						"wiki-bracket-portal",
+						"ink-stamp-invert",
+						"highlighter-sweep",
+						"drafting-callout",
+						"os-hypertext-key",
+						"footnote-jewel"
+					]
+				}
+			}
+		},
+		"colors": {
+			"type": "object",
+			"additionalProperties": false,
+			"properties": {
+				"bg": { "$ref": "#/$defs/rgbPair" },
+				"text": { "$ref": "#/$defs/rgbPair" },
+				"link": { "$ref": "#/$defs/rgbPair" },
+				"accent": { "$ref": "#/$defs/rgbPair" },
+				"accent-2": { "$ref": "#/$defs/rgbPair" },
+				"quote": { "$ref": "#/$defs/rgbPair" }
+			}
+		},
+		"fonts": {
+			"type": "object",
+			"additionalProperties": false,
+			"properties": {
+				"sans-font-name": { "type": "string" },
+				"mono-font-name": { "type": "string" },
+				"accent-font-name": { "type": "string" }
+			}
+		},
+		"fontWeights": {
+			"type": "object",
+			"additionalProperties": {
+				"type": "array",
+				"items": { "type": "integer", "minimum": 100, "maximum": 900 }
+			}
+		},
+		"normalOnly": {
+			"type": "array",
+			"items": { "type": "string" }
+		},
+		"icons": {
+			"type": "object",
+			"additionalProperties": {
+				"oneOf": [
+					{ "type": "string" },
+					{
+						"type": "object",
+						"required": ["paths"],
+						"properties": {
+							"mode": { "enum": ["fill", "stroke"] },
+							"paths": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+							"viewBox": { "type": "string" },
+							"strokeWidth": { "type": "number" },
+							"linecap": { "enum": ["round", "square", "butt"] },
+							"linejoin": { "enum": ["round", "miter", "bevel"] },
+							"fillRule": { "enum": ["evenodd", "nonzero"] },
+							"iconify": { "type": "string" }
+						}
+					}
+				]
+			}
+		},
+		"notionColors": {
+			"type": "object",
+			"additionalProperties": {
+				"type": "object",
+				"required": ["light", "dark"],
+				"properties": {
+					"light": { "type": "array", "items": { "type": "string" }, "minItems": 3, "maxItems": 3 },
+					"dark": { "type": "array", "items": { "type": "string" }, "minItems": 3, "maxItems": 3 }
+				}
+			}
+		},
+		"shiki": {
+			"type": "object",
+			"required": ["light", "dark"],
+			"properties": {
+				"light": { "type": "string" },
+				"dark": { "type": "string" }
+			}
+		},
+		"og": {
+			"type": "object",
+			"properties": {
+				"style": { "enum": ["classic", "editorial", "swiss", "craft", "brutal", "terminal", "washi"] },
+				"radius": { "type": "number", "minimum": 0 },
+				"pattern": { "enum": ["dots", "grid", "lines", "none"] }
+			}
+		}
+	},
+	"$defs": {
+		"rgbChannel": {
+			"type": "string",
+			"pattern": "^\\d{1,3} \\d{1,3} \\d{1,3}$"
+		},
+		"rgbPair": {
+			"type": "object",
+			"properties": {
+				"light": { "$ref": "#/$defs/rgbChannel" },
+				"dark": { "$ref": "#/$defs/rgbChannel" }
+			}
+		}
+	}
+}
